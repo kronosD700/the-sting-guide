@@ -1,0 +1,15 @@
+# Der Clou! 2 – Guide
+
+Inoffizieller Spieler-Guide zu **Der Clou! 2** (international: *The Sting!*, Neo Software, 2001).
+
+| Bereich | Inhalt |
+| --- | --- |
+| [Komplizen](accomplices.md) | Alle Komplizen mit Fundort, Kapitel und Fähigkeiten |
+| [Werkzeug](tools.md) | Kostenlose Werkzeuge und wo man sie findet |
+| [Orte](locations.md) | Kneipen, Läden und alle Einbruchsziele |
+| [Coups](heists/index.md) | Die 18 Einbruchsziele im Überblick |
+| [NPCs](npcs.md) | Wichtige Nebenfiguren |
+
+!!! info "Mitmachen"
+    Fehler gefunden oder Infos ergänzt? Über den Stift-Button oben rechts auf jeder Seite
+    lässt sich direkt ein Änderungsvorschlag auf GitHub erstellen.
