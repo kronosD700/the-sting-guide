@@ -2,6 +2,8 @@
 
 Inoffizieller Spieler-Guide auf Deutsch und Englisch · Unofficial player guide in German and English.
 
+**🌐 Zum Guide / Go to the guide:** [Deutsch](https://kronosd700.github.io/the-sting-guide/) · [English](https://kronosd700.github.io/the-sting-guide/en/)
+
 Die Inhalte liegen als Markdown in `docs/`, die Webseite wird mit
 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) gebaut und bei jedem Push auf `main`
 automatisch über GitHub Pages veröffentlicht.
