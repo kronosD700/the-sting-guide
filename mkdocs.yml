@@ -16,7 +16,6 @@ theme:
       primary: deep orange
       toggle: { icon: material/brightness-7, name: Dunkles Design }
   features:
-    - navigation.instant
     - navigation.sections
     - search.highlight
     - content.tooltips
