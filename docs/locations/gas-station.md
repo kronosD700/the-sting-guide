@@ -1,6 +1,6 @@
 # Tankstelle
 
-**Einbruchsziel Nr. 1** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 1** · [Kapitel 1](../chapters.md#kapitel-1) · siehe [Coups](../heists/index.md)
 
 ## Komplizen
 

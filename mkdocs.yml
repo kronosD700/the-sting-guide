@@ -30,8 +30,10 @@ markdown_extensions:
       permalink: true
 nav:
   - Start: index.md
+  - Kapitel: chapters.md
   - Komplizen: accomplices.md
   - Werkzeug: tools.md
+  - Fahrzeuge: vehicles.md
   - NPCs: npcs.md
   - Orte:
     - locations/index.md
@@ -94,6 +96,8 @@ plugins:
             Werkzeug: Tools
             Orte: Locations
             Coups: Heists
+            Kapitel: Chapters
+            Fahrzeuge: Vehicles
             Kneipen: Bars
             Läden: Shops
             Sonstige: Other

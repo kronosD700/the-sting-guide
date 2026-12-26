@@ -1,6 +1,6 @@
 # Kraftwerk
 
-**Einbruchsziel Nr. 17** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 17** · [Kapitel 8](../chapters.md#kapitel-8) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

@@ -1,6 +1,6 @@
 # Hafen
 
-**Einbruchsziel Nr. 16** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 16** · [Kapitel 7](../chapters.md#kapitel-7) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

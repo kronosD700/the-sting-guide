@@ -1,6 +1,6 @@
 # Museum
 
-**Einbruchsziel Nr. 13** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 13** · [Kapitel 5](../chapters.md#kapitel-5) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

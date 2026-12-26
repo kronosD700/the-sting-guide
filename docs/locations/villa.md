@@ -1,6 +1,6 @@
 # Westend Villa
 
-**Einbruchsziel Nr. 11** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 11** · [Kapitel 4](../chapters.md#kapitel-4) · siehe [Coups](../heists/index.md)
 
 ## Komplizen
 

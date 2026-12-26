@@ -1,6 +1,6 @@
 # Cannery
 
-**Heist target no. 10** · see [Heists](../heists/index.md)
+**Heist target no. 10** · [Chapter 3](../chapters.md#kapitel-3) · see [Heists](../heists/index.md)
 
 ## Heist {#coup}
 

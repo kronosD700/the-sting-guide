@@ -1,6 +1,6 @@
 # Kaserne
 
-**Einbruchsziel Nr. 15** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 15** · [Kapitel 6](../chapters.md#kapitel-6) · siehe [Coups](../heists/index.md)
 
 ## Werkzeug
 

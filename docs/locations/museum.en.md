@@ -1,6 +1,6 @@
 # Museum
 
-**Heist target no. 13** · see [Heists](../heists/index.md)
+**Heist target no. 13** · [Chapter 5](../chapters.md#kapitel-5) · see [Heists](../heists/index.md)
 
 ## Heist {#coup}
 

@@ -4,8 +4,10 @@ Inoffizieller Spieler-Guide zu **Der Clou! 2** (international: *The Sting!*, Neo
 
 | Bereich | Inhalt |
 | --- | --- |
+| [Kapitel](chapters.md) | Spielverlauf: Coups, neue Komplizen und Werkzeug je Kapitel |
 | [Komplizen](accomplices.md) | Alle Komplizen mit Fundort, Kapitel und Fähigkeiten |
 | [Werkzeug](tools.md) | Kostenlose Werkzeuge und wo man sie findet |
+| [Fahrzeuge](vehicles.md) | Fahrzeuge und ihre Werte |
 | [Orte](locations/index.md) | Kneipen, Läden und alle Einbruchsziele |
 | [Coups](heists/index.md) | Die 18 Einbruchsziele im Überblick |
 | [NPCs](npcs.md) | Wichtige Nebenfiguren |

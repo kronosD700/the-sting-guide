@@ -1,6 +1,6 @@
 # Corner shop
 
-**Heist target no. 2** · see [Heists](../heists/index.md)
+**Heist target no. 2** · [Chapter 1](../chapters.md#kapitel-1) · see [Heists](../heists/index.md)
 
 ## Heist {#coup}
 

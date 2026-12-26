@@ -1,6 +1,6 @@
 # Konservenfabrik
 
-**Einbruchsziel Nr. 10** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 10** · [Kapitel 3](../chapters.md#kapitel-3) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

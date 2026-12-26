@@ -1,6 +1,6 @@
 # Greenhouse
 
-**Heist target no. 5** · see [Heists](../heists/index.md)
+**Heist target no. 5** · [Chapter 2](../chapters.md#kapitel-2) · see [Heists](../heists/index.md)
 
 ## Accomplices
 

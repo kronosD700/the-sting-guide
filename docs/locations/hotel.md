@@ -1,6 +1,6 @@
 # Jewel's Memorial Hotel
 
-**Einbruchsziel Nr. 4** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 4** · [Kapitel 2](../chapters.md#kapitel-2) · siehe [Coups](../heists/index.md)
 
 ## Komplizen
 

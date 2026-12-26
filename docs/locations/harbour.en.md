@@ -1,6 +1,6 @@
 # Harbour
 
-**Heist target no. 16** · see [Heists](../heists/index.md)
+**Heist target no. 16** · [Chapter 7](../chapters.md#kapitel-7) · see [Heists](../heists/index.md)
 
 ## Heist {#coup}
 

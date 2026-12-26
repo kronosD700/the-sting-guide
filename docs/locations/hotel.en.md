@@ -1,6 +1,6 @@
 # Jewel's Memorial Hotel
 
-**Heist target no. 4** · see [Heists](../heists/index.md)
+**Heist target no. 4** · [Chapter 2](../chapters.md#kapitel-2) · see [Heists](../heists/index.md)
 
 ## Accomplices
 

@@ -1,6 +1,6 @@
 # Gewächshaus
 
-**Einbruchsziel Nr. 5** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 5** · [Kapitel 2](../chapters.md#kapitel-2) · siehe [Coups](../heists/index.md)
 
 ## Komplizen
 

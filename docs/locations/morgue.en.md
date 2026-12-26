@@ -1,6 +1,6 @@
 # Morgue
 
-**Heist target no. 8** · see [Heists](../heists/index.md)
+**Heist target no. 8** · [Chapter 3](../chapters.md#kapitel-3) · see [Heists](../heists/index.md)
 
 ## Heist {#coup}
 

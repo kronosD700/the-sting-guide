@@ -1,6 +1,6 @@
 # Tante Emma Laden
 
-**Einbruchsziel Nr. 2** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 2** · [Kapitel 1](../chapters.md#kapitel-1) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

@@ -1,6 +1,6 @@
 # Ministry of Light
 
-**Einbruchsziel Nr. 18** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 18** · [Kapitel 9](../chapters.md#kapitel-9) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

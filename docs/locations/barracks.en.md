@@ -1,6 +1,6 @@
 # Barracks
 
-**Heist target no. 15** · see [Heists](../heists/index.md)
+**Heist target no. 15** · [Chapter 6](../chapters.md#kapitel-6) · see [Heists](../heists/index.md)
 
 ## Tools
 

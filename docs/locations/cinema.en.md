@@ -1,6 +1,6 @@
 # Zeus Cinema
 
-**Heist target no. 3** · see [Heists](../heists/index.md)
+**Heist target no. 3** · [Chapter 2](../chapters.md#kapitel-2) · see [Heists](../heists/index.md)
 
 ## Accomplices
 

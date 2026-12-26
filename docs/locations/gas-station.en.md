@@ -1,6 +1,6 @@
 # Gas station
 
-**Heist target no. 1** · see [Heists](../heists/index.md)
+**Heist target no. 1** · [Chapter 1](../chapters.md#kapitel-1) · see [Heists](../heists/index.md)
 
 ## Accomplices
 

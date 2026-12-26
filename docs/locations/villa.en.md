@@ -1,6 +1,6 @@
 # Westend Villa
 
-**Heist target no. 11** · see [Heists](../heists/index.md)
+**Heist target no. 11** · [Chapter 4](../chapters.md#kapitel-4) · see [Heists](../heists/index.md)
 
 ## Accomplices
 

@@ -1,6 +1,6 @@
 # Boxing club
 
-**Heist target no. 6** · see [Heists](../heists/index.md)
+**Heist target no. 6** · [Chapter 2](../chapters.md#kapitel-2) · see [Heists](../heists/index.md)
 
 ## Tools
 

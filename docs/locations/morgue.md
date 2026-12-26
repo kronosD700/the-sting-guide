@@ -1,6 +1,6 @@
 # Leichenhalle
 
-**Einbruchsziel Nr. 8** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 8** · [Kapitel 3](../chapters.md#kapitel-3) · siehe [Coups](../heists/index.md)
 
 ## Coup {#coup}
 

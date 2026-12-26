@@ -1,6 +1,6 @@
 # Neo office
 
-**Heist target no. 12** · see [Heists](../heists/index.md)
+**Heist target no. 12** · [Chapter 5](../chapters.md#kapitel-5) · see [Heists](../heists/index.md)
 
 ## NPCs
 

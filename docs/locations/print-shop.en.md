@@ -1,6 +1,6 @@
 # Print shop
 
-**Heist target no. 7** · see [Heists](../heists/index.md)
+**Heist target no. 7** · [Chapter 3](../chapters.md#kapitel-3) · see [Heists](../heists/index.md)
 
 ## Tools
 

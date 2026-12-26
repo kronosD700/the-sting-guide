@@ -1,6 +1,6 @@
 # Ministry of Light
 
-**Heist target no. 18** · see [Heists](../heists/index.md)
+**Heist target no. 18** · [Chapter 9](../chapters.md#kapitel-9) · see [Heists](../heists/index.md)
 
 ## Heist {#coup}
 

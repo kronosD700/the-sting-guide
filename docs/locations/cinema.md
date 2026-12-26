@@ -1,6 +1,6 @@
 # Zeus Kino
 
-**Einbruchsziel Nr. 3** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 3** · [Kapitel 2](../chapters.md#kapitel-2) · siehe [Coups](../heists/index.md)
 
 ## Komplizen
 

@@ -1,6 +1,6 @@
 # Neo-Büro
 
-**Einbruchsziel Nr. 12** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 12** · [Kapitel 5](../chapters.md#kapitel-5) · siehe [Coups](../heists/index.md)
 
 ## NPCs
 

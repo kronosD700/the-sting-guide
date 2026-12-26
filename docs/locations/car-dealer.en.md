@@ -2,6 +2,8 @@
 
 **Shop**
 
+For vehicles see [Vehicles](../vehicles.md).
+
 ## Goods
 
 !!! note "Missing"

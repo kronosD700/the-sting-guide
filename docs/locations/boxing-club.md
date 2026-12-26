@@ -1,6 +1,6 @@
 # Boxclub
 
-**Einbruchsziel Nr. 6** · siehe [Coups](../heists/index.md)
+**Einbruchsziel Nr. 6** · [Kapitel 2](../chapters.md#kapitel-2) · siehe [Coups](../heists/index.md)
 
 ## Werkzeug
 
