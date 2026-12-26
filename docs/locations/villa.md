@@ -1,0 +1,20 @@
+# Westend Villa
+
+**Einbruchsziel Nr. 11** · siehe [Coups](../heists/index.md)
+
+## Komplizen
+
+Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+
+| Name | Verfügbar | Fundort |
+| --- | --- | --- |
+| Suzi Napkins | Kap. 2 | Villa |
+| John Freitag | Kap. 3 | Pavillon nördlich der Villa |
+| Winnie Wim | Kap. 3 | Südlich der Villa, hinter dem Gehweg |
+
+## Coup {#coup}
+
+!!! note "Fehlt noch"
+    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss (Screenshots in `docs/images/`).
+
+← Vorheriger Coup: [10. Konservenfabrik](cannery.md) · Nächster Coup: [12. Neo-Büro](neo-office.md) →

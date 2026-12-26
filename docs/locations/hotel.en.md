@@ -1,0 +1,27 @@
+# Jewel's Memorial Hotel
+
+**Heist target no. 4** · see [Heists](../heists/index.md)
+
+## Accomplices
+
+Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+
+| Name | Available | Location |
+| --- | --- | --- |
+| Bruno Jackson | Ch. 1 | Hotel courtyard |
+
+## Tools
+
+Free tools here or nearby (see [Tools](../tools.md)).
+
+| Tool | Location | Available |
+| --- | --- | --- |
+| Axe | Lower room in the hotel, on the table | Start of game |
+| Crowbar | Upper room in the hotel, on the table | Start of game |
+
+## Heist {#coup}
+
+!!! note "Missing"
+    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+
+← Previous heist: [3. Zeus Cinema](cinema.md) · Next heist: [5. Greenhouse](greenhouse.md) →

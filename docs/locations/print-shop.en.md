@@ -1,0 +1,18 @@
+# Print shop
+
+**Heist target no. 7** · see [Heists](../heists/index.md)
+
+## Tools
+
+Free tools here or nearby (see [Tools](../tools.md)).
+
+| Tool | Location | Available |
+| --- | --- | --- |
+| Hand drill | On the bench to the right behind the print shop | Start of game |
+
+## Heist {#coup}
+
+!!! note "Missing"
+    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+
+← Previous heist: [6. Boxing club](boxing-club.md) · Next heist: [8. Morgue](morgue.md) →

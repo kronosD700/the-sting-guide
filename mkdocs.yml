@@ -18,6 +18,7 @@ theme:
       toggle: { icon: material/brightness-7, name: Dunkles Design }
   features:
     - navigation.sections
+    - navigation.indexes
     - search.highlight
     - content.tooltips
 markdown_extensions:
@@ -31,9 +32,45 @@ nav:
   - Start: index.md
   - Komplizen: accomplices.md
   - Werkzeug: tools.md
-  - Orte: locations.md
-  - Coups: heists/index.md
   - NPCs: npcs.md
+  - Orte:
+    - locations/index.md
+    - Kneipen:
+        - locations/brazil-bar.md
+        - locations/old-brazil-bar.md
+        - locations/sammys-pub.md
+        - locations/bullys-pub.md
+    - Läden:
+        - locations/tool-shop.md
+        - locations/pawnshop.md
+        - locations/car-dealer.md
+    - Sonstige:
+        - locations/harbour-bar.md
+        - locations/container-yard.md
+        - locations/jetties.md
+        - locations/slums.md
+        - locations/square.md
+        - locations/zeppelin-dock.md
+  - Coups:
+    - heists/index.md
+    - locations/gas-station.md
+    - locations/corner-shop.md
+    - locations/cinema.md
+    - locations/hotel.md
+    - locations/greenhouse.md
+    - locations/boxing-club.md
+    - locations/print-shop.md
+    - locations/morgue.md
+    - locations/mausoleum.md
+    - locations/cannery.md
+    - locations/villa.md
+    - locations/neo-office.md
+    - locations/museum.md
+    - locations/bank.md
+    - locations/barracks.md
+    - locations/harbour.md
+    - locations/power-plant.md
+    - locations/ministry-of-light.md
 plugins:
   - search
   - i18n:
@@ -57,3 +94,6 @@ plugins:
             Werkzeug: Tools
             Orte: Locations
             Coups: Heists
+            Kneipen: Bars
+            Läden: Shops
+            Sonstige: Other
