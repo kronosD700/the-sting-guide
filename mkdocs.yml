@@ -1,9 +1,10 @@
 site_name: Der Clou! 2 – Guide
 site_description: Inoffizieller Spieler-Guide zu Der Clou! 2 (The Sting!)
 docs_dir: docs
-# Nach dem Anlegen auf GitHub eintragen (aktiviert den Bearbeiten-Stift auf jeder Seite):
-# repo_url: https://github.com/DEIN-NAME/der-clou-2-guide
-# edit_uri: edit/main/docs/
+copyright: Inoffizielles Fan-Projekt · Texte unter <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+# Repo-Adresse (aktiviert den Bearbeiten-Stift auf jeder Seite):
+repo_url: https://github.com/kronosD700/the-sting-guide
+edit_uri: edit/main/docs/
 theme:
   name: material
   language: de

@@ -24,3 +24,11 @@ mkdocs serve
 ```
 
 → http://127.0.0.1:8000
+
+## Lizenz / License
+
+Texte: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) – siehe [LICENSE](LICENSE).
+Spielinhalte (Namen, Figuren, Screenshots) gehören den jeweiligen Rechteinhabern. ·
+Game content (names, characters, screenshots) belongs to its respective owners.
+
+Dies ist ein inoffizielles Fan-Projekt. · This is an unofficial fan project.
