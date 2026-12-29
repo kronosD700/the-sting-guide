@@ -6,11 +6,11 @@ Drei Stege im Südosten der Stadt.
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Zack Bloodhound | Kap. 2 | Stege bei den Container-Kränen, nördlich der Konservenfabrik |
+| Zack Bloodhound | [≤ 2](../chapters.md#kapitel-2) | Stege bei den Container-Kränen, nördlich der Konservenfabrik |
 
 ## Werkzeug
 

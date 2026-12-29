@@ -6,11 +6,11 @@ Gemeinsamer Platz vor dem [Neo-Büro](neo-office.md) und der [Bank](bank.md).
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Santa Claws | Kap. 2 | Platz vor Bank und Neo-Büro |
+| Santa Claws | [≥ 3](../chapters.md#ohne-kapitel) | Platz vor Bank und Neo-Büro |
 
 ## NPCs
 

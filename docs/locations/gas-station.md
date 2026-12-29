@@ -4,11 +4,11 @@
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Sister Nancy | Kap. 2 | Unterhalb der Tankstelle |
+| Sister Nancy | [≤ 2](../chapters.md#kapitel-2) | Unterhalb der Tankstelle |
 
 ## Coup {#coup}
 

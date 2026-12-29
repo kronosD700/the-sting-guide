@@ -3,6 +3,7 @@
 The game is divided into chapters. Each chapter starts with a video sequence, including the first one.
 The goal is always to complete **all heists of the chapter**. Then the next chapter begins and its heists are added.
 Each chapter makes new accomplices available, probably also new tools and vehicles.
+“New accomplices” means first seen in that chapter. From chapter 2 on, they may have been there earlier (see [Accomplices](accomplices.md)).
 
 !!! info "Term"
     It is unclear whether the manual uses the term “chapter”, but the game definitely groups the heists into such sections.
@@ -10,7 +11,7 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 | Chapter | Heists | New accomplices |
 | --- | --- | ---: |
 | [Chapter 1](#kapitel-1) | Gas station, Corner shop | 3 |
-| [Chapter 2](#kapitel-2) | Zeus Cinema, Jewel's Memorial Hotel, Greenhouse, Boxing club | 8 |
+| [Chapter 2](#kapitel-2) | Zeus Cinema, Jewel's Memorial Hotel, Greenhouse, Boxing club | 7 |
 | [Chapter 3](#kapitel-3) | Print shop, Morgue, Mausoleum, Cannery | 10 |
 | [Chapter 4](#kapitel-4) | Westend Villa | 6 |
 | [Chapter 5](#kapitel-5) | Neo office, Museum, Bank | 0 |
@@ -63,7 +64,6 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 | Name | Location |
 | --- | --- |
 | Zack Bloodhound | [Jetties](locations/jetties.md) by the container cranes, north of the cannery |
-| Santa Claws | [Square by the bank and the Neo office](locations/square.md) |
 | Nick Dogface | [Container yard](locations/container-yard.md) by the double door, north of the cannery |
 | Phil Lake | [Sammy's Pub](locations/sammys-pub.md) |
 | Matt Magoo | [Old Brazil Bar](locations/old-brazil-bar.md) |
@@ -228,6 +228,7 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 
 *missing*
 
-## Not yet assigned to a chapter
+## Not yet assigned to a chapter {#ohne-kapitel}
 
 - Hammer (After a few heists)
+- Santa Claws (accomplice): not found on the [square by the bank and the Neo office](locations/square.md) in chapter 2

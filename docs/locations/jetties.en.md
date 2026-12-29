@@ -6,11 +6,11 @@ Three jetties in the south-east of the city.
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Zack Bloodhound | Ch. 2 | Jetties by the container cranes, north of the cannery |
+| Zack Bloodhound | [≤ 2](../chapters.md#kapitel-2) | Jetties by the container cranes, north of the cannery |
 
 ## Tools
 

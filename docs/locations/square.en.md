@@ -6,11 +6,11 @@ Shared square in front of the [Neo office](neo-office.md) and the [bank](bank.md
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Santa Claws | Ch. 2 | Square by the bank and the Neo office |
+| Santa Claws | [≥ 3](../chapters.md#ohne-kapitel) | Square by the bank and the Neo office |
 
 ## NPCs
 

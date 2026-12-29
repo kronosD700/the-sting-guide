@@ -4,11 +4,17 @@
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Bingo Bulbhead | Kap. 1 | Hinter dem Kino |
+| Bingo Bulbhead | [1](../chapters.md#kapitel-1) | Hinter dem Kino |
+
+## NPCs
+
+| Name | Fundort | Beschreibung |
+| --- | --- | --- |
+| Marcus Zajic | Beim Kino | Bewacht das Kino. Ansprechbar, ab Spielbeginn da. |
 
 ## Coup {#coup}
 

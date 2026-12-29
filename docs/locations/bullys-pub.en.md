@@ -4,11 +4,11 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| John Goth | Ch. 3 | Bully's Pub |
+| John Goth | [≤ 3](../chapters.md#kapitel-3) | Bully's Pub |
 
 ## Tools
 

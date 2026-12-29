@@ -4,11 +4,11 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Sister Nancy | Ch. 2 | Below the gas station |
+| Sister Nancy | [≤ 2](../chapters.md#kapitel-2) | Below the gas station |
 
 ## Heist {#coup}
 

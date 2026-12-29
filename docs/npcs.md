@@ -1,6 +1,13 @@
 # NPCs
 
-| Name | Ort | Beschreibung |
-| --- | --- | --- |
-| Judge Meando | Geht auf dem [Platz](locations/square.md) zwischen [Neo-Büro](locations/neo-office.md) und [Bank](locations/bank.md) hin und her | Direktor der Bank |
-| Veteran | Links neben der Haupttreppe des [Neo-Büros](locations/neo-office.md) | Ein Gespräch mit ihm senkt deine Vorstrafen (Strafakte), allerdings nur ein einziges Mal. |
+Manche NPCs kann man ansprechen, andere nicht.
+Die Spalte **Kapitel** ist genauso zu lesen wie bei den [Komplizen](accomplices.md): **1** = sicher ab Kapitel 1, **≤ 3** = spätestens ab Kapitel 3, **≥ 3** = frühestens ab Kapitel 3, **2–3** = kommt in Kapitel 2 oder 3 dazu.
+
+| Name | Ort | Ansprechbar | Kapitel | Beschreibung |
+| --- | --- | --- | --- | --- |
+| Judge Meando | Geht auf dem [Platz](locations/square.md) zwischen [Neo-Büro](locations/neo-office.md) und [Bank](locations/bank.md) hin und her | Ja | ? | Direktor der Bank |
+| Marcus Zajic | Beim [Zeus Kino](locations/cinema.md) | Ja | [1](chapters.md#kapitel-1) | Bewacht das Kino. Von Anfang an da. |
+| Veteran | Links neben der Haupttreppe des [Neo-Büros](locations/neo-office.md) | Ja | ? | Ein Gespräch mit ihm senkt deine Vorstrafen (Strafakte), allerdings nur ein einziges Mal. |
+
+!!! note "Fehlt noch"
+    Ab wann sind Judge Meando und der Veteran da?

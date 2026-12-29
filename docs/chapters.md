@@ -3,6 +3,7 @@
 Das Spiel ist in Kapitel unterteilt. Jedes Kapitel beginnt mit einer Videosequenz, auch das erste.
 Ziel ist immer, **alle Einbrüche des Kapitels** zu schaffen. Danach beginnt das nächste Kapitel, und dessen Einbrüche kommen dazu.
 Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeuge und Fahrzeuge.
+„Neue Komplizen“ heißt: in diesem Kapitel zum ersten Mal gesehen. Ab Kapitel 2 können sie auch schon früher da gewesen sein (siehe [Komplizen](accomplices.md)).
 
 !!! info "Begriff"
     Unklar ist, ob das Handbuch den Begriff „Kapitel“ verwendet. Das Spiel fasst die Coups aber auf jeden Fall in solchen Abschnitten zusammen.
@@ -10,7 +11,7 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 | Kapitel | Coups | Neue Komplizen |
 | --- | --- | ---: |
 | [Kapitel 1](#kapitel-1) | Tankstelle, Tante Emma Laden | 3 |
-| [Kapitel 2](#kapitel-2) | Zeus Kino, Jewel's Memorial Hotel, Gewächshaus, Boxclub | 8 |
+| [Kapitel 2](#kapitel-2) | Zeus Kino, Jewel's Memorial Hotel, Gewächshaus, Boxclub | 7 |
 | [Kapitel 3](#kapitel-3) | Druckerei, Leichenhalle, Mausoleum, Konservenfabrik | 10 |
 | [Kapitel 4](#kapitel-4) | Westend Villa | 6 |
 | [Kapitel 5](#kapitel-5) | Neo-Büro, Museum, Bank | 0 |
@@ -63,7 +64,6 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 | Name | Fundort |
 | --- | --- |
 | Zack Bloodhound | [Stege](locations/jetties.md) bei den Container-Kränen, nördlich der Konservenfabrik |
-| Santa Claws | [Platz vor Bank und Neo-Büro](locations/square.md) |
 | Nick Dogface | [Containergelände](locations/container-yard.md) an der Doppeltür, nördlich der Konservenfabrik |
 | Phil Lake | [Sammy's Pub](locations/sammys-pub.md) |
 | Matt Magoo | [Old Brazil Bar](locations/old-brazil-bar.md) |
@@ -228,6 +228,7 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 
 *fehlt noch*
 
-## Noch keinem Kapitel zugeordnet
+## Noch keinem Kapitel zugeordnet {#ohne-kapitel}
 
 - Hammer (Nach einigen Einbrüchen)
+- Santa Claws (Komplize): in Kapitel 2 nicht am [Platz vor Bank und Neo-Büro](locations/square.md) zu finden

@@ -6,8 +6,8 @@ In a corner of the map.
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Gerald Piper | Ch. 4 | Zeppelin dock (map corner) |
+| Gerald Piper | [≤ 4](../chapters.md#kapitel-4) | Zeppelin dock (map corner) |

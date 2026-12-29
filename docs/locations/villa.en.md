@@ -4,13 +4,13 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Suzi Napkins | Ch. 2 | Villa |
-| John Freitag | Ch. 3 | Pavilion north of the villa |
-| Winnie Wim | Ch. 3 | South of the villa, behind the sidewalk |
+| Suzi Napkins | [≤ 2](../chapters.md#kapitel-2) | Villa |
+| John Freitag | [≤ 3](../chapters.md#kapitel-3) | Pavilion north of the villa |
+| Winnie Wim | [≤ 3](../chapters.md#kapitel-3) | South of the villa, behind the sidewalk |
 
 ## Heist {#coup}
 

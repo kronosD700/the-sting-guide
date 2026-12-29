@@ -4,11 +4,17 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Bingo Bulbhead | Ch. 1 | Behind the cinema |
+| Bingo Bulbhead | [1](../chapters.md#kapitel-1) | Behind the cinema |
+
+## NPCs
+
+| Name | Location | Description |
+| --- | --- | --- |
+| Marcus Zajic | At the cinema | Guards the cinema. Can be talked to, present from the start. |
 
 ## Heist {#coup}
 

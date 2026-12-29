@@ -4,14 +4,14 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Bobby Beaver | Ch. 3 | Brazil Bar |
-| Eric Boredom | Ch. 3 | Brazil Bar |
-| Dan Dumbhole | Ch. 3 | Brazil Bar |
-| Paul Pizzaface | Ch. 4 | Brazil Bar |
+| Bobby Beaver | [≤ 3](../chapters.md#kapitel-3) | Brazil Bar |
+| Eric Boredom | [≤ 3](../chapters.md#kapitel-3) | Brazil Bar |
+| Dan Dumbhole | [≤ 3](../chapters.md#kapitel-3) | Brazil Bar |
+| Paul Pizzaface | [≤ 4](../chapters.md#kapitel-4) | Brazil Bar |
 
 ## Tools
 

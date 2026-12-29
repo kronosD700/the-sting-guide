@@ -4,14 +4,14 @@
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Bobby Beaver | Kap. 3 | Brazil Bar |
-| Eric Boredom | Kap. 3 | Brazil Bar |
-| Dan Dumbhole | Kap. 3 | Brazil Bar |
-| Paul Pizzaface | Kap. 4 | Brazil Bar |
+| Bobby Beaver | [≤ 3](../chapters.md#kapitel-3) | Brazil Bar |
+| Eric Boredom | [≤ 3](../chapters.md#kapitel-3) | Brazil Bar |
+| Dan Dumbhole | [≤ 3](../chapters.md#kapitel-3) | Brazil Bar |
+| Paul Pizzaface | [≤ 4](../chapters.md#kapitel-4) | Brazil Bar |
 
 ## Werkzeug
 

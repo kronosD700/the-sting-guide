@@ -6,11 +6,11 @@ In the south-east of the city.
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Nick Dogface | Ch. 2 | Container yard by the double door, north of the cannery |
+| Nick Dogface | [≤ 2](../chapters.md#kapitel-2) | Container yard by the double door, north of the cannery |
 
 ## Tools
 

@@ -4,11 +4,11 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Bruno Jackson | Ch. 1 | Hotel courtyard |
+| Bruno Jackson | [1](../chapters.md#kapitel-1) | Hotel courtyard |
 
 ## Tools
 

@@ -4,9 +4,9 @@
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Matt Magoo | Ch. 2 | Old Brazil Bar |
-| David Shaggy | Ch. 3 | Old Brazil Bar |
+| Matt Magoo | [≤ 2](../chapters.md#kapitel-2) | Old Brazil Bar |
+| David Shaggy | [≤ 3](../chapters.md#kapitel-3) | Old Brazil Bar |

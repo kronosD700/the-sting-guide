@@ -4,11 +4,11 @@
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Bruno Jackson | Kap. 1 | Innenhof des Hotels |
+| Bruno Jackson | [1](../chapters.md#kapitel-1) | Innenhof des Hotels |
 
 ## Werkzeug
 

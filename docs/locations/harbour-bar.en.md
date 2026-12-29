@@ -6,8 +6,8 @@ Does not appear in the taxi menu, probably not an official location.
 
 ## Accomplices
 
-Accomplices found here or nearby (stats see [Accomplices](../accomplices.md)).
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
 
-| Name | Available | Location |
+| Name | Chapter | Location |
 | --- | --- | --- |
-| Elvira Bun | Ch. 1 | Harbour bar |
+| Elvira Bun | [1](../chapters.md#kapitel-1) | Harbour bar |

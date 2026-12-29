@@ -4,11 +4,11 @@
 
 ## Komplizen
 
-Komplizen, die hier oder in der Nähe zu finden sind (Werte siehe [Komplizen](../accomplices.md)).
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
 
-| Name | Verfügbar | Fundort |
+| Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Frank Stein | Kap. 3 | Hinter dem Gewächshaus |
+| Frank Stein | [≤ 3](../chapters.md#kapitel-3) | Hinter dem Gewächshaus |
 
 ## Coup {#coup}
 
