@@ -6,9 +6,9 @@
 
 Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).
 
-| Werkzeug | Fundort | Verfügbar |
+| Werkzeug | Fundort | Kapitel |
 | --- | --- | --- |
-| Bohrmaschine | Schräg gegenüber der Kaserne, auf dem Dach des rechten Hauses | Spielbeginn |
+| Bohrmaschine | Schräg gegenüber der Kaserne, auf dem Dach des rechten Hauses | [1](../chapters.md#kapitel-1) |
 
 ## Coup {#coup}
 

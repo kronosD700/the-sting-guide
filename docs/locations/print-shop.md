@@ -6,9 +6,9 @@
 
 Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).
 
-| Werkzeug | Fundort | Verfügbar |
+| Werkzeug | Fundort | Kapitel |
 | --- | --- | --- |
-| Handbohrer | Auf der Bank rechts hinter der Druckerei | Spielbeginn |
+| Handbohrer | Auf der Bank rechts hinter der Druckerei | [1](../chapters.md#kapitel-1) |
 
 ## Coup {#coup}
 

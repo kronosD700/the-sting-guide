@@ -16,6 +16,6 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 
 Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).
 
-| Werkzeug | Fundort | Verfügbar |
+| Werkzeug | Fundort | Kapitel |
 | --- | --- | --- |
-| Schneidbrenner | Auf dem mittleren der drei Stege im Südosten | Spielbeginn |
+| Schneidbrenner | Auf dem mittleren der drei Stege im Südosten | [1](../chapters.md#kapitel-1) |

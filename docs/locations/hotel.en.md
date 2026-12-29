@@ -14,10 +14,10 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 Free tools here or nearby (see [Tools](../tools.md)).
 
-| Tool | Location | Available |
+| Tool | Location | Chapter |
 | --- | --- | --- |
-| Axe | Lower room in the hotel, on the table | Start of game |
-| Crowbar | Upper room in the hotel, on the table | Start of game |
+| Axe | Lower room in the hotel, on the table | [1](../chapters.md#kapitel-1) |
+| Crowbar | Upper room in the hotel, on the table | [1](../chapters.md#kapitel-1) |
 
 ## Heist {#coup}
 

@@ -6,9 +6,9 @@
 
 Free tools here or nearby (see [Tools](../tools.md)).
 
-| Tool | Location | Available |
+| Tool | Location | Chapter |
 | --- | --- | --- |
-| Power drill | Diagonally across from the barracks, on the roof of the right-hand house | Start of game |
+| Power drill | Diagonally across from the barracks, on the roof of the right-hand house | [1](../chapters.md#kapitel-1) |
 
 ## Heist {#coup}
 

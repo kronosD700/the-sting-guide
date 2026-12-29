@@ -6,9 +6,9 @@
 
 Free tools here or nearby (see [Tools](../tools.md)).
 
-| Tool | Location | Available |
+| Tool | Location | Chapter |
 | --- | --- | --- |
-| Hand drill | On the bench to the right behind the print shop | Start of game |
+| Hand drill | On the bench to the right behind the print shop | [1](../chapters.md#kapitel-1) |
 
 ## Heist {#coup}
 

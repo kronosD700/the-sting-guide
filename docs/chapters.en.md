@@ -48,7 +48,10 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 
 ### Vehicles
 
-*missing*
+- [Bug 500 LE](vehicles.md) (owned from the start)
+- [Rolles Roadster 2000 S](vehicles.md)
+- [Snover Publicio Compact](vehicles.md)
+- [TX 80 Gas](vehicles.md)
 
 ## Chapter 2 {#kapitel-2}
 

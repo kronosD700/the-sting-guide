@@ -17,6 +17,6 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 
 Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).
 
-| Werkzeug | Fundort | Verfügbar |
+| Werkzeug | Fundort | Kapitel |
 | --- | --- | --- |
-| Lötkolben | Im Flur des unverschlossenen Hauses am Innenhof hinter der Brazil Bar | Nach dem 2. Einbruch |
+| Lötkolben | Im Flur des unverschlossenen Hauses am Innenhof hinter der Brazil Bar | [2](../chapters.md#kapitel-2) |

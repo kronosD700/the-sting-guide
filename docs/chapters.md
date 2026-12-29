@@ -48,7 +48,10 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 
 ### Fahrzeuge
 
-*fehlt noch*
+- [Bug 500 LE](vehicles.md) (von Anfang an im Besitz)
+- [Rolles Roadster 2000 S](vehicles.md)
+- [Snover Publicio Compact](vehicles.md)
+- [TX 80 Gas](vehicles.md)
 
 ## Kapitel 2 {#kapitel-2}
 

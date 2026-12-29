@@ -16,6 +16,6 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 Free tools here or nearby (see [Tools](../tools.md)).
 
-| Tool | Location | Available |
+| Tool | Location | Chapter |
 | --- | --- | --- |
-| Cutting torch | On the middle of the three jetties in the south-east | Start of game |
+| Cutting torch | On the middle of the three jetties in the south-east | [1](../chapters.md#kapitel-1) |

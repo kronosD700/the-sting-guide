@@ -17,6 +17,6 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 Free tools here or nearby (see [Tools](../tools.md)).
 
-| Tool | Location | Available |
+| Tool | Location | Chapter |
 | --- | --- | --- |
-| Soldering iron | In the hallway of the unlocked house in the courtyard behind the Brazil Bar | After the 2nd heist |
+| Soldering iron | In the hallway of the unlocked house in the courtyard behind the Brazil Bar | [2](../chapters.md#kapitel-2) |
