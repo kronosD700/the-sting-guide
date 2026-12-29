@@ -46,6 +46,7 @@ All locations in the city. Each location has its own page listing the accomplice
 
 | Location | Description |
 | --- | --- |
+| [Motel](motel.md) | Home of Matt Tucker, starting point of the game. |
 | [Harbour bar](harbour-bar.md) | Does not appear in the taxi menu, probably not an official location. |
 | [Container yard](container-yard.md) | In the south-east of the city. |
 | [Jetties](jetties.md) | Three jetties in the south-east of the city. |

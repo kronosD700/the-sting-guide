@@ -5,9 +5,8 @@ Die Spalte **Kapitel** ist genauso zu lesen wie bei den [Komplizen](accomplices.
 
 | Name | Ort | Ansprechbar | Kapitel | Beschreibung |
 | --- | --- | --- | --- | --- |
-| Judge Meando | Geht auf dem [Platz](locations/square.md) zwischen [Neo-Büro](locations/neo-office.md) und [Bank](locations/bank.md) hin und her | Ja | ? | Direktor der Bank |
-| Veteran | Links neben der Haupttreppe des [Neo-Büros](locations/neo-office.md) | Ja | ? | Ein Gespräch mit ihm senkt deine Vorstrafen (Strafakte), allerdings nur ein einziges Mal. |
+| Louis Ingram | Beim [Autohändler](locations/car-dealer.md) | Ja | [1](chapters.md#kapitel-1) | Autoverkäufer. Von Anfang an da. |
+| Judge Meando | Geht auf dem [Platz](locations/square.md) zwischen [Neo-Büro](locations/neo-office.md) und [Bank](locations/bank.md) hin und her | Ja | [1](chapters.md#kapitel-1) | Direktor der Bank |
+| Tim Sellen | Im [Werkzeugladen](locations/tool-shop.md) | Ja | [1](chapters.md#kapitel-1) | Werkzeughändler. Von Anfang an da. |
+| Veteran | Links neben der Haupttreppe des [Neo-Büros](locations/neo-office.md) | Ja | [2](chapters.md#kapitel-2) | Ein Gespräch mit ihm senkt deine Vorstrafen (Strafakte), allerdings nur ein einziges Mal. |
 | Marcus Zajic | Beim [Zeus Kino](locations/cinema.md) | Ja | [1](chapters.md#kapitel-1) | Bewacht das Kino. Von Anfang an da. |
-
-!!! note "Fehlt noch"
-    Ab wann sind Judge Meando und der Veteran da?

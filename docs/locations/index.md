@@ -46,6 +46,7 @@ Alle Orte der Stadt. Jeder Ort hat eine eigene Seite mit den Komplizen, Werkzeug
 
 | Ort | Beschreibung |
 | --- | --- |
+| [Motel](motel.md) | Unterkunft von Matt Tucker, Ausgangspunkt des Spiels. |
 | [Hafenkneipe](harbour-bar.md) | Erscheint nicht im Taxi-Menü, vermutlich kein offizieller Ort. |
 | [Containergelände](container-yard.md) | Im Südosten der Stadt. |
 | [Stege](jetties.md) | Drei Stege im Südosten der Stadt. |

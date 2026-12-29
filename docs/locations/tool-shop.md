@@ -2,6 +2,12 @@
 
 **Laden**
 
+## NPCs
+
+| Name | Fundort | Beschreibung |
+| --- | --- | --- |
+| Tim Sellen | Im Werkzeugladen | Werkzeughändler. Von Anfang an da. |
+
 ## Angebot
 
 !!! note "Fehlt noch"
