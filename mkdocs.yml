@@ -75,6 +75,10 @@ nav:
     - locations/harbour.md
     - locations/power-plant.md
     - locations/ministry-of-light.md
+extra_css:
+  - stylesheets/city-map.css
+extra_javascript:
+  - javascripts/city-map.js
 plugins:
   - search
   - i18n:

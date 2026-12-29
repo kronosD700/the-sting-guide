@@ -1,0 +1,42 @@
+{
+  "_info": "Points of the city map. Coordinates as in images/city-map.svg: x 0–936, y 0–624, one grid cell = 78 x 78 (A–L, 1–8). source: click = measured with the overlay, estimate = placed by eye.",
+  "points": [
+    { "type": "heist", "code": "1", "name": { "de": "Tankstelle", "en": "Gas station" }, "x": 345, "y": 450, "page": "locations/gas-station.md", "source": "estimate" },
+    { "type": "heist", "code": "2", "name": { "de": "Tante Emma Laden", "en": "Corner shop" }, "x": 430, "y": 555, "page": "locations/corner-shop.md", "source": "estimate" },
+    { "type": "heist", "code": "3", "name": { "de": "Zeus Kino", "en": "Zeus Cinema" }, "x": 290, "y": 515, "page": "locations/cinema.md", "source": "estimate" },
+    { "type": "heist", "code": "4", "name": { "de": "Jewel's Memorial Hotel", "en": "Jewel's Memorial Hotel" }, "x": 195, "y": 470, "page": "locations/hotel.md", "source": "estimate" },
+    { "type": "heist", "code": "5", "name": { "de": "Gewächshaus", "en": "Greenhouse" }, "x": 485, "y": 210, "page": "locations/greenhouse.md", "source": "estimate" },
+    { "type": "heist", "code": "6", "name": { "de": "Boxclub", "en": "Boxing club" }, "x": 755, "y": 180, "page": "locations/boxing-club.md", "source": "estimate" },
+    { "type": "heist", "code": "7", "name": { "de": "Druckerei", "en": "Print shop" }, "x": 105, "y": 410, "page": "locations/print-shop.md", "source": "estimate" },
+    { "type": "heist", "code": "8", "name": { "de": "Leichenhalle", "en": "Morgue" }, "x": 110, "y": 330, "page": "locations/morgue.md", "source": "estimate" },
+    { "type": "heist", "code": "9", "name": { "de": "Mausoleum", "en": "Mausoleum" }, "x": 585, "y": 205, "page": "locations/mausoleum.md", "source": "estimate" },
+    { "type": "heist", "code": "10", "name": { "de": "Konservenfabrik", "en": "Cannery" }, "x": 785, "y": 400, "page": "locations/cannery.md", "source": "estimate" },
+    { "type": "heist", "code": "11", "name": { "de": "Westend Villa", "en": "Westend Villa" }, "x": 120, "y": 552, "page": "locations/villa.md", "source": "estimate" },
+    { "type": "heist", "code": "12", "name": { "de": "Neo-Büro", "en": "Neo office" }, "x": 345, "y": 328, "page": "locations/neo-office.md", "source": "estimate" },
+    { "type": "heist", "code": "13", "name": { "de": "Museum", "en": "Museum" }, "x": 555, "y": 380, "page": "locations/museum.md", "source": "estimate" },
+    { "type": "heist", "code": "14", "name": { "de": "Bank", "en": "Bank" }, "x": 255, "y": 355, "page": "locations/bank.md", "source": "estimate" },
+    { "type": "heist", "code": "15", "name": { "de": "Kaserne", "en": "Barracks" }, "x": 420, "y": 80, "page": "locations/barracks.md", "source": "estimate" },
+    { "type": "heist", "code": "16", "name": { "de": "Hafen", "en": "Harbour" }, "x": 850, "y": 262, "page": "locations/harbour.md", "source": "estimate" },
+    { "type": "heist", "code": "17", "name": { "de": "Kraftwerk", "en": "Power plant" }, "x": 565, "y": 495, "page": "locations/power-plant.md", "source": "estimate" },
+    { "type": "heist", "code": "18", "name": { "de": "Ministry of Light", "en": "Ministry of Light" }, "x": 465, "y": 290, "page": "locations/ministry-of-light.md", "source": "estimate" },
+
+    { "type": "bar", "code": "K1", "name": { "de": "Brazil Bar", "en": "Brazil Bar" }, "x": 247, "y": 253, "page": "locations/brazil-bar.md", "source": "estimate" },
+    { "type": "bar", "code": "K2", "name": { "de": "Old Brazil Bar", "en": "Old Brazil Bar" }, "x": 395, "y": 433, "page": "locations/old-brazil-bar.md", "source": "estimate" },
+    { "type": "bar", "code": "K3", "name": { "de": "Sammy's Pub", "en": "Sammy's Pub" }, "x": 160, "y": 433, "page": "locations/sammys-pub.md", "source": "estimate" },
+    { "type": "bar", "code": "K4", "name": { "de": "Bully's Pub", "en": "Bully's Pub" }, "x": 525, "y": 135, "page": "locations/bullys-pub.md", "source": "estimate" },
+    { "type": "bar", "code": "K5", "name": { "de": "Hafenkneipe", "en": "Harbour bar" }, "x": 880, "y": 320, "page": "locations/harbour-bar.md", "source": "estimate" },
+
+    { "type": "shop", "code": "L1", "name": { "de": "Werkzeugladen", "en": "Tool shop" }, "x": 432, "y": 488, "page": "locations/tool-shop.md", "source": "estimate" },
+    { "type": "shop", "code": "L2", "name": { "de": "Pfandleihe", "en": "Pawnshop" }, "x": 380, "y": 528, "page": "locations/pawnshop.md", "source": "estimate" },
+    { "type": "shop", "code": "L3", "name": { "de": "Autohändler", "en": "Car dealer" }, "x": 290, "y": 473, "page": "locations/car-dealer.md", "source": "estimate" },
+
+    { "type": "other", "code": "S1", "name": { "de": "Motel", "en": "Motel" }, "x": 469, "y": 460, "page": "locations/motel.md", "source": "click" },
+    { "type": "other", "code": "S2", "name": { "de": "Containergelände", "en": "Container yard" }, "x": 810, "y": 500, "page": "locations/container-yard.md", "source": "estimate" },
+    { "type": "other", "code": "S3", "name": { "de": "Stege", "en": "Jetties" }, "x": 705, "y": 510, "page": "locations/jetties.md", "source": "estimate" },
+    { "type": "other", "code": "S4", "name": { "de": "Slums", "en": "Slums" }, "x": 800, "y": 130, "page": "locations/slums.md", "source": "estimate" },
+    { "type": "other", "code": "S5", "name": { "de": "Platz vor Bank und Neo-Büro", "en": "Square by the bank and the Neo office" }, "x": 315, "y": 350, "page": "locations/square.md", "source": "estimate" },
+    { "type": "other", "code": "S6", "name": { "de": "Zeppelin-Dock", "en": "Zeppelin dock" }, "x": 770, "y": 580, "page": "locations/zeppelin-dock.md", "source": "estimate" },
+
+    { "type": "npc", "name": { "de": "Lisa Moore", "en": "Lisa Moore" }, "x": 398, "y": 535, "page": "npcs.md", "source": "click", "note": { "de": "geht hier auf und ab", "en": "walks back and forth here" } }
+  ]
+}

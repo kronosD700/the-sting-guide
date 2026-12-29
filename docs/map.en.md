@@ -1,8 +1,9 @@
 # City map
 
 Schematic map of the city, drawn by hand after the overview map in the game. The grid (A–L, 1–8) helps with orientation: locations can be given as a cell, such as “F6”.
+Use the checkboxes to show or hide layers. Hovering over a marker shows its name, and clicking it opens its page.
 
-![City map with grid](images/stadtkarte.svg)
+![City map with grid](images/city-map.svg)
 
 ## Legend
 
@@ -41,7 +42,7 @@ Schematic map of the city, drawn by hand after the overview map in the game. The
 | L1 | [Tool shop](locations/tool-shop.md) | F7 |
 | L2 | [Pawnshop](locations/pawnshop.md) | E7 |
 | L3 | [Car dealer](locations/car-dealer.md) | D7 |
-| S1 | [Motel](locations/motel.md) | F6/G6 |
+| S1 | [Motel](locations/motel.md) | G6 |
 | S2 | [Container yard](locations/container-yard.md) | K7 |
 | S3 | [Jetties](locations/jetties.md) | I7–J8 |
 | S4 | [Slums](locations/slums.md) | J2/K2 |

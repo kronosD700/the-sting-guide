@@ -1,0 +1,47 @@
+/* Interactive city map (see javascripts/city-map.js) */
+.city-map {
+  position: relative;
+  max-width: 964px;
+}
+.city-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.city-map__layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.city-map__point {
+  cursor: pointer;
+}
+.city-map__point:hover circle,
+.city-map__point:hover rect,
+.city-map__point:focus circle,
+.city-map__point:focus rect {
+  stroke: #ffd54f;
+  stroke-width: 3;
+}
+.city-map__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 1.1rem;
+  margin: 0.6rem 0;
+  font-size: 0.75rem;
+}
+.city-map__controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+.city-map__swatch {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}

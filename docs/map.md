@@ -1,8 +1,9 @@
 # Stadtkarte
 
 Schematische Karte der Stadt, selbst gezeichnet nach der Übersichtskarte im Spiel. Das Raster (A–L, 1–8) dient zur Orientierung: Fundorte lassen sich damit als Feld angeben, etwa „F6“.
+Über die Häkchen lassen sich einzelne Ebenen ein- und ausblenden. Fährt man mit der Maus über eine Markierung, erscheint ihr Name, ein Klick öffnet die zugehörige Seite.
 
-![Stadtkarte mit Raster](images/stadtkarte.svg)
+![Stadtkarte mit Raster](images/city-map.svg)
 
 ## Legende
 
@@ -41,7 +42,7 @@ Schematische Karte der Stadt, selbst gezeichnet nach der Übersichtskarte im Spi
 | L1 | [Werkzeugladen](locations/tool-shop.md) | F7 |
 | L2 | [Pfandleihe](locations/pawnshop.md) | E7 |
 | L3 | [Autohändler](locations/car-dealer.md) | D7 |
-| S1 | [Motel](locations/motel.md) | F6/G6 |
+| S1 | [Motel](locations/motel.md) | G6 |
 | S2 | [Containergelände](locations/container-yard.md) | K7 |
 | S3 | [Stege](locations/jetties.md) | I7–J8 |
 | S4 | [Slums](locations/slums.md) | J2/K2 |

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 650" width="964" height="650" font-family="Arial, Helvetica, sans-serif">
+  <!-- Schematic city map, own drawing. Grid: 12 x 8 cells of 78 px (A–L, 1–8). Markers come from data/map.json via javascripts/city-map.js. -->
+  <rect width="964" height="650" fill="#34465a"/>
+  <g transform="translate(24,20)">
+    <!-- Stadtfläche -->
+    <path d="M75 232 H180 V185 H360 V15 H520 V62 H600 V40 H905 V215 H740 V330 H915 V470 H885 V610 H700 V490 H610 V525 H490 V600 H310 V560 H15 V465 H60 V430 H75 Z" fill="#ead7bd" stroke="#f7efe2" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Grünflächen -->
+    <g fill="#8fbf74">
+      <path d="M15 465 H130 V510 H247 V560 H15 Z"/>
+      <rect x="455" y="165" width="170" height="80" rx="4"/>
+      <rect x="197" y="415" width="63" height="25" rx="3"/>
+    </g>
+    <!-- Straßen (vereinfacht) -->
+    <g fill="none" stroke="#fff7de" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M85 390 H915"/>
+      <path d="M80 300 H410"/>
+      <path d="M190 195 H500"/>
+      <path d="M385 120 H900"/>
+      <path d="M120 460 H900"/>
+      <path d="M260 540 H480"/>
+      <path d="M100 235 V460"/>
+      <path d="M200 300 V520"/>
+      <path d="M300 195 V545"/>
+      <path d="M390 120 V595"/>
+      <path d="M470 230 V460"/>
+      <path d="M600 120 V470"/>
+      <path d="M700 120 V480"/>
+      <path d="M850 330 V470"/>
+      <path d="M800 470 V600"/>
+    </g>
+    <!-- Stege -->
+    <g stroke="#f7efe2" stroke-width="6" stroke-linecap="square">
+      <path d="M655 515 H700"/>
+      <path d="M655 530 H700"/>
+      <path d="M655 545 H700"/>
+    </g>
+    <!-- Raster -->
+    <g stroke="#2b3a4a" stroke-opacity="0.35" stroke-width="1">
+      <path d="M78 0 V624 M156 0 V624 M234 0 V624 M312 0 V624 M390 0 V624 M468 0 V624 M546 0 V624 M624 0 V624 M702 0 V624 M780 0 V624 M858 0 V624"/>
+      <path d="M0 78 H936 M0 156 H936 M0 234 H936 M0 312 H936 M0 390 H936 M0 468 H936 M0 546 H936"/>
+    </g>
+    <rect width="936" height="624" fill="none" stroke="#2b3a4a" stroke-opacity="0.6"/>
+  </g>
+  <!-- Rasterbeschriftung -->
+  <g font-size="12" font-weight="bold" fill="#dfe7ef" text-anchor="middle">
+    <text x="63" y="14">A</text><text x="141" y="14">B</text><text x="219" y="14">C</text><text x="297" y="14">D</text><text x="375" y="14">E</text><text x="453" y="14">F</text><text x="531" y="14">G</text><text x="609" y="14">H</text><text x="687" y="14">I</text><text x="765" y="14">J</text><text x="843" y="14">K</text><text x="921" y="14">L</text>
+    <text x="12" y="63">1</text><text x="12" y="141">2</text><text x="12" y="219">3</text><text x="12" y="297">4</text><text x="12" y="375">5</text><text x="12" y="453">6</text><text x="12" y="531">7</text><text x="12" y="609">8</text>
+  </g>
+</svg>
