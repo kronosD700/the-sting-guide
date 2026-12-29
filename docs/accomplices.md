@@ -34,8 +34,8 @@ Ausschalten von **Alarmanlagen** an. **Tempo** ist die Laufgeschwindigkeit, **Tr
 | Bingo Bulbhead | [1](chapters.md#kapitel-1) | Hinter dem [Kino](locations/cinema.md) | 25 kg | 12 % | 0 % | 5 % | 110 % |
 | Elvira Bun | [1](chapters.md#kapitel-1) | [Hafenkneipe](locations/harbour-bar.md) | 20 kg | 3 % | 13 % | 0 % | 105 % |
 | Bruno Jackson | [1](chapters.md#kapitel-1) | Innenhof des [Hotels](locations/hotel.md) | 20 kg | 0 % | 4 % | 14 % | 60 % |
-| Zack Bloodhound | [≤ 2](chapters.md#kapitel-2) | [Stege](locations/jetties.md) bei den Container-Kränen, nördlich der Konservenfabrik | 15 kg | 21 % | 23 % | 20 % | 120 % |
-| Nick Dogface | [≤ 2](chapters.md#kapitel-2) | [Containergelände](locations/container-yard.md) an der Doppeltür, nördlich der Konservenfabrik | 35 kg | 13 % | 20 % | 21 % | 100 % |
+| Zack Bloodhound | [≤ 2](chapters.md#kapitel-2) | [Stege](locations/jetties.md) bei den Container-Kränen, südlich der Konservenfabrik | 15 kg | 21 % | 23 % | 20 % | 120 % |
+| Nick Dogface | [≤ 2](chapters.md#kapitel-2) | [Containergelände](locations/container-yard.md) an der Doppeltür, südlich der Konservenfabrik | 35 kg | 13 % | 20 % | 21 % | 100 % |
 | Phil Lake | [≤ 2](chapters.md#kapitel-2) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 5 % | 35 % | 2 % | 95 % |
 | Matt Magoo | [≤ 2](chapters.md#kapitel-2) | [Old Brazil Bar](locations/old-brazil-bar.md) | 45 kg | 29 % | 3 % | 9 % | 120 % |
 | Sister Nancy | [≤ 2](chapters.md#kapitel-2) | Unterhalb der [Tankstelle](locations/gas-station.md) | 20 kg | 19 % | 21 % | 23 % | 80 % |

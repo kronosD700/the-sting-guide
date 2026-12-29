@@ -10,7 +10,7 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 
 | Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Zack Bloodhound | [≤ 2](../chapters.md#kapitel-2) | Stege bei den Container-Kränen, nördlich der Konservenfabrik |
+| Zack Bloodhound | [≤ 2](../chapters.md#kapitel-2) | Stege bei den Container-Kränen, südlich der Konservenfabrik |
 
 ## Werkzeug
 

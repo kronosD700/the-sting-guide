@@ -66,8 +66,8 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 
 | Name | Location |
 | --- | --- |
-| Zack Bloodhound | [Jetties](locations/jetties.md) by the container cranes, north of the cannery |
-| Nick Dogface | [Container yard](locations/container-yard.md) by the double door, north of the cannery |
+| Zack Bloodhound | [Jetties](locations/jetties.md) by the container cranes, south of the cannery |
+| Nick Dogface | [Container yard](locations/container-yard.md) by the double door, south of the cannery |
 | Phil Lake | [Sammy's Pub](locations/sammys-pub.md) |
 | Matt Magoo | [Old Brazil Bar](locations/old-brazil-bar.md) |
 | Sister Nancy | Below the [gas station](locations/gas-station.md) |

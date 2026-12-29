@@ -34,8 +34,8 @@ The percentages are their skill at opening **locks** and **safes** and at disabl
 | Bingo Bulbhead | [1](chapters.md#kapitel-1) | Behind the [cinema](locations/cinema.md) | 25 kg | 12 % | 0 % | 5 % | 110 % |
 | Elvira Bun | [1](chapters.md#kapitel-1) | [Harbour bar](locations/harbour-bar.md) | 20 kg | 3 % | 13 % | 0 % | 105 % |
 | Bruno Jackson | [1](chapters.md#kapitel-1) | [Hotel](locations/hotel.md) courtyard | 20 kg | 0 % | 4 % | 14 % | 60 % |
-| Zack Bloodhound | [≤ 2](chapters.md#kapitel-2) | [Jetties](locations/jetties.md) by the container cranes, north of the cannery | 15 kg | 21 % | 23 % | 20 % | 120 % |
-| Nick Dogface | [≤ 2](chapters.md#kapitel-2) | [Container yard](locations/container-yard.md) by the double door, north of the cannery | 35 kg | 13 % | 20 % | 21 % | 100 % |
+| Zack Bloodhound | [≤ 2](chapters.md#kapitel-2) | [Jetties](locations/jetties.md) by the container cranes, south of the cannery | 15 kg | 21 % | 23 % | 20 % | 120 % |
+| Nick Dogface | [≤ 2](chapters.md#kapitel-2) | [Container yard](locations/container-yard.md) by the double door, south of the cannery | 35 kg | 13 % | 20 % | 21 % | 100 % |
 | Phil Lake | [≤ 2](chapters.md#kapitel-2) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 5 % | 35 % | 2 % | 95 % |
 | Matt Magoo | [≤ 2](chapters.md#kapitel-2) | [Old Brazil Bar](locations/old-brazil-bar.md) | 45 kg | 29 % | 3 % | 9 % | 120 % |
 | Sister Nancy | [≤ 2](chapters.md#kapitel-2) | Below the [gas station](locations/gas-station.md) | 20 kg | 19 % | 21 % | 23 % | 80 % |

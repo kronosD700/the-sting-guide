@@ -30,6 +30,7 @@ markdown_extensions:
       permalink: true
 nav:
   - Start: index.md
+  - Karte: map.md
   - Kapitel: chapters.md
   - Komplizen: accomplices.md
   - Werkzeug: tools.md
@@ -93,6 +94,7 @@ plugins:
           site_description: Unofficial player guide for The Sting! (Der Clou! 2)
           nav_translations:
             Start: Home
+            Karte: Map
             Komplizen: Accomplices
             Werkzeug: Tools
             Orte: Locations

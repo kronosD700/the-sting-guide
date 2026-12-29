@@ -1,6 +1,7 @@
 # Locations
 
 All locations in the city. Each location has its own page listing the accomplices, tools and NPCs found there.
+The [city map](../map.md) shows where they are.
 
 ## Bars
 

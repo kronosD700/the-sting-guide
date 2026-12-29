@@ -10,7 +10,7 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 
 | Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Nick Dogface | [≤ 2](../chapters.md#kapitel-2) | Containergelände an der Doppeltür, nördlich der Konservenfabrik |
+| Nick Dogface | [≤ 2](../chapters.md#kapitel-2) | Containergelände an der Doppeltür, südlich der Konservenfabrik |
 
 ## Werkzeug
 

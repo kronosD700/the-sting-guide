@@ -8,6 +8,7 @@ Unofficial player guide for **The Sting!** (German: *Der Clou! 2*, Neo Software,
 | [Accomplices](accomplices.md) | All accomplices with location, chapter and skills |
 | [Tools](tools.md) | Free tools and where to find them |
 | [Vehicles](vehicles.md) | Vehicles and their stats |
+| [City map](map.md) | Map with grid and all locations |
 | [Locations](locations/index.md) | Bars, shops and all heist targets |
 | [Heists](heists/index.md) | The 18 heist targets at a glance |
 | [NPCs](npcs.md) | Important side characters |

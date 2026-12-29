@@ -1,6 +1,7 @@
 # Orte
 
 Alle Orte der Stadt. Jeder Ort hat eine eigene Seite mit den Komplizen, Werkzeugen und NPCs, die dort zu finden sind.
+Wo die Orte liegen, zeigt die [Stadtkarte](../map.md).
 
 ## Kneipen
 

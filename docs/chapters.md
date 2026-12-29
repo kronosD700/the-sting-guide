@@ -66,8 +66,8 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 
 | Name | Fundort |
 | --- | --- |
-| Zack Bloodhound | [Stege](locations/jetties.md) bei den Container-Kränen, nördlich der Konservenfabrik |
-| Nick Dogface | [Containergelände](locations/container-yard.md) an der Doppeltür, nördlich der Konservenfabrik |
+| Zack Bloodhound | [Stege](locations/jetties.md) bei den Container-Kränen, südlich der Konservenfabrik |
+| Nick Dogface | [Containergelände](locations/container-yard.md) an der Doppeltür, südlich der Konservenfabrik |
 | Phil Lake | [Sammy's Pub](locations/sammys-pub.md) |
 | Matt Magoo | [Old Brazil Bar](locations/old-brazil-bar.md) |
 | Sister Nancy | Unterhalb der [Tankstelle](locations/gas-station.md) |

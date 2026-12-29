@@ -10,7 +10,7 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 | Name | Chapter | Location |
 | --- | --- | --- |
-| Nick Dogface | [≤ 2](../chapters.md#kapitel-2) | Container yard by the double door, north of the cannery |
+| Nick Dogface | [≤ 2](../chapters.md#kapitel-2) | Container yard by the double door, south of the cannery |
 
 ## Tools
 

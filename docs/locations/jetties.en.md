@@ -10,7 +10,7 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 | Name | Chapter | Location |
 | --- | --- | --- |
-| Zack Bloodhound | [≤ 2](../chapters.md#kapitel-2) | Jetties by the container cranes, north of the cannery |
+| Zack Bloodhound | [≤ 2](../chapters.md#kapitel-2) | Jetties by the container cranes, south of the cannery |
 
 ## Tools
 
