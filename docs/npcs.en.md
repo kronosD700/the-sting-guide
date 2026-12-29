@@ -6,8 +6,8 @@ The **Chapter** column works the same way as for [accomplices](accomplices.md): 
 | Name | Location | Talkable | Chapter | Description |
 | --- | --- | --- | --- | --- |
 | Judge Meando | Walks back and forth on the [square](locations/square.md) between the [Neo office](locations/neo-office.md) and the [bank](locations/bank.md) | Yes | ? | Director of the bank |
-| Marcus Zajic | At the [Zeus Cinema](locations/cinema.md) | Yes | [1](chapters.md#kapitel-1) | Guards the cinema. Present from the start. |
 | Veteran | To the left of the main stairs of the [Neo office](locations/neo-office.md) | Yes | ? | Talking to him lowers your criminal record, but only once. |
+| Marcus Zajic | At the [Zeus Cinema](locations/cinema.md) | Yes | [1](chapters.md#kapitel-1) | Guards the cinema. Present from the start. |
 
 !!! note "Missing"
     When do Judge Meando and the veteran first appear?

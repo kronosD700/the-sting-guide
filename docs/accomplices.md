@@ -35,7 +35,6 @@ Ausschalten von **Alarmanlagen** an. **Tempo** ist die Laufgeschwindigkeit, **Tr
 | Elvira Bun | [1](chapters.md#kapitel-1) | [Hafenkneipe](locations/harbour-bar.md) | 20 kg | 3 % | 13 % | 0 % | 105 % |
 | Bruno Jackson | [1](chapters.md#kapitel-1) | Innenhof des [Hotels](locations/hotel.md) | 20 kg | 0 % | 4 % | 14 % | 60 % |
 | Zack Bloodhound | [≤ 2](chapters.md#kapitel-2) | [Stege](locations/jetties.md) bei den Container-Kränen, nördlich der Konservenfabrik | 15 kg | 21 % | 23 % | 20 % | 120 % |
-| Santa Claws | [≥ 3](chapters.md#ohne-kapitel) | [Platz vor Bank und Neo-Büro](locations/square.md) | 40 kg | 30 % | 0 % | 0 % | 90 % |
 | Nick Dogface | [≤ 2](chapters.md#kapitel-2) | [Containergelände](locations/container-yard.md) an der Doppeltür, nördlich der Konservenfabrik | 35 kg | 13 % | 20 % | 21 % | 100 % |
 | Phil Lake | [≤ 2](chapters.md#kapitel-2) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 5 % | 35 % | 2 % | 95 % |
 | Matt Magoo | [≤ 2](chapters.md#kapitel-2) | [Old Brazil Bar](locations/old-brazil-bar.md) | 45 kg | 29 % | 3 % | 9 % | 120 % |
@@ -58,5 +57,6 @@ Ausschalten von **Alarmanlagen** an. **Tempo** ist die Laufgeschwindigkeit, **Tr
 | Greg Penhead | [≤ 4](chapters.md#kapitel-4) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 25 % | 85 % | 20 % | 110 % |
 | Gerald Piper | [≤ 4](chapters.md#kapitel-4) | [Zeppelin-Dock](locations/zeppelin-dock.md) (Kartenecke) | 35 kg | 25 % | 45 % | 63 % | 90 % |
 | Paul Pizzaface | [≤ 4](chapters.md#kapitel-4) | [Brazil Bar](locations/brazil-bar.md) | 40 kg | 30 % | 38 % | 89 % | 85 % |
+| Santa Claws | [≥ 3](chapters.md#ohne-kapitel) | [Platz vor Bank und Neo-Büro](locations/square.md) | 40 kg | 30 % | 0 % | 0 % | 90 % |
 
 [^1]: Schreibweise unsicher.
