@@ -16,34 +16,34 @@ Ausschalten von **Alarmanlagen** an. **Tempo** ist die Laufgeschwindigkeit, **Tr
 
 ## Alle Komplizen
 
-| Name | Verfügbar | Fundort | Traglast | Schloss | Safe | Alarm | Tempo |
+| Name | Kapitel | Fundort | Traglast | Schloss | Safe | Alarm | Tempo |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Bingo Bulbhead | Kap. 1 | Hinter dem [Kino](locations/cinema.md) | 25 kg | 12 % | 0 % | 5 % | 110 % |
-| Elvira Bun | Kap. 1 | [Hafenkneipe](locations/harbour-bar.md) | 20 kg | 3 % | 13 % | 0 % | 105 % |
-| Bruno Jackson | Kap. 1 | Innenhof des [Hotels](locations/hotel.md) | 20 kg | 0 % | 4 % | 14 % | 60 % |
-| Zack Bloodhound | Kap. 2 | [Stege](locations/jetties.md) bei den Container-Kränen, nördlich der Konservenfabrik | 15 kg | 21 % | 23 % | 20 % | 120 % |
-| Santa Claws | Kap. 2 | [Platz vor Bank und Neo-Büro](locations/square.md) | 40 kg | 30 % | 0 % | 0 % | 90 % |
-| Nick Dogface | Kap. 2 | [Containergelände](locations/container-yard.md) an der Doppeltür, nördlich der Konservenfabrik | 35 kg | 13 % | 20 % | 21 % | 100 % |
-| Phil Lake | Kap. 2 | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 5 % | 35 % | 2 % | 95 % |
-| Matt Magoo | Kap. 2 | [Old Brazil Bar](locations/old-brazil-bar.md) | 45 kg | 29 % | 3 % | 9 % | 120 % |
-| Sister Nancy | Kap. 2 | Unterhalb der [Tankstelle](locations/gas-station.md) | 20 kg | 19 % | 21 % | 23 % | 80 % |
-| Suzi Napkins | Kap. 2 | [Villa](locations/villa.md) | 48 kg | 5 % | 38 % | 5 % | 100 % |
-| Simon Trench | Kap. 2 | [Sammy's Pub](locations/sammys-pub.md) | 40 kg | 0 % | 8 % | 38 % | 70 % |
-| Bobby Beaver | Kap. 3 | [Brazil Bar](locations/brazil-bar.md) | 25 kg | 15 % | 68 % | 26 % | 80 % |
-| Eric Boredom | Kap. 3 | [Brazil Bar](locations/brazil-bar.md) | 35 kg | 64 % | 23 % | 12 % | 100 % |
-| Dan Dumbhole | Kap. 3 | [Brazil Bar](locations/brazil-bar.md) | 20 kg | 35 % | 50 % | 33 % | 60 % |
-| John Freitag | Kap. 3 | Pavillon nördlich der [Villa](locations/villa.md) | 30 kg | 92 % | 29 % | 45 % | 105 % |
-| John Goth | Kap. 3 | [Bully's Pub](locations/bullys-pub.md) | 45 kg | 26 % | 32 % | 71 % | 120 % |
-| Harry Halfbacken | Kap. 3 | [Sammy's Pub](locations/sammys-pub.md) | 30 kg | 15 % | 15 % | 13 % | 95 % |
-| Carmen Sanders | Kap. 3 | [Sammy's Pub](locations/sammys-pub.md) | 15 kg | 27 % | 25 % | 63 % | 120 % |
-| David Shaggy | Kap. 3 | [Old Brazil Bar](locations/old-brazil-bar.md) | 30 kg | 15 % | 14 % | 18 % | 110 % |
-| Frank Stein | Kap. 3 | Hinter dem [Gewächshaus](locations/greenhouse.md) | 85 kg | 75 % | 3 % | 2 % | 40 % |
-| Winnie Wim | Kap. 3 | Südlich der [Villa](locations/villa.md), hinter dem Gehweg | 25 kg | 25 % | 20 % | 45 % | 115 % |
-| Martin Bulldozer | Kap. 4 | [Sammy's Pub](locations/sammys-pub.md) | 40 kg | 25 % | 28 % | 43 % | 90 % |
-| Luigi Corleono[^1] | Kap. 4 | [Sammy's Pub](locations/sammys-pub.md) | 30 kg | 65 % | 71 % | 20 % | 105 % |
-| Hob Fatface | Kap. 4 | [Sammy's Pub](locations/sammys-pub.md) | 40 kg | 63 % | 96 % | 20 % | 95 % |
-| Greg Penhead | Kap. 4 | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 25 % | 85 % | 20 % | 110 % |
-| Gerald Piper | Kap. 4 | [Zeppelin-Dock](locations/zeppelin-dock.md) (Kartenecke) | 35 kg | 25 % | 45 % | 63 % | 90 % |
-| Paul Pizzaface | Kap. 4 | [Brazil Bar](locations/brazil-bar.md) | 40 kg | 30 % | 38 % | 89 % | 85 % |
+| Bingo Bulbhead | [1](chapters.md#kapitel-1) | Hinter dem [Kino](locations/cinema.md) | 25 kg | 12 % | 0 % | 5 % | 110 % |
+| Elvira Bun | [1](chapters.md#kapitel-1) | [Hafenkneipe](locations/harbour-bar.md) | 20 kg | 3 % | 13 % | 0 % | 105 % |
+| Bruno Jackson | [1](chapters.md#kapitel-1) | Innenhof des [Hotels](locations/hotel.md) | 20 kg | 0 % | 4 % | 14 % | 60 % |
+| Zack Bloodhound | [2](chapters.md#kapitel-2) | [Stege](locations/jetties.md) bei den Container-Kränen, nördlich der Konservenfabrik | 15 kg | 21 % | 23 % | 20 % | 120 % |
+| Santa Claws | [2](chapters.md#kapitel-2) | [Platz vor Bank und Neo-Büro](locations/square.md) | 40 kg | 30 % | 0 % | 0 % | 90 % |
+| Nick Dogface | [2](chapters.md#kapitel-2) | [Containergelände](locations/container-yard.md) an der Doppeltür, nördlich der Konservenfabrik | 35 kg | 13 % | 20 % | 21 % | 100 % |
+| Phil Lake | [2](chapters.md#kapitel-2) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 5 % | 35 % | 2 % | 95 % |
+| Matt Magoo | [2](chapters.md#kapitel-2) | [Old Brazil Bar](locations/old-brazil-bar.md) | 45 kg | 29 % | 3 % | 9 % | 120 % |
+| Sister Nancy | [2](chapters.md#kapitel-2) | Unterhalb der [Tankstelle](locations/gas-station.md) | 20 kg | 19 % | 21 % | 23 % | 80 % |
+| Suzi Napkins | [2](chapters.md#kapitel-2) | [Villa](locations/villa.md) | 48 kg | 5 % | 38 % | 5 % | 100 % |
+| Simon Trench | [2](chapters.md#kapitel-2) | [Sammy's Pub](locations/sammys-pub.md) | 40 kg | 0 % | 8 % | 38 % | 70 % |
+| Bobby Beaver | [3](chapters.md#kapitel-3) | [Brazil Bar](locations/brazil-bar.md) | 25 kg | 15 % | 68 % | 26 % | 80 % |
+| Eric Boredom | [3](chapters.md#kapitel-3) | [Brazil Bar](locations/brazil-bar.md) | 35 kg | 64 % | 23 % | 12 % | 100 % |
+| Dan Dumbhole | [3](chapters.md#kapitel-3) | [Brazil Bar](locations/brazil-bar.md) | 20 kg | 35 % | 50 % | 33 % | 60 % |
+| John Freitag | [3](chapters.md#kapitel-3) | Pavillon nördlich der [Villa](locations/villa.md) | 30 kg | 92 % | 29 % | 45 % | 105 % |
+| John Goth | [3](chapters.md#kapitel-3) | [Bully's Pub](locations/bullys-pub.md) | 45 kg | 26 % | 32 % | 71 % | 120 % |
+| Harry Halfbacken | [3](chapters.md#kapitel-3) | [Sammy's Pub](locations/sammys-pub.md) | 30 kg | 15 % | 15 % | 13 % | 95 % |
+| Carmen Sanders | [3](chapters.md#kapitel-3) | [Sammy's Pub](locations/sammys-pub.md) | 15 kg | 27 % | 25 % | 63 % | 120 % |
+| David Shaggy | [3](chapters.md#kapitel-3) | [Old Brazil Bar](locations/old-brazil-bar.md) | 30 kg | 15 % | 14 % | 18 % | 110 % |
+| Frank Stein | [3](chapters.md#kapitel-3) | Hinter dem [Gewächshaus](locations/greenhouse.md) | 85 kg | 75 % | 3 % | 2 % | 40 % |
+| Winnie Wim | [3](chapters.md#kapitel-3) | Südlich der [Villa](locations/villa.md), hinter dem Gehweg | 25 kg | 25 % | 20 % | 45 % | 115 % |
+| Martin Bulldozer | [4](chapters.md#kapitel-4) | [Sammy's Pub](locations/sammys-pub.md) | 40 kg | 25 % | 28 % | 43 % | 90 % |
+| Luigi Corleono[^1] | [4](chapters.md#kapitel-4) | [Sammy's Pub](locations/sammys-pub.md) | 30 kg | 65 % | 71 % | 20 % | 105 % |
+| Hob Fatface | [4](chapters.md#kapitel-4) | [Sammy's Pub](locations/sammys-pub.md) | 40 kg | 63 % | 96 % | 20 % | 95 % |
+| Greg Penhead | [4](chapters.md#kapitel-4) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 25 % | 85 % | 20 % | 110 % |
+| Gerald Piper | [4](chapters.md#kapitel-4) | [Zeppelin-Dock](locations/zeppelin-dock.md) (Kartenecke) | 35 kg | 25 % | 45 % | 63 % | 90 % |
+| Paul Pizzaface | [4](chapters.md#kapitel-4) | [Brazil Bar](locations/brazil-bar.md) | 40 kg | 30 % | 38 % | 89 % | 85 % |
 
 [^1]: Schreibweise unsicher.
