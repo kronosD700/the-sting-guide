@@ -10,15 +10,6 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 | --- | --- | --- |
 | Bruno Jackson | [1](../chapters.md#kapitel-1) | Innenhof des Hotels |
 
-## Werkzeug
-
-Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).
-
-| Werkzeug | Fundort | Kapitel |
-| --- | --- | --- |
-| Axt | Unteres Zimmer im Hotel, am Tisch | [1](../chapters.md#kapitel-1) |
-| Brecheisen | Oberes Zimmer im Hotel, am Tisch | [1](../chapters.md#kapitel-1) |
-
 ## Coup {#coup}
 
 !!! note "Fehlt noch"

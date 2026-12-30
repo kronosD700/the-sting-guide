@@ -31,12 +31,23 @@
     { "type": "shop", "code": "L3", "name": { "de": "Autohändler", "en": "Car dealer" }, "x": 290, "y": 473, "page": "locations/car-dealer.md", "source": "estimate" },
 
     { "type": "other", "code": "S1", "name": { "de": "Motel", "en": "Motel" }, "x": 469, "y": 460, "page": "locations/motel.md", "source": "click" },
-    { "type": "other", "code": "S2", "name": { "de": "Containergelände", "en": "Container yard" }, "x": 810, "y": 500, "page": "locations/container-yard.md", "source": "estimate" },
-    { "type": "other", "code": "S3", "name": { "de": "Stege", "en": "Jetties" }, "x": 705, "y": 510, "page": "locations/jetties.md", "source": "estimate" },
-    { "type": "other", "code": "S4", "name": { "de": "Slums", "en": "Slums" }, "x": 800, "y": 130, "page": "locations/slums.md", "source": "estimate" },
+    { "type": "other", "code": "S2", "name": { "de": "Containergelände", "en": "Container yard" }, "x": 848, "y": 494, "page": "locations/container-yard.md", "source": "click" },
+    { "type": "other", "code": "S3", "name": { "de": "Stege", "en": "Jetties" }, "x": 746, "y": 531, "page": "locations/jetties.md", "source": "click" },
+    { "type": "other", "code": "S4", "name": { "de": "Sector 16", "en": "Sector 16" }, "x": 773, "y": 134, "page": "locations/sector-16.md", "source": "click" },
     { "type": "other", "code": "S5", "name": { "de": "Platz vor Bank und Neo-Büro", "en": "Square by the bank and the Neo office" }, "x": 315, "y": 350, "page": "locations/square.md", "source": "estimate" },
-    { "type": "other", "code": "S6", "name": { "de": "Zeppelin-Dock", "en": "Zeppelin dock" }, "x": 770, "y": 580, "page": "locations/zeppelin-dock.md", "source": "estimate" },
+    { "type": "other", "code": "S6", "name": { "de": "Zeppelin-Dock", "en": "Zeppelin dock" }, "x": 753, "y": 579, "page": "locations/zeppelin-dock.md", "source": "click" },
 
-    { "type": "npc", "name": { "de": "Lisa Moore", "en": "Lisa Moore" }, "x": 398, "y": 535, "page": "npcs.md", "source": "click", "note": { "de": "geht hier auf und ab", "en": "walks back and forth here" } }
+    { "type": "tool", "name": { "de": "Axt", "en": "Axe" }, "x": 463, "y": 453, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Bohrmaschine", "en": "Power drill" }, "x": 414, "y": 145, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Brecheisen", "en": "Crowbar" }, "x": 475, "y": 455, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Dietrich", "en": "Lockpick" }, "x": 863, "y": 517, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Handbohrer", "en": "Hand drill" }, "x": 162, "y": 400, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Kernbohrer", "en": "Core drill" }, "x": 549, "y": 101, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Schneidbrenner", "en": "Cutting torch" }, "x": 691, "y": 536, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Spitzhacke", "en": "Pickaxe" }, "x": 525, "y": 148, "page": "tools.md", "source": "click" },
+
+    { "type": "npc", "name": { "de": "Lisa Moore", "en": "Lisa Moore" }, "x": 398, "y": 535, "page": "npcs.md", "source": "click", "note": { "de": "geht hier auf und ab", "en": "walks back and forth here" } },
+    { "type": "npc", "name": { "de": "Handsome Pete", "en": "Handsome Pete" }, "x": 251, "y": 484, "page": "npcs.md", "source": "click" },
+    { "type": "npc", "name": { "de": "Barrel Bearer", "en": "Barrel Bearer" }, "x": 807, "y": 120, "page": "npcs.md", "source": "click" }
   ]
 }

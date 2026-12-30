@@ -51,6 +51,6 @@ Wo die Orte liegen, zeigt die [Stadtkarte](../map.md).
 | [Hafenkneipe](harbour-bar.md) | Erscheint nicht im Taxi-Menü, vermutlich kein offizieller Ort. |
 | [Containergelände](container-yard.md) | Im Südosten der Stadt. |
 | [Stege](jetties.md) | Drei Stege im Südosten der Stadt. |
-| [Slums](slums.md) | Nördlich des Boxclubs. |
+| [Sector 16](sector-16.md) | Im Norden der Stadt, nördlich des Boxclubs. |
 | [Platz vor Bank und Neo-Büro](square.md) | Gemeinsamer Platz vor dem Neo-Büro und der Bank. |
 | [Zeppelin-Dock](zeppelin-dock.md) | In einer Ecke der Karte. |

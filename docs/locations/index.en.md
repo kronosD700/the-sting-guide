@@ -51,6 +51,6 @@ The [city map](../map.md) shows where they are.
 | [Harbour bar](harbour-bar.md) | Does not appear in the taxi menu, probably not an official location. |
 | [Container yard](container-yard.md) | In the south-east of the city. |
 | [Jetties](jetties.md) | Three jetties in the south-east of the city. |
-| [Slums](slums.md) | North of the boxing club. |
+| [Sector 16](sector-16.md) | In the north of the city, north of the boxing club. |
 | [Square by the bank and the Neo office](square.md) | Shared square in front of the Neo office and the bank. |
 | [Zeppelin dock](zeppelin-dock.md) | In a corner of the map. |

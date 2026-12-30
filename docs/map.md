@@ -45,7 +45,7 @@ Schematische Karte der Stadt, selbst gezeichnet nach der Übersichtskarte im Spi
 | S1 | [Motel](locations/motel.md) | G6 |
 | S2 | [Containergelände](locations/container-yard.md) | K7 |
 | S3 | [Stege](locations/jetties.md) | I7–J8 |
-| S4 | [Slums](locations/slums.md) | J2/K2 |
+| S4 | [Sector 16](locations/sector-16.md) | J2 |
 | S5 | [Platz vor Bank und Neo-Büro](locations/square.md) | E5 |
 | S6 | [Zeppelin-Dock](locations/zeppelin-dock.md) | J8/K8 |
 

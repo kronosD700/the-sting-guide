@@ -10,15 +10,6 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 | --- | --- | --- |
 | Bruno Jackson | [1](../chapters.md#kapitel-1) | Hotel courtyard |
 
-## Tools
-
-Free tools here or nearby (see [Tools](../tools.md)).
-
-| Tool | Location | Chapter |
-| --- | --- | --- |
-| Axe | Lower room in the hotel, on the table | [1](../chapters.md#kapitel-1) |
-| Crowbar | Upper room in the hotel, on the table | [1](../chapters.md#kapitel-1) |
-
 ## Heist {#coup}
 
 !!! note "Missing"

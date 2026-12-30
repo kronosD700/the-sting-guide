@@ -3,7 +3,7 @@
   <rect width="964" height="650" fill="#34465a"/>
   <g transform="translate(24,20)">
     <!-- Stadtfläche -->
-    <path d="M75 232 H180 V185 H360 V15 H520 V62 H600 V40 H905 V215 H740 V330 H915 V470 H885 V610 H700 V490 H610 V525 H490 V600 H310 V560 H15 V465 H60 V430 H75 Z" fill="#ead7bd" stroke="#f7efe2" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M75 232 H180 V185 H360 V15 H520 V62 H600 V40 H905 V215 H740 V330 H915 V470 H885 V610 H727 V490 H610 V525 H490 V600 H310 V560 H15 V465 H60 V430 H75 Z" fill="#ead7bd" stroke="#f7efe2" stroke-width="3" stroke-linejoin="round"/>
     <!-- Grünflächen -->
     <g fill="#8fbf74">
       <path d="M15 465 H130 V510 H247 V560 H15 Z"/>
@@ -30,9 +30,9 @@
     </g>
     <!-- Stege -->
     <g stroke="#f7efe2" stroke-width="6" stroke-linecap="square">
-      <path d="M655 515 H700"/>
-      <path d="M655 530 H700"/>
-      <path d="M655 545 H700"/>
+      <path d="M675 515 H727"/>
+      <path d="M675 529 H727"/>
+      <path d="M675 550 H727"/>
     </g>
     <!-- Raster -->
     <g stroke="#2b3a4a" stroke-opacity="0.35" stroke-width="1">
