@@ -245,5 +245,5 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 
 ## Not yet assigned to a chapter {#ohne-kapitel}
 
-- Hammer (After a few heists): not yet by the bins in [Sector 16](locations/sector-16.md) in chapter 1
+- Hammer (After a few heists): not yet by the bins in [Sector 16](locations/sector-16.md) in chapters 1 and 2
 - Bob Boredom (NPC, fence): turns up at some point. When and where exactly is still open.

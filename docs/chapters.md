@@ -245,5 +245,5 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 
 ## Noch keinem Kapitel zugeordnet {#ohne-kapitel}
 
-- Hammer (Nach einigen Einbrüchen): in Kapitel 1 noch nicht bei den Mülltonnen in [Sector 16](locations/sector-16.md)
+- Hammer (Nach einigen Einbrüchen): in Kapitel 1 und 2 noch nicht bei den Mülltonnen in [Sector 16](locations/sector-16.md)
 - Bob Boredom (NPC, Hehler): taucht irgendwann auf. Wann und wo genau, ist noch offen.

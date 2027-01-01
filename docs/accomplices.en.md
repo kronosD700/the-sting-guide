@@ -36,13 +36,13 @@ The percentages are their skill at opening **locks** and **safes** and at disabl
 | Elvira Bun | [1](chapters.md#kapitel-1) | [Harbour bar](locations/harbour-bar.md) | 20 kg | 3 % | 13 % | 0 % | 105 % |
 | Bruno Jackson | [1](chapters.md#kapitel-1) | [Motel](locations/motel.md) courtyard | 20 kg | 0 % | 4 % | 14 % | 60 % |
 | Zack Bloodhound | [≤ 2](chapters.md#kapitel-2) | [Jetties](locations/jetties.md) by the container cranes, south of the cannery | 15 kg | 21 % | 23 % | 20 % | 120 % |
-| Santa Claws | [2](chapters.md#kapitel-2) | Cell J5 of the [city map](map.md) | 40 kg | 30 % | 0 % | 0 % | 90 % |
+| Santa Claws | [≤ 2](chapters.md#kapitel-2) | Cell J5 of the [city map](map.md) | 40 kg | 30 % | 0 % | 0 % | 90 % |
 | Nick Dogface | [≤ 2](chapters.md#kapitel-2) | [Container yard](locations/container-yard.md) by the double door, south of the cannery | 35 kg | 13 % | 20 % | 21 % | 100 % |
 | Phil Lake | [≤ 2](chapters.md#kapitel-2) | [Sammy's Pub](locations/sammys-pub.md) | 35 kg | 5 % | 35 % | 2 % | 95 % |
 | Matt Magoo | [≤ 2](chapters.md#kapitel-2) | [Old Brazil Bar](locations/old-brazil-bar.md) | 45 kg | 29 % | 3 % | 9 % | 120 % |
 | Sister Nancy | [≤ 2](chapters.md#kapitel-2) | North of the [gas station](locations/gas-station.md), one level down below the car lifts | 20 kg | 19 % | 21 % | 23 % | 80 % |
 | Suzi Napkins | [≤ 2](chapters.md#kapitel-2) | In front of the [Westend Villa](locations/villa.md) | 48 kg | 5 % | 38 % | 5 % | 100 % |
-| Simon Trench | [2](chapters.md#kapitel-2) | East of [Sammy's Pub](locations/sammys-pub.md), cell D6 of the [city map](map.md) | 40 kg | 0 % | 8 % | 38 % | 70 % |
+| Simon Trench | [≤ 2](chapters.md#kapitel-2) | East of [Sammy's Pub](locations/sammys-pub.md), cell D6 of the [city map](map.md) | 40 kg | 0 % | 8 % | 38 % | 70 % |
 | Bobby Beaver | [≤ 3](chapters.md#kapitel-3) | [Brazil Bar](locations/brazil-bar.md) | 25 kg | 15 % | 68 % | 26 % | 80 % |
 | Eric Boredom | [≤ 3](chapters.md#kapitel-3) | [Brazil Bar](locations/brazil-bar.md) | 35 kg | 64 % | 23 % | 12 % | 100 % |
 | Dan Dumbhole | [≤ 3](chapters.md#kapitel-3) | [Brazil Bar](locations/brazil-bar.md) | 20 kg | 35 % | 50 % | 33 % | 60 % |

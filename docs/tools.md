@@ -10,7 +10,7 @@ Diese Werkzeuge liegen in der Stadt herum und müssen nicht gekauft werden. Die 
 | Bohrmaschine | Schräg gegenüber der [Kaserne](locations/barracks.md), auf dem Dach des rechten Hauses | [1](chapters.md#kapitel-1) |
 | Brecheisen | Oberes Zimmer im [Motel](locations/motel.md), am Tisch | [1](chapters.md#kapitel-1) |
 | Dietrich | [Containergelände](locations/container-yard.md) im Südosten, vor der linken Doppeltür | [1](chapters.md#kapitel-1) |
-| Hammer | Nördlich des [Boxclubs](locations/boxing-club.md), unten in [Sector 16](locations/sector-16.md): an den Mülltonnen vor dem Eingang der drei (vier) gleichen Häuser | [≥ 2](chapters.md#ohne-kapitel) |
+| Hammer | Nördlich des [Boxclubs](locations/boxing-club.md), unten in [Sector 16](locations/sector-16.md): an den Mülltonnen vor dem Eingang der drei (vier) gleichen Häuser | [≥ 3](chapters.md#ohne-kapitel) |
 | Handbohrer | Auf der Bank rechts hinter der [Druckerei](locations/print-shop.md) | [1](chapters.md#kapitel-1) |
 | Kernbohrer | Gegenüber von [Bully's Pub](locations/bullys-pub.md), dem Pub ganz im Norden, hinter der Doppeltür am linken Ende | [1](chapters.md#kapitel-1) |
 | Lötkolben | Im Flur des unverschlossenen Hauses am Innenhof hinter der [Brazil Bar](locations/brazil-bar.md) | [2](chapters.md#kapitel-2) |
