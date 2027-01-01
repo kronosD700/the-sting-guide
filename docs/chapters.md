@@ -46,6 +46,10 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 - Schneidbrenner (Spielbeginn)
 - Spitzhacke (Spielbeginn)
 
+### Neues Werkzeug im Laden
+
+- Axt, Brecheisen (siehe [Werkzeug kaufen](tools.md#werkzeuge-kaufen))
+
 ### Fahrzeuge
 
 - [Bug 500 LE](vehicles.md) (von Anfang an im Besitz)
@@ -77,6 +81,10 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 ### Kostenloses Werkzeug
 
 - Lötkolben (Nach dem 2. Einbruch)
+
+### Neues Werkzeug im Laden
+
+- Dietrich, Handbohrer, Lötkolben (siehe [Werkzeug kaufen](tools.md#werkzeuge-kaufen))
 
 ### Fahrzeuge
 

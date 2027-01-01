@@ -46,6 +46,10 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 - Cutting torch (Start of game)
 - Pickaxe (Start of game)
 
+### New tools in the shop
+
+- Axe, crowbar (see [Buying tools](tools.md#buying-tools))
+
 ### Vehicles
 
 - [Bug 500 LE](vehicles.md) (owned from the start)
@@ -77,6 +81,10 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 ### Free tools
 
 - Soldering iron (After the 2nd heist)
+
+### New tools in the shop
+
+- Lockpick, hand drill, soldering iron (see [Buying tools](tools.md#buying-tools))
 
 ### Vehicles
 

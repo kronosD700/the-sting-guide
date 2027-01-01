@@ -25,11 +25,30 @@ Werkzeug gibt es nur im [Werkzeugladen](locations/tool-shop.md). Die [Pfandleihe
 | --- | --- | --- | --- |
 | Axt | [Werkzeugladen](locations/tool-shop.md) | 15 $ | [1](chapters.md#kapitel-1) |
 | Brecheisen | [Werkzeugladen](locations/tool-shop.md) | 10 $ | [1](chapters.md#kapitel-1) |
+| Dietrich | [Werkzeugladen](locations/tool-shop.md) | 40 $ | [2](chapters.md#kapitel-2) |
+| Handbohrer | [Werkzeugladen](locations/tool-shop.md) | 70 $ | [2](chapters.md#kapitel-2) |
+| Lötkolben | [Werkzeugladen](locations/tool-shop.md) | 900 $ | [2](chapters.md#kapitel-2) |
+
+### Werkzeug verkaufen
+
+Werkzeug kann man im [Werkzeugladen](locations/tool-shop.md) wieder verkaufen, in der Pfandleihe nicht. Wie viel man bekommt, hängt davon ab, wie oft das Werkzeug noch verwendbar ist:
+
+| Werkzeug | Ladenpreis | Noch verwendbar | Verkaufspreis |
+| --- | ---: | ---: | ---: |
+| Bohrmaschine | ? ¹ | neu | 315 $ |
+| Brecheisen | 10 $ | 23 von 25 | 8 $ |
+| Dietrich | 40 $ | 10 von 10 (neu) | 36 $ |
+| Dietrich | 40 $ | 6 von 10 | 21 $ |
+| Handbohrer | 70 $ | 50 von 50 (neu) | 63 $ |
+
+Alle Beispiele passen zu dieser Rechnung: **90 % des Ladenpreises mal Anteil der verbleibenden Verwendungen, abgerundet**. Für den Dietrich mit 6 Verwendungen also 36 $ × 6/10 = 21,60 $, gibt 21 $.
+
+¹ Die Bohrmaschine gibt es bisher nur kostenlos (siehe oben). Nach der Rechnung müsste sie im Laden 350 $ kosten.
 
 !!! note "Fehlt noch"
     Welche Werkzeuge gibt es später im Werkzeugladen?
 
-    Kann man Werkzeug im Werkzeugladen verkaufen, und zu welchem Preis? In der Pfandleihe geht es nicht.
+    Gibt es die Bohrmaschine im Werkzeugladen, und kostet sie dort 350 $?
 
 ## Werte
 
@@ -39,6 +58,9 @@ So stehen die Werte im Laden. **Verwendbar** heißt, wie oft man das Werkzeug be
 | --- | --- | --- | --- | --- | --- | --- |
 | Axt | 5 kg | 25× | 20 % | 0 % | 0 % | Ja |
 | Brecheisen | 12 kg | 25× | 15 % | 0 % | 0 % | Ja |
+| Dietrich | 50 g | 10× | 50 % | 0 % | 0 % | Nein |
+| Handbohrer | 400 g | 50× | 2 % | 20 % | 0 % | Ja |
+| Lötkolben | 500 g | 200× | 0 % | 0 % | 100 % | Ja |
 
 Effizienz und Geräuschpegel je Material, jeweils als **Effizienz / Geräusch**:
 
@@ -46,3 +68,6 @@ Effizienz und Geräuschpegel je Material, jeweils als **Effizienz / Geräusch**:
 | --- | --- | --- | --- | --- |
 | Axt | 80 % / 100 % | 100 % / 80 % | 3 % / 90 % | 0 % / 0 % |
 | Brecheisen | 50 % / 35 % | 75 % / 25 % | 1 % / 15 % | 0 % / 0 % |
+| Dietrich | 0 % / 0 % | 25 % / 0 % | 50 % / 0 % | 0 % / 0 % |
+| Handbohrer | 0 % / 0 % | 50 % / 5 % | 2 % / 8 % | 0 % / 0 % |
+| Lötkolben | 0 % / 0 % | 0 % / 0 % | 0 % / 0 % | 100 % / 0 % |
