@@ -46,6 +46,10 @@
     { "type": "tool", "name": { "de": "Schneidbrenner", "en": "Cutting torch" }, "x": 691, "y": 536, "page": "tools.md", "source": "click" },
     { "type": "tool", "name": { "de": "Spitzhacke", "en": "Pickaxe" }, "x": 525, "y": 148, "page": "tools.md", "source": "click" },
 
+    { "type": "accomplice", "name": { "de": "Bingo Bulbhead", "en": "Bingo Bulbhead" }, "x": 309, "y": 541, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Elvira Bun", "en": "Elvira Bun" }, "x": 859, "y": 318, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Bruno Jackson", "en": "Bruno Jackson" }, "x": 469, "y": 437, "page": "accomplices.md", "source": "click" },
+
     { "type": "npc", "name": { "de": "Lisa Moore", "en": "Lisa Moore" }, "x": 398, "y": 535, "page": "npcs.md", "source": "click", "note": { "de": "geht hier auf und ab", "en": "walks back and forth here" } },
     { "type": "npc", "name": { "de": "Handsome Pete", "en": "Handsome Pete" }, "x": 251, "y": 484, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Barrel Bearer", "en": "Barrel Bearer" }, "x": 807, "y": 120, "page": "npcs.md", "source": "click" },

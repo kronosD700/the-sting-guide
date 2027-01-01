@@ -5,6 +5,14 @@
 Hier wohnt Matt Tucker, die Hauptfigur. Das Motel ist der Ausgangspunkt des Spiels: Von hier aus startet man auch die Einbrüche.
 Das Motel kommt im Vorspann vor. Am Gebäude steht „Rooms“, auf der Stadtkarte ist es mit einem Fähnchen markiert.
 
+## Komplizen
+
+Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).
+
+| Name | Kapitel | Fundort |
+| --- | --- | --- |
+| Bruno Jackson | [1](../chapters.md#kapitel-1) | Innenhof des Motels |
+
 ## Werkzeug
 
 Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).

@@ -2,14 +2,6 @@
 
 **Heist target no. 4** · [Chapter 2](../chapters.md#kapitel-2) · see [Heists](../heists/index.md)
 
-## Accomplices
-
-Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
-
-| Name | Chapter | Location |
-| --- | --- | --- |
-| Bruno Jackson | [1](../chapters.md#kapitel-1) | Hotel courtyard |
-
 ## Heist {#coup}
 
 !!! note "Missing"

@@ -33,7 +33,7 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 | --- | --- |
 | Bingo Bulbhead | Hinter dem [Kino](locations/cinema.md) |
 | Elvira Bun | [Hafenkneipe](locations/harbour-bar.md) |
-| Bruno Jackson | Innenhof des [Hotels](locations/hotel.md) |
+| Bruno Jackson | Innenhof des [Motels](locations/motel.md) |
 
 ### Kostenloses Werkzeug
 

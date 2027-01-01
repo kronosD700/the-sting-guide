@@ -5,6 +5,14 @@
 Home of Matt Tucker, the main character. The motel is the starting point of the game, and the heists are started from here.
 The motel appears in the intro. The building has a “Rooms” sign, and the city map marks it with a flag.
 
+## Accomplices
+
+Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).
+
+| Name | Chapter | Location |
+| --- | --- | --- |
+| Bruno Jackson | [1](../chapters.md#kapitel-1) | Motel courtyard |
+
 ## Tools
 
 Free tools here or nearby (see [Tools](../tools.md)).

@@ -33,7 +33,7 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 | --- | --- |
 | Bingo Bulbhead | Behind the [cinema](locations/cinema.md) |
 | Elvira Bun | [Harbour bar](locations/harbour-bar.md) |
-| Bruno Jackson | [Hotel](locations/hotel.md) courtyard |
+| Bruno Jackson | [Motel](locations/motel.md) courtyard |
 
 ### Free tools
 
