@@ -2,8 +2,6 @@
 
 **Laden**
 
-Fahrzeuge siehe [Fahrzeuge](../vehicles.md).
-
 ## NPCs
 
 | Name | Fundort | Beschreibung |
@@ -12,5 +10,4 @@ Fahrzeuge siehe [Fahrzeuge](../vehicles.md).
 
 ## Angebot
 
-!!! note "Fehlt noch"
-    Welche Waren gibt es hier, und was kosten sie?
+Die Fahrzeuge mit Preisen und Werten stehen unter [Fahrzeuge](../vehicles.md).

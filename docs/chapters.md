@@ -233,5 +233,5 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 
 ## Noch keinem Kapitel zugeordnet {#ohne-kapitel}
 
-- Hammer (Nach einigen Einbrüchen)
+- Hammer (Nach einigen Einbrüchen): in Kapitel 1 noch nicht bei den Mülltonnen in [Sector 16](locations/sector-16.md)
 - Santa Claws (Komplize): in Kapitel 2 nicht am [Platz vor Bank und Neo-Büro](locations/square.md) zu finden

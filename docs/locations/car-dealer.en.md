@@ -2,8 +2,6 @@
 
 **Shop**
 
-For vehicles see [Vehicles](../vehicles.md).
-
 ## NPCs
 
 | Name | Location | Description |
@@ -12,5 +10,4 @@ For vehicles see [Vehicles](../vehicles.md).
 
 ## Goods
 
-!!! note "Missing"
-    Which goods are sold here, and what do they cost?
+The vehicles with prices and stats are listed under [Vehicles](../vehicles.md).

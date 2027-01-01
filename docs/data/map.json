@@ -1,7 +1,7 @@
 {
   "_info": "Points of the city map. Coordinates as in images/city-map.svg: x 0–936, y 0–624, one grid cell = 78 x 78 (A–L, 1–8). source: click = measured with the overlay, estimate = placed by eye.",
   "points": [
-    { "type": "heist", "code": "1", "name": { "de": "Tankstelle", "en": "Gas station" }, "x": 345, "y": 450, "page": "locations/gas-station.md", "source": "estimate" },
+    { "type": "heist", "code": "1", "name": { "de": "Tankstelle", "en": "Gas station" }, "x": 357, "y": 456, "page": "locations/gas-station.md", "source": "click" },
     { "type": "heist", "code": "2", "name": { "de": "Tante Emma Laden", "en": "Corner shop" }, "x": 430, "y": 555, "page": "locations/corner-shop.md", "source": "estimate" },
     { "type": "heist", "code": "3", "name": { "de": "Zeus Kino", "en": "Zeus Cinema" }, "x": 290, "y": 515, "page": "locations/cinema.md", "source": "estimate" },
     { "type": "heist", "code": "4", "name": { "de": "Jewel's Memorial Hotel", "en": "Jewel's Memorial Hotel" }, "x": 195, "y": 470, "page": "locations/hotel.md", "source": "estimate" },
@@ -53,6 +53,7 @@
     { "type": "npc", "name": { "de": "Lisa Moore", "en": "Lisa Moore" }, "x": 398, "y": 535, "page": "npcs.md", "source": "click", "note": { "de": "geht hier auf und ab", "en": "walks back and forth here" } },
     { "type": "npc", "name": { "de": "Handsome Pete", "en": "Handsome Pete" }, "x": 251, "y": 484, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Barrel Bearer", "en": "Barrel Bearer" }, "x": 807, "y": 120, "page": "npcs.md", "source": "click" },
-    { "type": "npc", "name": { "de": "Tim Sailor", "en": "Tim Sailor" }, "x": 836, "y": 306, "page": "npcs.md", "source": "click" }
+    { "type": "npc", "name": { "de": "Tim Sailor", "en": "Tim Sailor" }, "x": 836, "y": 306, "page": "npcs.md", "source": "click" },
+    { "type": "npc", "name": { "de": "Norman Fillup", "en": "Norman Fillup" }, "x": 369, "y": 451, "page": "npcs.md", "source": "click" }
   ]
 }

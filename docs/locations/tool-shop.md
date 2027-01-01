@@ -10,5 +10,12 @@
 
 ## Angebot
 
+Die Werte der Werkzeuge stehen unter [Werkzeug](../tools.md#werte).
+
+| Werkzeug | Preis | Kapitel |
+| --- | --- | --- |
+| Axt | 15 $ | [1](../chapters.md#kapitel-1) |
+| Brecheisen | 10 $ | [1](../chapters.md#kapitel-1) |
+
 !!! note "Fehlt noch"
-    Welche Waren gibt es hier, und was kosten sie?
+    Kommen in späteren Kapiteln weitere Waren dazu?

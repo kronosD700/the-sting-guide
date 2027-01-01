@@ -233,5 +233,5 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 
 ## Not yet assigned to a chapter {#ohne-kapitel}
 
-- Hammer (After a few heists)
+- Hammer (After a few heists): not yet by the bins in [Sector 16](locations/sector-16.md) in chapter 1
 - Santa Claws (accomplice): not found on the [square by the bank and the Neo office](locations/square.md) in chapter 2

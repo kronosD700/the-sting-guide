@@ -11,6 +11,7 @@ Die Spalte **Kapitel** ist genauso zu lesen wie bei den [Komplizen](accomplices.
 | Lisa Moore | Geht auf der [Stadtkarte](map.md) in Feld F7 auf und ab, nahe der [Pfandleihe](locations/pawnshop.md) | Ja | [1](chapters.md#kapitel-1) | Kann man ansprechen, aber nicht anwerben. |
 | Handsome Pete | Auf der [Stadtkarte](map.md) in Feld D7, nahe dem [Autohändler](locations/car-dealer.md) | Ja | [1](chapters.md#kapitel-1) | Kann man ansprechen, ist aber kein Komplize. |
 | Tim Sailor | Auf der [Stadtkarte](map.md) in Feld K4, nahe der [Hafenkneipe](locations/harbour-bar.md) | Ja | [1](chapters.md#kapitel-1) | Von Anfang an da. |
+| Norman Fillup | Bei der [Tankstelle](locations/gas-station.md), Feld E6 der [Stadtkarte](map.md) | Ja | [1](chapters.md#kapitel-1) | Von Anfang an da. |
 | Ali Selfsell | In der [Pfandleihe](locations/pawnshop.md) | Ja | [1](chapters.md#kapitel-1) | Pfandleiher. Von Anfang an da. |
 | Tim Sellen | Im [Werkzeugladen](locations/tool-shop.md) | Ja | [1](chapters.md#kapitel-1) | Werkzeughändler. Von Anfang an da. |
 | Veteran | Links neben der Haupttreppe des [Neo-Büros](locations/neo-office.md) | Ja | [2](chapters.md#kapitel-2) | Ein Gespräch mit ihm senkt deine Vorstrafen (Strafakte), allerdings nur ein einziges Mal. |

@@ -8,7 +8,9 @@
 | --- | --- | --- |
 | Ali Selfsell | In der Pfandleihe | Pfandleiher. Ansprechbar, von Anfang an da. |
 
-## Angebot
+## Ankauf
+
+Hier verkauft man Diebesgut. Werkzeug und [Fahrzeuge](../vehicles.md) nimmt der Pfandleiher nicht, und zu kaufen gibt es hier nichts.
 
 !!! note "Fehlt noch"
-    Welche Waren gibt es hier, und was kosten sie?
+    Wie viel zahlt der Pfandleiher für die Beute, verglichen mit ihrem Wert?
