@@ -8,9 +8,9 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 
 | Name | Kapitel | Fundort |
 | --- | --- | --- |
-| Suzi Napkins | [≤ 2](../chapters.md#kapitel-2) | Villa |
-| John Freitag | [≤ 3](../chapters.md#kapitel-3) | Pavillon nördlich der Villa |
-| Winnie Wim | [≤ 3](../chapters.md#kapitel-3) | Südlich der Villa, hinter dem Gehweg |
+| Suzi Napkins | [≤ 2](../chapters.md#kapitel-2) | Vor der Westend Villa |
+| John Freitag | [≤ 3](../chapters.md#kapitel-3) | Pavillon nördlich der Westend Villa |
+| Winnie Wim | [≤ 3](../chapters.md#kapitel-3) | Südlich der Westend Villa, hinter dem Gehweg |
 
 ## Coup {#coup}
 

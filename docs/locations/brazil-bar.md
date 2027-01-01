@@ -2,6 +2,12 @@
 
 **Kneipe**
 
+## NPCs
+
+| Name | Fundort | Beschreibung |
+| --- | --- | --- |
+| Gina Lovejoy | Bei der Brazil Bar | Kann man ansprechen, aber nicht anwerben. |
+
 ## Komplizen
 
 Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der Kapitel-Angaben siehe [Komplizen](../accomplices.md)).

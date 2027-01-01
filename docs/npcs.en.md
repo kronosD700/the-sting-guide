@@ -15,4 +15,7 @@ The **Chapter** column works the same way as for [accomplices](accomplices.md): 
 | Ali Selfsell | In the [pawnshop](locations/pawnshop.md) | Yes | [1](chapters.md#kapitel-1) | Pawnbroker. Present from the start. |
 | Tim Sellen | In the [tool shop](locations/tool-shop.md) | Yes | [1](chapters.md#kapitel-1) | Tool dealer. Present from the start. |
 | Marcus Zajic | At the [Zeus Cinema](locations/cinema.md) | Yes | [1](chapters.md#kapitel-1) | Guards the cinema. Present from the start. |
+| Gina Lovejoy | At the [Brazil Bar](locations/brazil-bar.md), cell D4 of the [city map](map.md) | Yes | [≤ 2](chapters.md#kapitel-2) | Can be talked to, but not recruited. |
+| Clotho Sweakvoice | At the [motel](locations/motel.md), cell G6 of the [city map](map.md) | Yes | [≤ 2](chapters.md#kapitel-2) | Fence. Pays 80 % of the value for stolen goods ($200 → $160, $50 → $40), less than the [pawnshop](locations/pawnshop.md) with 90 %. |
 | Veteran | To the left of the main stairs of the [Neo office](locations/neo-office.md) | Yes | [2](chapters.md#kapitel-2) | Talking to him lowers your criminal record, but only once. |
+| Bob Boredom | Not known yet | Yes | [?](chapters.md#ohne-kapitel) | Fence. Turns up at some point and pays 100 % of the value for stolen goods, more than the [pawnshop](locations/pawnshop.md). |

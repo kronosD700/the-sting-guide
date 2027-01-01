@@ -11,7 +11,7 @@
     { "type": "heist", "code": "8", "name": { "de": "Leichenhalle", "en": "Morgue" }, "x": 110, "y": 330, "page": "locations/morgue.md", "source": "estimate" },
     { "type": "heist", "code": "9", "name": { "de": "Mausoleum", "en": "Mausoleum" }, "x": 585, "y": 205, "page": "locations/mausoleum.md", "source": "estimate" },
     { "type": "heist", "code": "10", "name": { "de": "Konservenfabrik", "en": "Cannery" }, "x": 785, "y": 400, "page": "locations/cannery.md", "source": "estimate" },
-    { "type": "heist", "code": "11", "name": { "de": "Westend Villa", "en": "Westend Villa" }, "x": 120, "y": 552, "page": "locations/villa.md", "source": "estimate" },
+    { "type": "heist", "code": "11", "name": { "de": "Westend Villa", "en": "Westend Villa" }, "x": 145, "y": 544, "page": "locations/villa.md", "source": "click" },
     { "type": "heist", "code": "12", "name": { "de": "Neo-Büro", "en": "Neo office" }, "x": 301, "y": 310, "page": "locations/neo-office.md", "source": "click" },
     { "type": "heist", "code": "13", "name": { "de": "Museum", "en": "Museum" }, "x": 555, "y": 380, "page": "locations/museum.md", "source": "estimate" },
     { "type": "heist", "code": "14", "name": { "de": "Bank", "en": "Bank" }, "x": 263, "y": 334, "page": "locations/bank.md", "source": "click" },
@@ -20,9 +20,9 @@
     { "type": "heist", "code": "17", "name": { "de": "Kraftwerk", "en": "Power plant" }, "x": 565, "y": 495, "page": "locations/power-plant.md", "source": "estimate" },
     { "type": "heist", "code": "18", "name": { "de": "Ministry of Light", "en": "Ministry of Light" }, "x": 465, "y": 290, "page": "locations/ministry-of-light.md", "source": "estimate" },
 
-    { "type": "bar", "code": "K1", "name": { "de": "Brazil Bar", "en": "Brazil Bar" }, "x": 247, "y": 253, "page": "locations/brazil-bar.md", "source": "estimate" },
-    { "type": "bar", "code": "K2", "name": { "de": "Old Brazil Bar", "en": "Old Brazil Bar" }, "x": 395, "y": 433, "page": "locations/old-brazil-bar.md", "source": "estimate" },
-    { "type": "bar", "code": "K3", "name": { "de": "Sammy's Pub", "en": "Sammy's Pub" }, "x": 160, "y": 433, "page": "locations/sammys-pub.md", "source": "estimate" },
+    { "type": "bar", "code": "K1", "name": { "de": "Brazil Bar", "en": "Brazil Bar" }, "x": 243, "y": 256, "page": "locations/brazil-bar.md", "source": "click" },
+    { "type": "bar", "code": "K2", "name": { "de": "Old Brazil Bar", "en": "Old Brazil Bar" }, "x": 397, "y": 427, "page": "locations/old-brazil-bar.md", "source": "click" },
+    { "type": "bar", "code": "K3", "name": { "de": "Sammy's Pub", "en": "Sammy's Pub" }, "x": 172, "y": 413, "page": "locations/sammys-pub.md", "source": "click" },
     { "type": "bar", "code": "K4", "name": { "de": "Bully's Pub", "en": "Bully's Pub" }, "x": 525, "y": 135, "page": "locations/bullys-pub.md", "source": "estimate" },
     { "type": "bar", "code": "K5", "name": { "de": "Hafenkneipe", "en": "Harbour bar" }, "x": 880, "y": 320, "page": "locations/harbour-bar.md", "source": "estimate" },
 
@@ -43,18 +43,29 @@
     { "type": "tool", "name": { "de": "Dietrich", "en": "Lockpick" }, "x": 863, "y": 517, "page": "tools.md", "source": "click" },
     { "type": "tool", "name": { "de": "Handbohrer", "en": "Hand drill" }, "x": 162, "y": 400, "page": "tools.md", "source": "click" },
     { "type": "tool", "name": { "de": "Kernbohrer", "en": "Core drill" }, "x": 549, "y": 101, "page": "tools.md", "source": "click" },
+    { "type": "tool", "name": { "de": "Lötkolben", "en": "Soldering iron" }, "x": 239, "y": 215, "page": "tools.md", "source": "click", "note": { "de": "ab Kapitel 2", "en": "from chapter 2" } },
     { "type": "tool", "name": { "de": "Schneidbrenner", "en": "Cutting torch" }, "x": 691, "y": 536, "page": "tools.md", "source": "click" },
     { "type": "tool", "name": { "de": "Spitzhacke", "en": "Pickaxe" }, "x": 525, "y": 148, "page": "tools.md", "source": "click" },
 
+    { "type": "accomplice", "name": { "de": "Zack Bloodhound", "en": "Zack Bloodhound" }, "x": 774, "y": 550, "page": "accomplices.md", "source": "click" },
     { "type": "accomplice", "name": { "de": "Bingo Bulbhead", "en": "Bingo Bulbhead" }, "x": 309, "y": 541, "page": "accomplices.md", "source": "click" },
     { "type": "accomplice", "name": { "de": "Elvira Bun", "en": "Elvira Bun" }, "x": 859, "y": 318, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Santa Claws", "en": "Santa Claws" }, "x": 720, "y": 352, "page": "accomplices.md", "source": "click", "note": { "de": "erst im Lauf von Kapitel 2, am Anfang noch nicht da", "en": "only later in chapter 2, not there at its start" } },
+    { "type": "accomplice", "name": { "de": "Nick Dogface", "en": "Nick Dogface" }, "x": 835, "y": 484, "page": "accomplices.md", "source": "click" },
     { "type": "accomplice", "name": { "de": "Bruno Jackson", "en": "Bruno Jackson" }, "x": 469, "y": 437, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Phil Lake", "en": "Phil Lake" }, "x": 164, "y": 420, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Matt Magoo", "en": "Matt Magoo" }, "x": 398, "y": 428, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Sister Nancy", "en": "Sister Nancy" }, "x": 361, "y": 432, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Suzi Napkins", "en": "Suzi Napkins" }, "x": 201, "y": 542, "page": "accomplices.md", "source": "click" },
+    { "type": "accomplice", "name": { "de": "Simon Trench", "en": "Simon Trench" }, "x": 237, "y": 427, "page": "accomplices.md", "source": "click", "note": { "de": "erst im Lauf von Kapitel 2, am Anfang noch nicht da", "en": "only later in chapter 2, not there at its start" } },
 
     { "type": "npc", "name": { "de": "Lisa Moore", "en": "Lisa Moore" }, "x": 398, "y": 535, "page": "npcs.md", "source": "click", "note": { "de": "geht hier auf und ab", "en": "walks back and forth here" } },
     { "type": "npc", "name": { "de": "Handsome Pete", "en": "Handsome Pete" }, "x": 251, "y": 484, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Barrel Bearer", "en": "Barrel Bearer" }, "x": 807, "y": 120, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Tim Sailor", "en": "Tim Sailor" }, "x": 836, "y": 306, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Norman Fillup", "en": "Norman Fillup" }, "x": 369, "y": 451, "page": "npcs.md", "source": "click" },
-    { "type": "npc", "name": { "de": "Veteran", "en": "Veteran" }, "x": 299, "y": 296, "page": "npcs.md", "source": "click", "note": { "de": "ab Kapitel 2, links neben der Haupttreppe des Neo-Büros", "en": "from chapter 2, left of the main stairs of the Neo office" } }
+    { "type": "npc", "name": { "de": "Veteran", "en": "Veteran" }, "x": 299, "y": 296, "page": "npcs.md", "source": "click", "note": { "de": "ab Kapitel 2, links neben der Haupttreppe des Neo-Büros", "en": "from chapter 2, left of the main stairs of the Neo office" } },
+    { "type": "npc", "name": { "de": "Gina Lovejoy", "en": "Gina Lovejoy" }, "x": 253, "y": 246, "page": "npcs.md", "source": "click", "note": { "de": "ansprechbar, aber nicht anwerbbar", "en": "can be talked to, but not recruited" } },
+    { "type": "npc", "name": { "de": "Clotho Sweakvoice", "en": "Clotho Sweakvoice" }, "x": 472, "y": 444, "page": "npcs.md", "source": "click", "note": { "de": "Hehlerin", "en": "fence" } }
   ]
 }

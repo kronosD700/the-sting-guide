@@ -8,7 +8,7 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 | Name | Chapter | Location |
 | --- | --- | --- |
-| Sister Nancy | [≤ 2](../chapters.md#kapitel-2) | Below the gas station |
+| Sister Nancy | [≤ 2](../chapters.md#kapitel-2) | North of the gas station, one level down below the car lifts |
 
 ## Heist {#coup}
 

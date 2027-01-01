@@ -15,4 +15,7 @@ Die Spalte **Kapitel** ist genauso zu lesen wie bei den [Komplizen](accomplices.
 | Ali Selfsell | In der [Pfandleihe](locations/pawnshop.md) | Ja | [1](chapters.md#kapitel-1) | Pfandleiher. Von Anfang an da. |
 | Tim Sellen | Im [Werkzeugladen](locations/tool-shop.md) | Ja | [1](chapters.md#kapitel-1) | Werkzeughändler. Von Anfang an da. |
 | Marcus Zajic | Beim [Zeus Kino](locations/cinema.md) | Ja | [1](chapters.md#kapitel-1) | Bewacht das Kino. Von Anfang an da. |
+| Gina Lovejoy | Bei der [Brazil Bar](locations/brazil-bar.md), Feld D4 der [Stadtkarte](map.md) | Ja | [≤ 2](chapters.md#kapitel-2) | Kann man ansprechen, aber nicht anwerben. |
+| Clotho Sweakvoice | Beim [Motel](locations/motel.md), Feld G6 der [Stadtkarte](map.md) | Ja | [≤ 2](chapters.md#kapitel-2) | Hehlerin. Zahlt 80 % des Werts für Diebesgut (200 $ → 160 $, 50 $ → 40 $), weniger als die [Pfandleihe](locations/pawnshop.md) mit 90 %. |
 | Veteran | Links neben der Haupttreppe des [Neo-Büros](locations/neo-office.md) | Ja | [2](chapters.md#kapitel-2) | Ein Gespräch mit ihm senkt deine Vorstrafen (Strafakte), allerdings nur ein einziges Mal. |
+| Bob Boredom | Noch unbekannt | Ja | [?](chapters.md#ohne-kapitel) | Hehler. Taucht irgendwann auf und zahlt 100 % des Werts für Diebesgut, mehr als die [Pfandleihe](locations/pawnshop.md). |

@@ -9,7 +9,7 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 | Name | Kapitel | Fundort |
 | --- | --- | --- |
 | Phil Lake | [≤ 2](../chapters.md#kapitel-2) | Sammy's Pub |
-| Simon Trench | [≤ 2](../chapters.md#kapitel-2) | Sammy's Pub |
+| Simon Trench | [2](../chapters.md#kapitel-2) | Östlich von Sammy's Pub |
 | Harry Halfbacken | [≤ 3](../chapters.md#kapitel-3) | Sammy's Pub |
 | Carmen Sanders | [≤ 3](../chapters.md#kapitel-3) | Sammy's Pub |
 | Martin Bulldozer | [≤ 4](../chapters.md#kapitel-4) | Sammy's Pub |

@@ -11,7 +11,7 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 | Chapter | Heists | New accomplices |
 | --- | --- | ---: |
 | [Chapter 1](#kapitel-1) | Gas station, Corner shop | 3 |
-| [Chapter 2](#kapitel-2) | Zeus Cinema, Jewel's Memorial Hotel, Greenhouse, Boxing club | 7 |
+| [Chapter 2](#kapitel-2) | Zeus Cinema, Jewel's Memorial Hotel, Greenhouse, Boxing club | 8 |
 | [Chapter 3](#kapitel-3) | Print shop, Morgue, Mausoleum, Cannery | 10 |
 | [Chapter 4](#kapitel-4) | Westend Villa | 6 |
 | [Chapter 5](#kapitel-5) | Neo office, Museum, Bank | 0 |
@@ -71,12 +71,13 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 | Name | Location |
 | --- | --- |
 | Zack Bloodhound | [Jetties](locations/jetties.md) by the container cranes, south of the cannery |
+| Santa Claws | Cell J5 of the [city map](map.md) |
 | Nick Dogface | [Container yard](locations/container-yard.md) by the double door, south of the cannery |
 | Phil Lake | [Sammy's Pub](locations/sammys-pub.md) |
 | Matt Magoo | [Old Brazil Bar](locations/old-brazil-bar.md) |
-| Sister Nancy | Below the [gas station](locations/gas-station.md) |
-| Suzi Napkins | [Villa](locations/villa.md) |
-| Simon Trench | [Sammy's Pub](locations/sammys-pub.md) |
+| Sister Nancy | North of the [gas station](locations/gas-station.md), one level down below the car lifts |
+| Suzi Napkins | In front of the [Westend Villa](locations/villa.md) |
+| Simon Trench | East of [Sammy's Pub](locations/sammys-pub.md), cell D6 of the [city map](map.md) |
 
 ### Free tools
 
@@ -109,13 +110,13 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 | Bobby Beaver | [Brazil Bar](locations/brazil-bar.md) |
 | Eric Boredom | [Brazil Bar](locations/brazil-bar.md) |
 | Dan Dumbhole | [Brazil Bar](locations/brazil-bar.md) |
-| John Freitag | Pavilion north of the [villa](locations/villa.md) |
+| John Freitag | Pavilion north of the [Westend Villa](locations/villa.md) |
 | John Goth | [Bully's Pub](locations/bullys-pub.md) |
 | Harry Halfbacken | [Sammy's Pub](locations/sammys-pub.md) |
 | Carmen Sanders | [Sammy's Pub](locations/sammys-pub.md) |
 | David Shaggy | [Old Brazil Bar](locations/old-brazil-bar.md) |
 | Frank Stein | Behind the [greenhouse](locations/greenhouse.md) |
-| Winnie Wim | South of the [villa](locations/villa.md), behind the sidewalk |
+| Winnie Wim | South of the [Westend Villa](locations/villa.md), behind the sidewalk |
 
 ### Free tools
 
@@ -245,4 +246,4 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 ## Not yet assigned to a chapter {#ohne-kapitel}
 
 - Hammer (After a few heists): not yet by the bins in [Sector 16](locations/sector-16.md) in chapter 1
-- Santa Claws (accomplice): not found on the [square by the bank and the Neo office](locations/square.md) in chapter 2
+- Bob Boredom (NPC, fence): turns up at some point. When and where exactly is still open.

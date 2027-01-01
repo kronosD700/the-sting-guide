@@ -2,6 +2,12 @@
 
 **Bar**
 
+## NPCs
+
+| Name | Location | Description |
+| --- | --- | --- |
+| Gina Lovejoy | At the Brazil Bar | Can be talked to, but not recruited. |
+
 ## Accomplices
 
 Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).

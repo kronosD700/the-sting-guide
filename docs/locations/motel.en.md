@@ -5,6 +5,12 @@
 Home of Matt Tucker, the main character. The motel is the starting point of the game, and the heists are started from here.
 The motel appears in the intro. The building has a “Rooms” sign, and the city map marks it with a flag.
 
+## NPCs
+
+| Name | Location | Description |
+| --- | --- | --- |
+| Clotho Sweakvoice | At the motel | Fence. Pays 80 % of the value for stolen goods. |
+
 ## Accomplices
 
 Accomplices found here or nearby (stats and how to read the chapter column see [Accomplices](../accomplices.md)).

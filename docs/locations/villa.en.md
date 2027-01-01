@@ -8,9 +8,9 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 | Name | Chapter | Location |
 | --- | --- | --- |
-| Suzi Napkins | [≤ 2](../chapters.md#kapitel-2) | Villa |
-| John Freitag | [≤ 3](../chapters.md#kapitel-3) | Pavilion north of the villa |
-| Winnie Wim | [≤ 3](../chapters.md#kapitel-3) | South of the villa, behind the sidewalk |
+| Suzi Napkins | [≤ 2](../chapters.md#kapitel-2) | In front of the Westend Villa |
+| John Freitag | [≤ 3](../chapters.md#kapitel-3) | Pavilion north of the Westend Villa |
+| Winnie Wim | [≤ 3](../chapters.md#kapitel-3) | South of the Westend Villa, behind the sidewalk |
 
 ## Heist {#coup}
 

@@ -11,7 +11,7 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 | Kapitel | Coups | Neue Komplizen |
 | --- | --- | ---: |
 | [Kapitel 1](#kapitel-1) | Tankstelle, Tante Emma Laden | 3 |
-| [Kapitel 2](#kapitel-2) | Zeus Kino, Jewel's Memorial Hotel, Gewächshaus, Boxclub | 7 |
+| [Kapitel 2](#kapitel-2) | Zeus Kino, Jewel's Memorial Hotel, Gewächshaus, Boxclub | 8 |
 | [Kapitel 3](#kapitel-3) | Druckerei, Leichenhalle, Mausoleum, Konservenfabrik | 10 |
 | [Kapitel 4](#kapitel-4) | Westend Villa | 6 |
 | [Kapitel 5](#kapitel-5) | Neo-Büro, Museum, Bank | 0 |
@@ -71,12 +71,13 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 | Name | Fundort |
 | --- | --- |
 | Zack Bloodhound | [Stege](locations/jetties.md) bei den Container-Kränen, südlich der Konservenfabrik |
+| Santa Claws | Feld J5 der [Stadtkarte](map.md) |
 | Nick Dogface | [Containergelände](locations/container-yard.md) an der Doppeltür, südlich der Konservenfabrik |
 | Phil Lake | [Sammy's Pub](locations/sammys-pub.md) |
 | Matt Magoo | [Old Brazil Bar](locations/old-brazil-bar.md) |
-| Sister Nancy | Unterhalb der [Tankstelle](locations/gas-station.md) |
-| Suzi Napkins | [Villa](locations/villa.md) |
-| Simon Trench | [Sammy's Pub](locations/sammys-pub.md) |
+| Sister Nancy | Nördlich der [Tankstelle](locations/gas-station.md), eine Ebene tiefer unter den Hebebühnen für Autos |
+| Suzi Napkins | Vor der [Westend Villa](locations/villa.md) |
+| Simon Trench | Östlich von [Sammy's Pub](locations/sammys-pub.md), Feld D6 der [Stadtkarte](map.md) |
 
 ### Kostenloses Werkzeug
 
@@ -109,13 +110,13 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 | Bobby Beaver | [Brazil Bar](locations/brazil-bar.md) |
 | Eric Boredom | [Brazil Bar](locations/brazil-bar.md) |
 | Dan Dumbhole | [Brazil Bar](locations/brazil-bar.md) |
-| John Freitag | Pavillon nördlich der [Villa](locations/villa.md) |
+| John Freitag | Pavillon nördlich der [Westend Villa](locations/villa.md) |
 | John Goth | [Bully's Pub](locations/bullys-pub.md) |
 | Harry Halfbacken | [Sammy's Pub](locations/sammys-pub.md) |
 | Carmen Sanders | [Sammy's Pub](locations/sammys-pub.md) |
 | David Shaggy | [Old Brazil Bar](locations/old-brazil-bar.md) |
 | Frank Stein | Hinter dem [Gewächshaus](locations/greenhouse.md) |
-| Winnie Wim | Südlich der [Villa](locations/villa.md), hinter dem Gehweg |
+| Winnie Wim | Südlich der [Westend Villa](locations/villa.md), hinter dem Gehweg |
 
 ### Kostenloses Werkzeug
 
@@ -245,4 +246,4 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 ## Noch keinem Kapitel zugeordnet {#ohne-kapitel}
 
 - Hammer (Nach einigen Einbrüchen): in Kapitel 1 noch nicht bei den Mülltonnen in [Sector 16](locations/sector-16.md)
-- Santa Claws (Komplize): in Kapitel 2 nicht am [Platz vor Bank und Neo-Büro](locations/square.md) zu finden
+- Bob Boredom (NPC, Hehler): taucht irgendwann auf. Wann und wo genau, ist noch offen.
