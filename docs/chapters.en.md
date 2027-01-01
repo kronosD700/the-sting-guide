@@ -88,7 +88,10 @@ Each chapter makes new accomplices available, probably also new tools and vehicl
 
 ### Vehicles
 
-*missing*
+- [Hotrod 1920](vehicles.md)
+- [Lynx Coupe XL](vehicles.md)
+- [Snover Publicio Family](vehicles.md)
+- [TX 50 Transport](vehicles.md)
 
 ## Chapter 3 {#kapitel-3}
 

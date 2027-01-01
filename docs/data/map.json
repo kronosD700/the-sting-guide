@@ -12,9 +12,9 @@
     { "type": "heist", "code": "9", "name": { "de": "Mausoleum", "en": "Mausoleum" }, "x": 585, "y": 205, "page": "locations/mausoleum.md", "source": "estimate" },
     { "type": "heist", "code": "10", "name": { "de": "Konservenfabrik", "en": "Cannery" }, "x": 785, "y": 400, "page": "locations/cannery.md", "source": "estimate" },
     { "type": "heist", "code": "11", "name": { "de": "Westend Villa", "en": "Westend Villa" }, "x": 120, "y": 552, "page": "locations/villa.md", "source": "estimate" },
-    { "type": "heist", "code": "12", "name": { "de": "Neo-Büro", "en": "Neo office" }, "x": 345, "y": 328, "page": "locations/neo-office.md", "source": "estimate" },
+    { "type": "heist", "code": "12", "name": { "de": "Neo-Büro", "en": "Neo office" }, "x": 301, "y": 310, "page": "locations/neo-office.md", "source": "click" },
     { "type": "heist", "code": "13", "name": { "de": "Museum", "en": "Museum" }, "x": 555, "y": 380, "page": "locations/museum.md", "source": "estimate" },
-    { "type": "heist", "code": "14", "name": { "de": "Bank", "en": "Bank" }, "x": 255, "y": 355, "page": "locations/bank.md", "source": "estimate" },
+    { "type": "heist", "code": "14", "name": { "de": "Bank", "en": "Bank" }, "x": 263, "y": 334, "page": "locations/bank.md", "source": "click" },
     { "type": "heist", "code": "15", "name": { "de": "Kaserne", "en": "Barracks" }, "x": 420, "y": 80, "page": "locations/barracks.md", "source": "estimate" },
     { "type": "heist", "code": "16", "name": { "de": "Hafen", "en": "Harbour" }, "x": 850, "y": 262, "page": "locations/harbour.md", "source": "estimate" },
     { "type": "heist", "code": "17", "name": { "de": "Kraftwerk", "en": "Power plant" }, "x": 565, "y": 495, "page": "locations/power-plant.md", "source": "estimate" },
@@ -34,7 +34,7 @@
     { "type": "other", "code": "S2", "name": { "de": "Containergelände", "en": "Container yard" }, "x": 848, "y": 494, "page": "locations/container-yard.md", "source": "click" },
     { "type": "other", "code": "S3", "name": { "de": "Stege", "en": "Jetties" }, "x": 746, "y": 531, "page": "locations/jetties.md", "source": "click" },
     { "type": "other", "code": "S4", "name": { "de": "Sector 16", "en": "Sector 16" }, "x": 773, "y": 134, "page": "locations/sector-16.md", "source": "click" },
-    { "type": "other", "code": "S5", "name": { "de": "Platz vor Bank und Neo-Büro", "en": "Square by the bank and the Neo office" }, "x": 315, "y": 350, "page": "locations/square.md", "source": "estimate" },
+    { "type": "other", "code": "S5", "name": { "de": "Platz vor Bank und Neo-Büro", "en": "Square by the bank and the Neo office" }, "x": 253, "y": 306, "page": "locations/square.md", "source": "click" },
     { "type": "other", "code": "S6", "name": { "de": "Zeppelin-Dock", "en": "Zeppelin dock" }, "x": 753, "y": 579, "page": "locations/zeppelin-dock.md", "source": "click" },
 
     { "type": "tool", "name": { "de": "Axt", "en": "Axe" }, "x": 463, "y": 453, "page": "tools.md", "source": "click" },
@@ -54,6 +54,7 @@
     { "type": "npc", "name": { "de": "Handsome Pete", "en": "Handsome Pete" }, "x": 251, "y": 484, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Barrel Bearer", "en": "Barrel Bearer" }, "x": 807, "y": 120, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Tim Sailor", "en": "Tim Sailor" }, "x": 836, "y": 306, "page": "npcs.md", "source": "click" },
-    { "type": "npc", "name": { "de": "Norman Fillup", "en": "Norman Fillup" }, "x": 369, "y": 451, "page": "npcs.md", "source": "click" }
+    { "type": "npc", "name": { "de": "Norman Fillup", "en": "Norman Fillup" }, "x": 369, "y": 451, "page": "npcs.md", "source": "click" },
+    { "type": "npc", "name": { "de": "Veteran", "en": "Veteran" }, "x": 299, "y": 296, "page": "npcs.md", "source": "click", "note": { "de": "ab Kapitel 2, links neben der Haupttreppe des Neo-Büros", "en": "from chapter 2, left of the main stairs of the Neo office" } }
   ]
 }

@@ -88,7 +88,10 @@ Mit jedem Kapitel werden neue Komplizen verfügbar, vermutlich auch neue Werkzeu
 
 ### Fahrzeuge
 
-*fehlt noch*
+- [Hotrod 1920](vehicles.md)
+- [Lynx Coupe XL](vehicles.md)
+- [Snover Publicio Family](vehicles.md)
+- [TX 50 Transport](vehicles.md)
 
 ## Kapitel 3 {#kapitel-3}
 
