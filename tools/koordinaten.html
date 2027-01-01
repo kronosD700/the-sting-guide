@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Koordinaten-Raster – Stadtkarte</title>
+<style>
+  body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #1d2630; color: #e8edf2; }
+  header { padding: 8px 16px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; background: #26323f; }
+  header label { display: flex; gap: 5px; align-items: center; }
+  #out { font-family: Consolas, monospace; background: #0f151b; padding: 4px 10px; border-radius: 4px; min-width: 250px; }
+  main { padding: 12px 16px; display: flex; gap: 16px; align-items: flex-start; }
+  #stage { position: relative; width: 964px; height: 650px; flex: none; overflow: hidden; background: #34465a; outline: 2px dashed #5b7188; }
+  #stage.drag { outline-color: #f9a825; }
+  #hint { position: absolute; inset: 0; display: grid; place-items: center; color: #a9b8c6; font-size: 18px; pointer-events: none; z-index: 1; }
+  #ref, #img { position: absolute; transform-origin: 0 0; pointer-events: none; }
+  #ref { left: 0; top: 0; width: 964px; height: 650px; }
+  #img { display: none; left: 0; top: 0; }
+  svg { position: absolute; inset: 0; }
+  body.align svg { cursor: move; }
+  body.measure svg { cursor: crosshair; }
+  aside { max-width: 420px; }
+  #list { width: 100%; border-collapse: collapse; font-size: 13px; }
+  #list td { padding: 2px 3px; }
+  #list td.c { font-family: Consolas, monospace; white-space: nowrap; }
+  #list tr.sel { background: #3a4b5d; }
+  #list input, #list select { background: #0f151b; color: inherit; border: 1px solid #3a4b5d; border-radius: 3px; padding: 1px 4px; }
+  #list input { width: 130px; }
+  #list button { padding: 0 6px; }
+  .mark { cursor: grab; }
+  button { background: #3a4b5d; color: inherit; border: 1px solid #5b7188; border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  .help { color: #a9b8c6; font-size: 13px; }
+  .help kbd { background: #3a4b5d; border-radius: 3px; padding: 0 4px; }
+  #err { color: #ff8a80; }
+</style>
+</head>
+<body class="measure">
+<header>
+  <label>Screenshot <input type="file" id="file" accept="image/*"></label>
+  <label><input type="radio" name="mode" value="align"> Ausrichten</label>
+  <label><input type="radio" name="mode" value="measure" checked> Messen</label>
+  <label>Bild <input type="range" id="imgOp" min="0" max="1" step="0.05" value="1"></label>
+  <label>Raster <input type="range" id="op" min="0" max="1" step="0.05" value="0.6"></label>
+  <label><input type="checkbox" id="fine"> fein</label>
+  <label><input type="checkbox" id="showRef"> city-map.svg</label>
+  <label><input type="checkbox" id="showPts" checked> Punkte</label>
+  <span id="out">x –, y – · Feld –</span>
+</header>
+<main>
+  <div id="stage">
+    <div id="hint">tmp/map.png nicht gefunden – Screenshot hier hineinziehen, mit Strg+V einfügen oder oben auswählen</div>
+    <img id="ref" alt="" style="display:none">
+    <img id="img" alt="">
+    <svg id="grid" viewBox="0 0 964 650" width="964" height="650"></svg>
+  </div>
+  <aside>
+    <p class="help">
+      Farben und Formen wie auf der Karte im Guide, Typen über die Legende ein- und ausblendbar.<br>
+      <b>Messen:</b> Klick setzt einen Punkt (roter Ring = neu gemessen). Punkte lassen sich mit der Maus verschieben,
+      <kbd>Pfeiltasten</kbd> verschieben den markierten Punkt um 1 px. Name und Typ eintragen,
+      dann „Alle kopieren“: das ergibt fertige Zeilen für <code>map.json</code> (<code>source: click</code>).
+      Die Liste bleibt im Browser gespeichert.<br>
+      <b>Ausrichten:</b> Bild ziehen, <kbd>Mausrad</kbd> zoomt um den Mauszeiger.
+      <kbd>Pfeiltasten</kbd> verschieben um 1 px (<kbd>Shift</kbd> 10 px), <kbd>+</kbd>/<kbd>−</kbd> zoomen fein.
+      Das Bild ist richtig, wenn die kräftigen Punkte (gemessen, <code>source: click</code>)
+      auf ihren Gebäuden sitzen. Blasse, gestrichelte Punkte sind nur geschätzt.
+      Die Ausrichtung bleibt im Browser gespeichert.
+    </p>
+    <p id="legend" style="display:flex;flex-wrap:wrap;gap:4px 12px"></p>
+    <p><span id="tf"></span> <button id="reset">Ausrichtung zurücksetzen</button></p>
+    <table id="list"></table>
+    <p><button id="copy">Alle kopieren</button> <button id="clear">Liste leeren</button> <span id="copied"></span> <span id="err"></span></p>
+  </aside>
+</main>
+<script>
+/* Same coordinate system as docs/data/map.json and docs/images/city-map.svg:
+   x 0–936, y 0–624, drawn with an offset of (24,20); 12 x 8 cells of 78 px (A–L, 1–8).
+   Start from the repo root: py -m http.server 8001  ->  http://127.0.0.1:8001/tools/koordinaten.html */
+const NS = 'http://www.w3.org/2000/svg', OX = 24, OY = 20, W = 936, H = 624, CELL = 78, COLS = 'ABCDEFGHIJKL';
+const $ = id => document.getElementById(id);
+const svg = $('grid'), img = $('img'), out = $('out');
+const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+
+/* ---------- grid ---------- */
+const fineG = el('g', { stroke: '#fff', 'stroke-width': 0.4, 'stroke-opacity': 0.5 });
+const mainG = el('g', { stroke: '#fff', 'stroke-width': 1.2 });
+const labG  = el('g', { fill: '#fff', 'font-size': 12, 'font-family': 'Arial', 'text-anchor': 'middle' });
+const ptsG  = el('g', { 'font-size': 10, 'font-family': 'Arial' });
+const markG = el('g', {});
+const gridG = el('g', { transform: `translate(${OX},${OY})` });
+gridG.append(fineG, mainG);
+svg.append(gridG, labG, ptsG, markG);
+for (let x = 0; x <= W; x += 13) if (x % CELL) fineG.append(el('line', { x1: x, y1: 0, x2: x, y2: H }));
+for (let y = 0; y <= H; y += 13) if (y % CELL) fineG.append(el('line', { x1: 0, y1: y, x2: W, y2: y }));
+for (let x = 0; x <= W; x += CELL) mainG.append(el('line', { x1: x, y1: 0, x2: x, y2: H }));
+for (let y = 0; y <= H; y += CELL) mainG.append(el('line', { x1: 0, y1: y, x2: W, y2: y }));
+for (let i = 0; i < 12; i++) { const t = el('text', { x: OX + i * CELL + CELL / 2, y: 14 }); t.textContent = COLS[i]; labG.append(t); }
+for (let j = 0; j < 8; j++) { const t = el('text', { x: 12, y: OY + j * CELL + CELL / 2 + 4 }); t.textContent = j + 1; labG.append(t); }
+fineG.style.display = 'none';
+
+const applyOp = () => { gridG.setAttribute('opacity', $('op').value); labG.setAttribute('opacity', Math.max($('op').value, 0.6)); };
+$('op').oninput = applyOp; applyOp();
+$('imgOp').oninput = e => img.style.opacity = e.target.value;
+$('fine').onchange = e => fineG.style.display = e.target.checked ? '' : 'none';
+$('showPts').onchange = e => ptsG.style.display = e.target.checked ? '' : 'none';
+$('showRef').onchange = e => $('ref').style.display = e.target.checked ? '' : 'none';
+document.querySelectorAll('input[name=mode]').forEach(r => r.onchange = () => document.body.className = r.value);
+
+/* ---------- point styles, same as docs/javascripts/city-map.js ---------- */
+const STYLE = {
+  heist:      { shape: 'circle', fill: '#c62828', de: 'Coups' },
+  bar:        { shape: 'rect',   fill: '#1e63c4', de: 'Kneipen' },
+  shop:       { shape: 'rect',   fill: '#2e7d32', de: 'Läden' },
+  other:      { shape: 'circle', fill: '#5f6b78', de: 'Sonstige' },
+  accomplice: { shape: 'dot',    fill: '#f9a825', de: 'Komplizen' },
+  npc:        { shape: 'dot',    fill: '#8e44ad', de: 'NPCs' },
+  tool:       { shape: 'dot',    fill: '#6d4c41', de: 'Werkzeug' }
+};
+const TYPES = Object.keys(STYLE);
+function shape(type, k, attrs) {
+  const st = STYLE[type] || STYLE.other, a = { fill: st.fill, ...attrs };
+  if (st.shape === 'rect') return el('rect', { x: -6 * k, y: -5 * k, width: 12 * k, height: 10 * k, rx: 2, ...a });
+  return el('circle', { r: (st.shape === 'dot' ? 3.5 : 5.5) * k, ...a });
+}
+const hidden = new Set();
+function applyFilter() {
+  for (const g of svg.querySelectorAll('[data-type]')) g.style.display = hidden.has(g.dataset.type) ? 'none' : '';
+}
+$('legend').innerHTML = TYPES.map(t => `<label><input type="checkbox" data-t="${t}" checked>
+  <svg width="14" height="14" viewBox="-7 -7 14 14" style="position:static">${STYLE[t].shape === 'rect'
+    ? `<rect x="-6" y="-5" width="12" height="10" rx="2" fill="${STYLE[t].fill}" stroke="#fff"/>`
+    : `<circle r="${STYLE[t].shape === 'dot' ? 4 : 6}" fill="${STYLE[t].fill}" stroke="#fff"/>`}</svg> ${STYLE[t].de}</label>`).join('');
+$('legend').onchange = e => { const t = e.target.dataset.t; e.target.checked ? hidden.delete(t) : hidden.add(t); applyFilter(); };
+
+/* ---------- reference data from the guide ---------- */
+fetch('../docs/data/map.json').then(r => r.json()).then(data => {
+  for (const p of data.points) {
+    const measured = p.source === 'click';
+    const g = el('g', { 'data-type': p.type, transform: `translate(${p.x + OX},${p.y + OY})`, opacity: measured ? 1 : 0.6 });
+    g.append(shape(p.type, 1, { stroke: '#fff', 'stroke-width': 1.2, 'stroke-dasharray': measured ? 'none' : '2 1.5' }));
+    const t = el('text', { x: 8, y: 3, fill: '#fff', stroke: '#000', 'stroke-width': 2.5, 'paint-order': 'stroke' });
+    t.textContent = p.name?.de ?? p.code ?? '';
+    g.append(t);
+    ptsG.append(g);
+  }
+  applyFilter();
+}).catch(() => $('err').textContent = 'map.json nicht geladen – Seite über py -m http.server im Repo-Ordner öffnen.');
+$('ref').src = '../docs/images/city-map.svg';
+$('ref').style.opacity = 0.5;
+
+/* ---------- image transform (in stage pixels = SVG units) ---------- */
+localStorage.removeItem('koordinaten-transform');   // old format, one alignment for every image
+/* saved alignment, per image size: a different screenshot starts from its own default */
+const KEY = 'koordinaten-ausrichtung';
+let tf = null;
+const sizeKey = () => `${img.naturalWidth}x${img.naturalHeight}`;
+/* tmp/map.png is cut to the frame of city-map.svg (964 x 650, map origin at 24,20), so it needs no shifting.
+   (Made from the original 1165 x 789 screenshot with x 14.5, y -43.8, zoom 0.9085.) */
+const MAP_PNG = { w: 964, h: 650, tf: { x: 0, y: 0, s: 1 } };
+function fitDefault() {
+  if (img.naturalWidth === MAP_PNG.w && img.naturalHeight === MAP_PNG.h) { tf = { ...MAP_PNG.tf }; return; }
+  const s = Math.min(W / img.naturalWidth, H / img.naturalHeight);
+  tf = { x: OX, y: OY, s };
+}
+function render() {
+  if (!tf) return;
+  img.style.transform = `translate(${tf.x}px, ${tf.y}px) scale(${tf.s})`;
+  $('tf').textContent = `Bild: x ${tf.x.toFixed(1)}, y ${tf.y.toFixed(1)}, Zoom ${(tf.s * 100).toFixed(2)} %`;
+  const all = JSON.parse(localStorage.getItem(KEY) || '{}'); all[sizeKey()] = tf; localStorage.setItem(KEY, JSON.stringify(all));
+}
+function zoomAt(f, px, py) { tf.x = px - (px - tf.x) * f; tf.y = py - (py - tf.y) * f; tf.s *= f; render(); }
+$('reset').onclick = () => { if (img.naturalWidth) { fitDefault(); render(); } };
+
+function show(src) {
+  img.onload = () => { tf = JSON.parse(localStorage.getItem(KEY) || '{}')[sizeKey()] || null; if (!tf) fitDefault(); img.style.display = 'block'; $('hint').style.display = 'none'; render(); };
+  img.onerror = () => { img.style.display = 'none'; $('hint').style.display = ''; };
+  img.src = src;
+}
+function load(file) {
+  if (!file || !file.type.startsWith('image/')) return;
+  show(URL.createObjectURL(file));
+}
+/* The screenshot lives in tmp/ (git-ignored, game content stays out of the repo). */
+show('../tmp/map.png');
+$('file').onchange = e => load(e.target.files[0]);
+const stage = $('stage');
+stage.ondragover = e => { e.preventDefault(); stage.classList.add('drag'); };
+stage.ondragleave = () => stage.classList.remove('drag');
+stage.ondrop = e => { e.preventDefault(); stage.classList.remove('drag'); load(e.dataTransfer.files[0]); };
+document.onpaste = e => load([...e.clipboardData.files][0]);
+
+/* ---------- mouse ---------- */
+function stagePos(ev) { const r = svg.getBoundingClientRect(); return { px: (ev.clientX - r.left) * 964 / r.width, py: (ev.clientY - r.top) * 650 / r.height }; }
+function coords(ev) {
+  const { px, py } = stagePos(ev);
+  const x = Math.round(px - OX), y = Math.round(py - OY);
+  if (x < 0 || y < 0 || x > W || y > H) return null;
+  return { x, y, cell: COLS[Math.min(11, Math.floor(x / CELL))] + (Math.min(7, Math.floor(y / CELL)) + 1) };
+}
+let drag = null;
+svg.onmousedown = ev => {
+  if (document.body.className !== 'align' || !tf) return;
+  drag = { ...stagePos(ev), x: tf.x, y: tf.y }; ev.preventDefault();
+};
+window.onmouseup = () => drag = null;
+svg.onmousemove = ev => {
+  const c = coords(ev);
+  out.textContent = c ? `x ${c.x}, y ${c.y} · Feld ${c.cell}` : 'außerhalb der Karte';
+  if (drag) { const p = stagePos(ev); tf.x = drag.x + p.px - drag.px; tf.y = drag.y + p.py - drag.py; render(); }
+};
+svg.onwheel = ev => {
+  if (document.body.className !== 'align' || !tf) return;
+  ev.preventDefault();
+  const { px, py } = stagePos(ev);
+  zoomAt(ev.deltaY < 0 ? 1.02 : 1 / 1.02, px, py);
+};
+/* ---------- measured points ---------- */
+const PKEY = 'koordinaten-punkte';
+let points = JSON.parse(localStorage.getItem(PKEY) || '[]'), sel = -1, moving = null;
+const cellOf = (x, y) => COLS[Math.min(11, Math.floor(x / CELL))] + (Math.min(7, Math.floor(y / CELL)) + 1);
+const esc = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+function save() { localStorage.setItem(PKEY, JSON.stringify(points)); }
+function drawMarks() {
+  markG.replaceChildren();
+  points.forEach((p, i) => {
+    const g = el('g', { class: 'mark', 'data-type': p.type, transform: `translate(${p.x + OX},${p.y + OY})` });
+    g.append(el('circle', { r: i === sel ? 11 : 9, fill: 'none', stroke: '#ff1744', 'stroke-width': i === sel ? 2.5 : 1.5 }));
+    g.append(shape(p.type, 1.1, { stroke: '#fff', 'stroke-width': 1.5 }));
+    const t = el('text', { x: 7, y: 4, fill: '#fff', stroke: '#000', 'stroke-width': 2.5, 'paint-order': 'stroke', 'font-size': 11, 'font-family': 'Arial' });
+    t.textContent = p.name || i + 1;
+    g.append(t);
+    g.onmousedown = ev => { if (document.body.className !== 'measure') return; ev.stopPropagation(); ev.preventDefault(); sel = i; moving = i; refresh(); };
+    markG.append(g);
+  });
+  applyFilter();
+}
+function drawList() {
+  $('list').innerHTML = points.map((p, i) => `<tr data-i="${i}" class="${i === sel ? 'sel' : ''}">
+    <td class="c">${i + 1}</td><td class="c">${p.x}, ${p.y}</td><td class="c">${cellOf(p.x, p.y)}</td>
+    <td><input data-k="name" value="${esc(p.name)}" placeholder="Name"></td>
+    <td><span style="display:inline-block;width:10px;height:10px;border-radius:${STYLE[p.type]?.shape === 'rect' ? 2 : 5}px;background:${(STYLE[p.type] || STYLE.other).fill};border:1px solid #fff"></span>
+      <select data-k="type">${TYPES.map(t => `<option${t === p.type ? ' selected' : ''}>${t}</option>`).join('')}</select></td>
+    <td><button data-del title="Punkt löschen">✕</button></td></tr>`).join('');
+}
+function refresh() { save(); drawMarks(); drawList(); }
+$('list').oninput = ev => { const i = +ev.target.closest('tr').dataset.i, k = ev.target.dataset.k; if (!k) return; points[i][k] = ev.target.value; save(); drawMarks(); if (k === 'type') drawList(); };
+$('list').onclick = ev => {
+  const tr = ev.target.closest('tr'); if (!tr) return;
+  const i = +tr.dataset.i;
+  if (ev.target.dataset.del !== undefined) { points.splice(i, 1); sel = -1; refresh(); return; }
+  if (sel !== i) { sel = i; drawMarks(); [...$('list').rows].forEach((r, k) => r.className = k === i ? 'sel' : ''); }
+};
+svg.addEventListener('mousemove', ev => {
+  if (moving === null) return;
+  const c = coords(ev); if (!c) return;
+  points[moving].x = c.x; points[moving].y = c.y; drawMarks(); drawList();
+});
+window.addEventListener('mouseup', () => { if (moving !== null) { moving = null; save(); } });
+svg.onclick = ev => {
+  if (document.body.className !== 'measure' || ev.target.closest('.mark')) return;
+  const c = coords(ev); if (!c) return;
+  points.push({ name: '', type: 'other', x: c.x, y: c.y }); sel = points.length - 1; refresh();
+  navigator.clipboard?.writeText(`"x": ${c.x}, "y": ${c.y}`);
+};
+function line(p) {
+  const n = JSON.stringify(p.name || '');
+  return `    { "type": "${p.type}", "name": { "de": ${n}, "en": ${n} }, "x": ${p.x}, "y": ${p.y}, "source": "click" },`;
+}
+$('copy').onclick = () => {
+  navigator.clipboard?.writeText(points.map(line).join('\n'));
+  $('copied').textContent = `${points.length} Zeilen kopiert`; setTimeout(() => $('copied').textContent = '', 2000);
+};
+$('clear').onclick = () => { if (points.length && confirm('Alle gemessenen Punkte löschen?')) { points = []; sel = -1; refresh(); } };
+refresh();
+
+/* ---------- keyboard fine tuning ---------- */
+window.onkeydown = ev => {
+  if (ev.target.tagName === 'SELECT' || ev.target.tagName === 'INPUT' && ev.target.type !== 'radio' && ev.target.type !== 'checkbox') return;
+  const step = ev.shiftKey ? 10 : 1;
+  const moves = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+  if (document.body.className === 'measure') {
+    if (moves[ev.key] && points[sel]) {
+      const p = points[sel];
+      p.x = Math.max(0, Math.min(W, p.x + moves[ev.key][0])); p.y = Math.max(0, Math.min(H, p.y + moves[ev.key][1]));
+      refresh(); ev.preventDefault();
+    } else if ((ev.key === 'Delete') && points[sel]) { points.splice(sel, 1); sel = -1; refresh(); }
+    return;
+  }
+  if (!tf) return;
+  if (moves[ev.key]) { tf.x += moves[ev.key][0]; tf.y += moves[ev.key][1]; render(); ev.preventDefault(); }
+  else if (ev.key === '+' || ev.key === '-') { zoomAt(ev.key === '+' ? 1.002 : 1 / 1.002, OX + W / 2, OY + H / 2); ev.preventDefault(); }
+};
+</script>
+</body>
+</html>

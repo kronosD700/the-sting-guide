@@ -1,38 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 650" width="964" height="650" font-family="Arial, Helvetica, sans-serif">
-  <!-- Schematic city map, own drawing. Grid: 12 x 8 cells of 78 px (A–L, 1–8). Markers come from data/map.json via javascripts/city-map.js. -->
+  <!-- Schematic city map, own drawing (outline and roads traced from an aligned screenshot, see tools/koordinaten.html). Grid: 12 x 8 cells of 78 px (A–L, 1–8). Markers come from data/map.json via javascripts/city-map.js. -->
   <rect width="964" height="650" fill="#34465a"/>
   <g transform="translate(24,20)">
     <!-- Stadtfläche -->
-    <path d="M75 232 H180 V185 H360 V15 H520 V62 H600 V40 H905 V215 H740 V330 H915 V470 H885 V610 H727 V490 H610 V525 H490 V600 H310 V560 H15 V465 H60 V430 H75 Z" fill="#ead7bd" stroke="#f7efe2" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M356 14 H517 V60 H590 V97 H635 V77 H680 V57 H825 V91 H902 V180 H825 V207 H760 V272 H712 V330 H750 V345 H792 V307 H920 V332 H870 V420 H917 V455 H877 V482 H862 V580 H807 V552 H760 V560 H727 V490 H595 V562 H380 V592 H295 V562 H245 V570 H11 V510 H55 V482 H70 V457 H130 V435 H75 V225 H180 V179 H262 V164 H370 V105 H356 Z" fill="#ead7bd" stroke="#f7efe2" stroke-width="3" stroke-linejoin="round"/>
     <!-- Grünflächen -->
     <g fill="#8fbf74">
-      <path d="M15 465 H130 V510 H247 V560 H15 Z"/>
+      <path d="M70 457 H130 V502 H245 V567 H12 V510 H55 V482 H70 Z"/>
       <rect x="455" y="165" width="170" height="80" rx="4"/>
-      <rect x="197" y="415" width="63" height="25" rx="3"/>
+      <rect x="195" y="412" width="62" height="25" rx="3"/>
+      <rect x="300" y="212" width="30" height="13" rx="2"/>
     </g>
     <!-- Straßen (vereinfacht) -->
     <g fill="none" stroke="#fff7de" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M85 390 H915"/>
-      <path d="M80 300 H410"/>
-      <path d="M190 195 H500"/>
-      <path d="M385 120 H900"/>
-      <path d="M120 460 H900"/>
-      <path d="M260 540 H480"/>
-      <path d="M100 235 V460"/>
-      <path d="M200 300 V520"/>
-      <path d="M300 195 V545"/>
-      <path d="M390 120 V595"/>
-      <path d="M470 230 V460"/>
-      <path d="M600 120 V470"/>
-      <path d="M700 120 V480"/>
-      <path d="M850 330 V470"/>
-      <path d="M800 470 V600"/>
+      <path d="M525 66 H575 V117"/>
+      <path d="M378 285 V117 H585"/>
+      <path d="M461 117 V172"/>
+      <path d="M412 220 V154 H616"/>
+      <path d="M435 171 V242"/>
+      <path d="M273 285 V172 H378"/>
+      <path d="M273 204 H378"/>
+      <path d="M192 236 V188 H273"/>
+      <path d="M87 370 V236 H401 V382"/>
+      <path d="M331 236 V282"/>
+      <path d="M147 282 H401"/>
+      <path d="M200 282 V400"/>
+      <path d="M184 400 H369"/>
+      <path d="M181 331 V452"/>
+      <path d="M308 358 H401"/>
+      <path d="M317 378 H436 V442"/>
+      <path d="M368 420 H436"/>
+      <path d="M125 449 H311"/>
+      <path d="M297 400 V449"/>
+      <path d="M145 449 V494"/>
+      <path d="M263 449 V487"/>
+      <path d="M87 370 H134"/>
+      <path d="M401 338 H752"/>
+      <path d="M559 266 V338"/>
+      <path d="M598 303 V338"/>
+      <path d="M621 338 V414"/>
+      <path d="M621 369 H704"/>
+      <path d="M496 403 V460 H598 V402"/>
+      <path d="M491 415 H550"/>
+      <path d="M598 445 H669"/>
+      <path d="M386 511 H459"/>
+      <path d="M312 587 H371"/>
+      <path d="M641 202 H760"/>
+      <path d="M641 202 V261"/>
+      <path d="M687 202 V290"/>
+      <path d="M742 202 V272 H704 V446"/>
+      <path d="M671 429 H736 V477 H622"/>
+      <path d="M715 107 H831"/>
+      <path d="M724 152 H795"/>
+      <path d="M750 338 V367 H855"/>
+      <path d="M803 335 H855 V452"/>
+      <path d="M736 452 H904"/>
+      <path d="M760 429 H904"/>
+      <path d="M795 452 V520"/>
     </g>
     <!-- Stege -->
     <g stroke="#f7efe2" stroke-width="6" stroke-linecap="square">
-      <path d="M675 515 H727"/>
-      <path d="M675 529 H727"/>
-      <path d="M675 550 H727"/>
+      <path d="M675 508 H724"/>
+      <path d="M675 524 H724"/>
+      <path d="M675 543 H724"/>
     </g>
     <!-- Raster -->
     <g stroke="#2b3a4a" stroke-opacity="0.35" stroke-width="1">
