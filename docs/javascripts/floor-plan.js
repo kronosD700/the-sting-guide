@@ -9,8 +9,8 @@
   const NS = 'http://www.w3.org/2000/svg';
   const FILL = { loot: '#f6d77a', empty: '#d9cbb5', unknown: '#ffffff' };
   const LABELS = {
-    de: { unknown: 'noch nicht untersucht', empty: 'keine Beute', total: 'Beute auf dieser Ebene', none: 'bisher keine', open: 'Räume noch offen' },
-    en: { unknown: 'not checked yet', empty: 'no loot', total: 'Loot on this level', none: 'none so far', open: 'rooms still to check' }
+    de: { unknown: 'noch nicht untersucht', empty: 'keine Beute', total: 'Beute auf dieser Ebene', none: 'bisher keine', nothing: 'keine', open: 'Räume noch offen' },
+    en: { unknown: 'not checked yet', empty: 'no loot', total: 'Loot on this level', none: 'none so far', nothing: 'none', open: 'rooms still to check' }
   };
 
   function pageLang() {
@@ -84,16 +84,32 @@
 
       const box = shape.getBBox();
       const numbered = /^\d+$/.test(id);
+      const small = box.width < 60;
+      if (!numbered) {
+        // rooms without a number (bathroom, WCs, …) are labelled with their name in the page language,
+        // shrunk to fit narrow rooms
+        const name = localized(room.name, lang);
+        const size = Math.min(small ? 10 : 13, (box.width - 6) / (name.length * 0.62));
+        const labelAt = room.labelAt || [box.x + box.width / 2, small ? box.y + box.height - 5 : box.y + box.height / 2 + 5];
+        el('text', {
+          class: 'floor-plan__name',
+          x: labelAt[0],
+          y: labelAt[1],
+          'text-anchor': 'middle',
+          'font-size': size.toFixed(1),
+          'font-weight': 'bold',
+          fill: '#3b2a1e'
+        }, svg).textContent = name;
+      }
       if (status === 'loot') {
         const at = room.lootAt || [box.x + box.width - 25, box.y + box.height / 2];
         marker(svg, at[0], at[1], '$', true);
         items = items.concat(room.loot);
       } else if (status === 'unknown') {
         open++;
-        // numbered rooms: right of the number; small rooms (WCs): near the bottom; otherwise centred
-        const at = numbered ? [box.x + box.width - 35, box.y + box.height / 2]
-          : box.width < 60 ? [box.x + box.width / 2, box.y + box.height - 7]
-          : [box.x + box.width / 2, box.y + box.height / 2];
+        // numbered rooms: right of the number; rooms with a name label: top left corner
+        // (lootAt from the data overrides the position of both markers)
+        const at = room.lootAt || (numbered ? [box.x + box.width - Math.min(35, box.width * 0.2), box.y + box.height / 2] : [box.x + 9, box.y + 9]);
         marker(svg, at[0], at[1], '?', false);
       }
     });
@@ -131,7 +147,7 @@
     summary.className = 'floor-plan__summary';
     summary.textContent = text.total + ': ' + (result.items.length
       ? money(sum(result.items, 'value'), lang) + ' / ' + weight(sum(result.items, 'weight'), lang)
-      : text.none) + (result.open ? ' · ' + result.open + ' ' + text.open : '');
+      : result.open ? text.none : text.nothing) + (result.open ? ' · ' + result.open + ' ' + text.open : '');
     svg.insertAdjacentElement('afterend', summary);
   }
 

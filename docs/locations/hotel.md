@@ -4,12 +4,9 @@
 
 ## Coup {#coup}
 
-Mindestanforderung laut Einsatzbesprechung:
+Werte laut Spiel:
 
-| Wert | |
-| --- | ---: |
-| Benötigte Beute | 1750 $ |
-| Benötigtes Gewicht | 5 kg |
+<!-- floor-plan: hotel required -->
 
 ### Einstieg
 
@@ -26,15 +23,9 @@ Die Küche liegt direkt neben der Haupttreppe. Von vorne muss man dagegen erst u
 
 Das Hotel hat **5 Ebenen**, vom Erdgeschoss bis zur Dachterrasse. Die **Haupttreppe** liegt hinten in der Mitte, am Ende der Lobby.
 
-| Ebene | Beute | Sicherheit |
-| --- | --- | --- |
-| [Erdgeschoss](#erdgeschoss) | 1300 $ / 400 g (Tresor in 002) | Tresor, Wache in der Lobby |
-| [1. Obergeschoss](#1-obergeschoss) | bisher 100 $ / 1 kg (Handtasche in 102) | |
-| 2. Obergeschoss | | |
-| 3. Obergeschoss | | |
-| Dachterrasse | | |
+<!-- floor-plan: hotel levels -->
 
-Die Türen haben im Spiel keine Nummern. Die Zimmer sind hier deshalb so nummeriert: **erste Ziffer = Stockwerk**, dann links von hinten (Treppe) nach vorne, danach rechts genauso – im Erdgeschoss also 001–007, im 1. Obergeschoss 101–108.
+Die Türen haben im Spiel keine Nummern. Die Zimmer sind hier deshalb so nummeriert: **erste Ziffer = Stockwerk**, dann links von hinten (Treppe) nach vorne, danach rechts genauso – im Erdgeschoss also 001–007, im 1. Obergeschoss 101–108, im 2. Obergeschoss 201–209 (209 über dem Haupteingang), im 3. Obergeschoss 301–306.
 
 Die Grundrisse sind eigene, schematische Zeichnungen (Haupteingang unten, Rückseite oben, Proportionen geschätzt):
 
@@ -51,57 +42,57 @@ Die Grundrisse sind eigene, schematische Zeichnungen (Haupteingang unten, Rücks
 | Rote gestrichelte Linie | Wachrunde |
 | Schraffiert mit goldenem Rand | Galerie: Luftraum über der Lobby mit Geländer |
 
-Fährt man mit der Maus über einen Raum, zeigt der Grundriss Name und Beute. Die Raumdaten stehen in `docs/data/hotel.json`.
+Fährt man mit der Maus über einen Raum, zeigt der Grundriss Name und Beute. Grundrisse, Raumtabellen und Summen kommen alle aus `docs/data/hotel.json`.
 
 ### Erdgeschoss {#erdgeschoss}
 
 ![Grundriss Erdgeschoss](../images/hotel-floor-0.svg)
 
-| Nr. | Raum | Lage | Beute |
-| --- | --- | --- | --- |
-| – | Lobby mit Rezeption | Mitte, vom Haupteingang bis zur Treppe | – |
-| 001 | Waschküche | Links ganz hinten | – |
-| 002 | Büro | Links hinten | **Tresor**, siehe unten |
-| 003 | Lager (Koffer, Kisten) | Links Mitte | – |
-| 004 | Zimmer (Bett, Tisch) | Links vorne | – |
-| 005 | Küche | Rechts hinten, mit Tür nach draußen | – |
-| 006 | Restaurant | Rechts Mitte | – |
-| 007 | Bar | Rechts vorne | – |
+<!-- floor-plan: hotel rooms 0 -->
 
 Inhalt des Tresors im Büro (002):
 
-| Beute | Gewicht | Wert |
-| --- | ---: | ---: |
-| Geldbündel | 100 g | 200 $ |
-| Geldbündel | 100 g | 300 $ |
-| Geldbündel | 100 g | 400 $ |
-| Geldbündel | 100 g | 400 $ |
-| **Summe** | **400 g** | **1300 $** |
+<!-- floor-plan: hotel loot 002 -->
 
-Der Tresor reicht also weder für die 1750 $ noch für die 5 kg. Es fehlen noch mindestens **450 $ und 4,6 kg** aus den oberen Ebenen.
+Der Tresor allein reicht also weder für die benötigte Beute noch für das Gewicht.
 
 **Tresor öffnen:** Mit dem [Handbohrer](../tools.md) geht es, dauert aber recht lange. Er ist leise genug, dass die Wache nichts hört. Die [Bohrmaschine](../tools.md) ist zu laut.
 
-**Wache:** Eine Wache geht immer wieder durch die Lobby, wahrscheinlich kontrolliert sie die Doppeltür am Haupteingang. Ins Büro und die anderen Räume kommt sie nicht.
+**Wache:** Eine Wache geht immer wieder durch die Lobby, wahrscheinlich kontrolliert sie die Doppeltür am Haupteingang. Ins Büro und die anderen Räume im Erdgeschoss kommt sie nicht, sie geht aber auch hinauf ins [2. Obergeschoss](#2-obergeschoss).
 
 ### 1. Obergeschoss {#1-obergeschoss}
 
-In der Mitte liegt eine **Galerie** mit Geländer, von der man in die Lobby hinunterschaut. Ein Flur führt rundherum.
+In der Mitte liegt eine **Galerie** mit Geländer, von der man in die Lobby hinunterschaut. Der Luftraum reicht vorne bis in den Vorbau über dem Eingang. Ein Flur führt rundherum. Die hinteren Zimmer 101 und 105 sind breiter als die übrigen.
 
 ![Grundriss 1. Obergeschoss](../images/hotel-floor-1.svg)
 
-| Raum | Lage | Beute |
-| --- | --- | --- |
-| 101 (Doppelzimmer) | Links hinten | ? |
-| 102 | Links | Handtasche, 1 kg, 100 $ |
-| 103 | Links | – |
-| 104 | Links vorne | – |
-| 105 | Rechts hinten | ? |
-| 106 | Rechts | ? |
-| 107 | Rechts | ? |
-| 108 | Rechts vorne | ? |
-| Bad | Mitte hinten | ? |
-| 3 WCs | Mitte | ? |
+<!-- floor-plan: hotel rooms 1 -->
+
+### 2. Obergeschoss {#2-obergeschoss}
+
+Keine Galerie: Hinter der Treppe liegt ein **Treppenflur** mit einer Säule, von dort führen Flure links und rechts am Mittelteil vorbei nach vorne. Im Mittelteil liegen zwei WCs, ein **Abstellraum mit Kisten**, ein Bad, vorne ein **Salon** (Tisch, Stühle) mit einem weiteren WC. Über dem Haupteingang liegt ein Zweibettzimmer (209).
+
+**Wache:** Die Wache aus dem Erdgeschoss kommt auch hier herauf.
+
+![Grundriss 2. Obergeschoss](../images/hotel-floor-2.svg)
+
+<!-- floor-plan: hotel rooms 2 -->
+
+### 3. Obergeschoss {#3-obergeschoss}
+
+Zwei spiegelgleiche **Suiten**: Von der Treppe kommt man in einen breiten Flur mit zwei Säulen. Links und rechts hinten liegt je ein kleiner Raum mit Schrank (eigener Raum, grenzt an das Wohnzimmer), davor je ein **Wohnzimmer** (Sofa, Sessel) und vorne je ein **Schlafzimmer** über die halbe Gebäudebreite. In der Mitte liegen zwei Bäder mit je einem WC. Über dem Haupteingang ist hier nur das Dach des Vorbaus. An der rechten Wand des rechten Wohnzimmers (305) hängt ein **Gemälde**.
+
+![Grundriss 3. Obergeschoss](../images/hotel-floor-3.svg)
+
+<!-- floor-plan: hotel rooms 3 -->
+
+### Dachterrasse {#dachterrasse}
+
+Die Treppe endet in einem **Treppenaufgang** hinten in der Mitte, die Tür führt nach vorne auf die Terrasse. In der Mitte steht ein großes gestreiftes **Zelt** (Sonnendach), rundherum Sonnenschirme mit Liegestühlen und kleinen Tischen sowie Palmen in Kübeln. Hinten rechts stehen zwei dunkle Aufbauten. Die Terrasse ist vom Haupteingang bis zur Rückseite spiegelgleich aufgebaut und hat rundherum ein Geländer; über dem Haupteingang liegt tiefer das Dach des Vorbaus.
+
+![Grundriss Dachterrasse](../images/hotel-floor-4.svg)
+
+<!-- floor-plan: hotel rooms 4 -->
 
 !!! note "Fehlt noch"
     Obere Ebenen, Sicherheitsanlagen, empfohlenes Team, Werkzeug und Fahrzeug.

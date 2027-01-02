@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 710" width="640" height="710" font-family="Arial, Helvetica, sans-serif">
+  <!-- Jewel's Memorial Hotel, 2nd floor. Schematic own drawing, main entrance at the bottom, back (start) at the top; the hotel is symmetric around x = 320. Proportions estimated. Language-neutral: room numbers (first digit = floor) and symbols only, legend in locations/hotel(.en).md. Rooms carry data-room; javascripts/floor-plan.js colours them from data/hotel.json. -->
+  <defs>
+    <pattern id="hotel2-stairs" width="10" height="6" patternUnits="userSpaceOnUse">
+      <rect width="10" height="6" fill="#b03a2e"/>
+      <path d="M0 5.5 H10" stroke="#7d2219" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="710" fill="#34465a"/>
+
+  <!-- Gebäude: Flure -->
+  <path d="M40 120 H240 V20 H400 V120 H600 V560 H420 V675 H220 V560 H40 Z" fill="#f7efe2" stroke="#5b3a29" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Haupttreppe und Säule im Treppenflur -->
+  <rect x="240" y="20" width="160" height="100" fill="url(#hotel2-stairs)" stroke="#5b3a29" stroke-width="2"/>
+  <circle cx="320" cy="200" r="11" fill="#7a3b2e" stroke="#5b3a29" stroke-width="1.5"/>
+
+  <!-- Räume (Farbe je nach Beute setzt floor-plan.js) -->
+  <g stroke="#5b3a29" stroke-width="2">
+    <rect data-room="201" x="40" y="120" width="200" height="94.7" fill="#ffffff"/>
+    <rect data-room="202" x="40" y="214.7" width="150" height="138.7" fill="#ffffff"/>
+    <rect data-room="203" x="40" y="353.3" width="150" height="121.3" fill="#ffffff"/>
+    <rect data-room="204" x="40" y="474.7" width="205" height="85.3" fill="#ffffff"/>
+    <rect data-room="205" x="400" y="120" width="200" height="94.7" fill="#ffffff"/>
+    <rect data-room="206" x="450" y="214.7" width="150" height="138.7" fill="#ffffff"/>
+    <rect data-room="207" x="450" y="353.3" width="150" height="121.3" fill="#ffffff"/>
+    <rect data-room="208" x="395" y="474.7" width="205" height="85.3" fill="#ffffff"/>
+    <rect data-room="209" x="220" y="560" width="200" height="115" fill="#ffffff"/>
+    <!-- Mitte: 2 WCs, Abstellraum, Bad, Salon, WC -->
+    <rect data-room="2-wc-1" x="245" y="260" width="37" height="93.3" fill="#ffffff"/>
+    <rect data-room="2-wc-2" x="282" y="260" width="37" height="93.3" fill="#ffffff"/>
+    <rect data-room="2-store" x="319" y="260" width="76" height="93.3" fill="#ffffff"/>
+    <rect data-room="2-bath" x="245" y="353.3" width="150" height="86.7" fill="#ffffff"/>
+    <rect data-room="2-lounge" x="245" y="474.7" width="115" height="85.3" fill="#ffffff"/>
+    <rect data-room="2-wc-3" x="360" y="474.7" width="35" height="85.3" fill="#ffffff"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#3b2a1e" text-anchor="middle">
+    <text x="140" y="174.7">201</text>
+    <text x="115" y="290.7">202</text>
+    <text x="115" y="421.3">203</text>
+    <text x="142" y="524">204</text>
+    <text x="500" y="174.7">205</text>
+    <text x="525" y="290.7">206</text>
+    <text x="525" y="421.3">207</text>
+    <text x="497" y="524">208</text>
+    <text x="320" y="631.3">209</text>
+  </g>
+  <!-- Einrichtung: Wanne, WC-Schüsseln, Kisten, Tisch im Salon -->
+  <rect x="363" y="364" width="24" height="53.3" rx="8" fill="#e8f1f5" stroke="#8aa" stroke-width="1.5"/>
+  <g fill="#e8f1f5" stroke="#8aa" stroke-width="1.5">
+    <ellipse cx="263" cy="286.7" rx="6" ry="8"/>
+    <ellipse cx="300" cy="286.7" rx="6" ry="8"/>
+    <ellipse cx="377" cy="500" rx="6" ry="8"/>
+  </g>
+  <g fill="#b07a45" stroke="#6d4a2a" stroke-width="1">
+    <rect x="377" y="269.3" width="11" height="14.7"/>
+    <rect x="377" y="330.7" width="11" height="14.7"/>
+    <rect x="326" y="333.3" width="11" height="12"/>
+  </g>
+  <circle cx="270" cy="500" r="9" fill="#6b6b6b" stroke="#444" stroke-width="1"/>
+</svg>

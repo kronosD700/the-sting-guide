@@ -1,41 +1,79 @@
 {
-  "_info": "Rooms of Jewel's Memorial Hotel for the floor plans images/hotel-floor-*.svg (room id = data-room attribute in the SVG). loot: null = not checked yet, [] = no loot, otherwise the items with weight in grams and value in dollars. lootAt: position of the $ marker in SVG coordinates (optional, default: right side of the room).",
-  "required": { "value": 1750, "weight": 5000 },
+  "_info": "Rooms of Jewel's Memorial Hotel. Used by the floor plans images/hotel-floor-*.svg (room id = data-room attribute, see javascripts/floor-plan.js) and by hooks/floor_plans.py, which builds the tables on locations/hotel(.en).md. A room belongs to the level given by the first character of its id. loot: null = not checked yet, [] = no loot, otherwise the items with weight in grams and value in dollars. lootAt / labelAt: position of the $ or ? marker / of the name label in SVG coordinates (optional). possible: total loot value according to the game.",
+  "required": {"value": 1720, "weight": 5000},
+  "possible": 3440,
+  "levels": [
+    {"id": "0", "name": {"de": "Erdgeschoss", "en": "Ground floor"}, "anchor": "erdgeschoss", "security": {"de": "Tresor, Wache in der Lobby", "en": "Safe, guard in the lobby"}},
+    {"id": "1", "name": {"de": "1. Obergeschoss", "en": "1st floor"}, "anchor": "1-obergeschoss"},
+    {"id": "2", "name": {"de": "2. Obergeschoss", "en": "2nd floor"}, "anchor": "2-obergeschoss", "security": {"de": "Wache aus dem Erdgeschoss kommt herauf", "en": "The guard from the ground floor comes up here"}},
+    {"id": "3", "name": {"de": "3. Obergeschoss", "en": "3rd floor"}, "anchor": "3-obergeschoss"},
+    {"id": "4", "name": {"de": "Dachterrasse", "en": "Roof terrace"}, "anchor": "dachterrasse"}
+  ],
   "rooms": {
-    "001": { "name": { "de": "Waschküche", "en": "Laundry" }, "loot": [] },
-    "002": {
-      "name": { "de": "Büro", "en": "Office" },
-      "lootAt": [137, 136],
-      "loot": [
-        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 200 },
-        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 300 },
-        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 400 },
-        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 400 }
-      ]
-    },
-    "003": { "name": { "de": "Lager", "en": "Storage" }, "loot": [] },
-    "004": { "name": { "de": "Zimmer", "en": "Room" }, "loot": [] },
-    "005": { "name": { "de": "Küche", "en": "Kitchen" }, "loot": [] },
-    "006": { "name": { "de": "Restaurant", "en": "Restaurant" }, "loot": [] },
-    "007": { "name": { "de": "Bar", "en": "Bar" }, "loot": [] },
-
-    "101": { "name": { "de": "Doppelzimmer", "en": "Double room" }, "loot": null },
-    "102": {
-      "name": { "de": "Zimmer", "en": "Room" },
-      "lootAt": [145, 236],
-      "loot": [
-        { "name": { "de": "Handtasche", "en": "Handbag" }, "weight": 1000, "value": 100 }
-      ]
-    },
-    "103": { "name": { "de": "Zimmer", "en": "Room" }, "loot": [] },
-    "104": { "name": { "de": "Zimmer", "en": "Room" }, "loot": [] },
-    "105": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
-    "106": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
-    "107": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
-    "108": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
-    "1-bath": { "name": { "de": "Bad", "en": "Bathroom" }, "loot": null },
-    "1-wc-1": { "name": { "de": "WC", "en": "WC" }, "loot": null },
-    "1-wc-2": { "name": { "de": "WC", "en": "WC" }, "loot": null },
-    "1-wc-3": { "name": { "de": "WC", "en": "WC" }, "loot": null }
+    "0-lobby": {"name": {"de": "Lobby mit Rezeption", "en": "Lobby with reception"}, "position": {"de": "Mitte, vom Haupteingang bis zur Treppe", "en": "Middle, from the main entrance to the staircase"}, "loot": []},
+    "001": {"name": {"de": "Waschküche", "en": "Laundry"}, "position": {"de": "Links ganz hinten", "en": "Left, far back"}, "loot": []},
+    "002": {"name": {"de": "Büro", "en": "Office"}, "position": {"de": "Links hinten", "en": "Left, back"}, "lootAt": [157, 221.3], "loot": [
+        {"name": {"de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)"}, "weight": 100, "value": 200},
+        {"name": {"de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)"}, "weight": 100, "value": 300},
+        {"name": {"de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)"}, "weight": 100, "value": 400},
+        {"name": {"de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)"}, "weight": 100, "value": 400}
+    ]},
+    "003": {"name": {"de": "Lager (Koffer, Kisten)", "en": "Storage (suitcases, crates)"}, "position": {"de": "Links Mitte", "en": "Left, middle"}, "loot": []},
+    "004": {"name": {"de": "Zimmer (Bett, Tisch)", "en": "Room (bed, table)"}, "position": {"de": "Links vorne", "en": "Left, front"}, "loot": []},
+    "005": {"name": {"de": "Küche", "en": "Kitchen"}, "position": {"de": "Rechts hinten, mit Tür nach draußen", "en": "Right, back, with a door to the outside"}, "loot": []},
+    "006": {"name": {"de": "Restaurant", "en": "Restaurant"}, "position": {"de": "Rechts Mitte", "en": "Right, middle"}, "loot": []},
+    "007": {"name": {"de": "Bar", "en": "Bar"}, "position": {"de": "Rechts vorne", "en": "Right, front"}, "loot": []},
+    "101": {"name": {"de": "Doppelzimmer", "en": "Double room"}, "position": {"de": "Links hinten, breiter als 102–104", "en": "Left, back, wider than 102–104"}, "loot": []},
+    "102": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Links", "en": "Left"}, "lootAt": [160, 354.7], "loot": [
+        {"name": {"de": "Handtasche", "en": "Handbag"}, "weight": 1000, "value": 100}
+    ]},
+    "103": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Links", "en": "Left"}, "loot": []},
+    "104": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Links vorne", "en": "Left, front"}, "loot": []},
+    "105": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Rechts hinten, breiter als 106–108", "en": "Right, back, wider than 106–108"}, "loot": []},
+    "106": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Rechts", "en": "Right"}, "loot": []},
+    "107": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Rechts", "en": "Right"}, "loot": []},
+    "108": {"name": {"de": "Zimmer", "en": "Room"}, "position": {"de": "Rechts vorne", "en": "Right, front"}, "loot": []},
+    "1-bath": {"name": {"de": "Bad", "en": "Bathroom"}, "position": {"de": "Mitte hinten", "en": "Middle, back"}, "loot": []},
+    "1-wc-1": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte, linkes WC", "en": "Middle, left WC"}, "loot": []},
+    "1-wc-2": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte, mittleres WC", "en": "Middle, centre WC"}, "loot": []},
+    "1-wc-3": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte, rechtes WC", "en": "Middle, right WC"}, "loot": []},
+    "201": {"name": {"de": "Zweibettzimmer", "en": "Twin room"}, "position": {"de": "Links hinten, bis zum Treppenflur", "en": "Left, back, up to the stair hall"}, "loot": []},
+    "202": {"name": {"de": "Doppelzimmer", "en": "Double room"}, "position": {"de": "Links", "en": "Left"}, "loot": []},
+    "203": {"name": {"de": "Zweibettzimmer", "en": "Twin room"}, "position": {"de": "Links", "en": "Left"}, "loot": []},
+    "204": {"name": {"de": "Einzelzimmer", "en": "Single room"}, "position": {"de": "Links vorne", "en": "Left, front"}, "loot": []},
+    "205": {"name": {"de": "Zweibettzimmer", "en": "Twin room"}, "position": {"de": "Rechts hinten, bis zum Treppenflur", "en": "Right, back, up to the stair hall"}, "loot": []},
+    "206": {"name": {"de": "Doppelzimmer", "en": "Double room"}, "position": {"de": "Rechts", "en": "Right"}, "loot": []},
+    "207": {"name": {"de": "Zweibettzimmer", "en": "Twin room"}, "position": {"de": "Rechts", "en": "Right"}, "loot": []},
+    "208": {"name": {"de": "Einzelzimmer", "en": "Single room"}, "position": {"de": "Rechts vorne", "en": "Right, front"}, "loot": []},
+    "209": {"name": {"de": "Zweibettzimmer", "en": "Twin room"}, "position": {"de": "Über dem Haupteingang", "en": "Above the main entrance"}, "loot": []},
+    "2-wc-1": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte, linkes WC", "en": "Middle, left WC"}, "loot": []},
+    "2-wc-2": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte, rechtes WC", "en": "Middle, right WC"}, "loot": []},
+    "2-store": {"name": {"de": "Abstellraum", "en": "Storeroom"}, "position": {"de": "Mitte, neben den WCs (Kisten)", "en": "Middle, next to the WCs (crates)"}, "loot": []},
+    "2-bath": {"name": {"de": "Bad", "en": "Bathroom"}, "position": {"de": "Mitte", "en": "Middle"}, "loot": []},
+    "2-lounge": {"name": {"de": "Salon", "en": "Lounge"}, "position": {"de": "Mitte vorne", "en": "Middle, front"}, "loot": []},
+    "2-wc-3": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte vorne, neben dem Salon", "en": "Middle, front, next to the lounge"}, "loot": []},
+    "301": {"name": {"de": "Kleiner Raum (Schrank)", "en": "Small room (wardrobe)"}, "position": {"de": "Links hinten, grenzt an das Wohnzimmer 302", "en": "Left, back, next to the living room 302"}, "loot": []},
+    "302": {"name": {"de": "Wohnzimmer der linken Suite", "en": "Living room of the left suite"}, "position": {"de": "Links", "en": "Left"}, "loot": [
+        {"name": {"de": "Radio", "en": "Radio"}, "weight": 9000, "value": 20}
+    ]},
+    "303": {"name": {"de": "Schlafzimmer der linken Suite", "en": "Bedroom of the left suite"}, "position": {"de": "Links vorne", "en": "Left, front"}, "loot": []},
+    "304": {"name": {"de": "Kleiner Raum (Schrank)", "en": "Small room (wardrobe)"}, "position": {"de": "Rechts hinten, grenzt an das Wohnzimmer 305", "en": "Right, back, next to the living room 305"}, "loot": []},
+    "305": {"name": {"de": "Wohnzimmer der rechten Suite", "en": "Living room of the right suite"}, "position": {"de": "Rechts, Gemälde an der rechten Wand", "en": "Right, painting on the right wall"}, "loot": [
+        {"name": {"de": "Großer Münzstapel", "en": "Large stack of coins"}, "weight": 500, "value": 150},
+        {"name": {"de": "Radio", "en": "Radio"}, "weight": 9000, "value": 20},
+        {"name": {"de": "Gemälde", "en": "Painting"}, "weight": 15000, "value": 600}
+    ]},
+    "306": {"name": {"de": "Schlafzimmer der rechten Suite", "en": "Bedroom of the right suite"}, "position": {"de": "Rechts vorne", "en": "Right, front"}, "loot": [
+        {"name": {"de": "Geldbündel", "en": "Bundle of cash"}, "weight": 100, "value": 300},
+        {"name": {"de": "Geldbündel", "en": "Bundle of cash"}, "weight": 100, "value": 400},
+        {"name": {"de": "Gemälde", "en": "Painting"}, "weight": 12000, "value": 300},
+        {"name": {"de": "Armbanduhr", "en": "Wristwatch"}, "weight": 100, "value": 250}
+    ]},
+    "3-bath-1": {"name": {"de": "Bad", "en": "Bathroom"}, "position": {"de": "Mitte links", "en": "Middle, left"}, "loot": []},
+    "3-wc-1": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte links, unter dem Bad", "en": "Middle, left, below the bathroom"}, "loot": []},
+    "3-bath-2": {"name": {"de": "Bad", "en": "Bathroom"}, "position": {"de": "Mitte rechts", "en": "Middle, right"}, "lootAt": [391, 305.3], "loot": []},
+    "3-wc-2": {"name": {"de": "WC", "en": "WC"}, "position": {"de": "Mitte rechts, unter dem Bad", "en": "Middle, right, below the bathroom"}, "loot": []},
+    "4-terrace": {"name": {"de": "Dachterrasse", "en": "Roof terrace"}, "position": {"de": "Ganze Fläche: Sonnenschirme, Liegestühle, Tische, Palmen", "en": "Whole area: parasols, deck chairs, tables, palms"}, "labelAt": [130, 540], "lootAt": [52, 538.7], "loot": []},
+    "4-tent": {"name": {"de": "Zelt", "en": "Tent"}, "position": {"de": "Mitte, großes gestreiftes Sonnendach", "en": "Middle, large striped canopy"}, "loot": []}
   }
 }

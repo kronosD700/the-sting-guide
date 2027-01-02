@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 710" width="640" height="710" font-family="Arial, Helvetica, sans-serif">
+  <!-- Jewel's Memorial Hotel, roof terrace. Symmetric from the main entrance to the back. Schematic own drawing, main entrance at the bottom, back (start) at the top. Proportions estimated. Language-neutral: symbols only, legend in locations/hotel(.en).md. Areas carry data-room; javascripts/floor-plan.js colours and labels them from data/hotel.json. -->
+  <defs>
+    <pattern id="hotel4-roof" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#9c4a33"/>
+      <path d="M0 7.5 H8" stroke="#7d3524" stroke-width="1"/>
+    </pattern>
+    <pattern id="hotel4-tent" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="24" fill="#c0392b" opacity="0.55"/>
+      <rect x="12" width="8" height="24" fill="#2c4fa3" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="710" fill="#34465a"/>
+
+  <!-- Dach des Vorbaus (tiefer) -->
+  <rect x="220" y="560" width="200" height="115" fill="url(#hotel4-roof)"/>
+
+  <!-- Terrasse mit Geländer rundherum -->
+  <rect data-room="4-terrace" x="40" y="120" width="560" height="440" fill="#ffffff" stroke="#b8932f" stroke-width="4"/>
+
+  <!-- Treppenaufgang mit Tür nach vorne -->
+  <rect x="240" y="20" width="160" height="212" fill="#4a4540" stroke="#5b3a29" stroke-width="3"/>
+  <path d="M305 232 H335" stroke="#7a4b2a" stroke-width="6"/>
+
+  <!-- Zelt / Sonnendach in der Mitte -->
+  <rect data-room="4-tent" x="235" y="306.7" width="170" height="133.3" fill="#ffffff" stroke="#5b3a29" stroke-width="2"/>
+  <rect x="235" y="306.7" width="170" height="133.3" fill="url(#hotel4-tent)"/>
+
+  <!-- Aufbauten hinten rechts -->
+  <g fill="#3b3631">
+    <rect x="538" y="130.7" width="20" height="18.7"/>
+    <rect x="566" y="130.7" width="20" height="18.7"/>
+  </g>
+
+  <!-- Sonnenschirme mit Liegestühlen -->
+  <g stroke="#5b3a29" stroke-width="1.5">
+    <circle cx="85" cy="306.7" r="18" fill="#ffffff"/>
+    <circle cx="555" cy="306.7" r="18" fill="#ffffff"/>
+    <circle cx="320" cy="500" r="18" fill="#ffffff"/>
+    <circle cx="85" cy="306.7" r="18" fill="url(#hotel4-tent)"/>
+    <circle cx="555" cy="306.7" r="18" fill="url(#hotel4-tent)"/>
+    <circle cx="320" cy="500" r="18" fill="url(#hotel4-tent)"/>
+  </g>
+  <!-- Palmen -->
+  <g fill="#3d6b35">
+    <circle cx="160" cy="186.7" r="8"/>
+    <circle cx="480" cy="186.7" r="8"/>
+    <circle cx="70" cy="440" r="8"/>
+    <circle cx="570" cy="440" r="8"/>
+  </g>
+</svg>

@@ -4,12 +4,9 @@
 
 ## Heist {#coup}
 
-Minimum requirements according to the briefing:
+Values according to the game:
 
-| Value | |
-| --- | ---: |
-| Required loot | $1750 |
-| Required weight | 5 kg |
+<!-- floor-plan: hotel required -->
 
 ### Way in
 
@@ -26,15 +23,9 @@ The kitchen is right next to the main staircase. From the front you first have t
 
 The hotel has **5 levels**, from the ground floor up to the roof terrace. The **main staircase** is at the back in the middle, at the end of the lobby.
 
-| Level | Loot | Security |
-| --- | --- | --- |
-| [Ground floor](#erdgeschoss) | $1300 / 400 g (safe in 002) | Safe, guard in the lobby |
-| [1st floor](#1-obergeschoss) | so far $100 / 1 kg (handbag in 102) | |
-| 2nd floor | | |
-| 3rd floor | | |
-| Roof terrace | | |
+<!-- floor-plan: hotel levels -->
 
-The doors have no numbers in the game, so the rooms are numbered here like this: **first digit = floor**, then the left side from the back (staircase) to the front, then the right side the same way – on the ground floor 001–007, on the 1st floor 101–108.
+The doors have no numbers in the game, so the rooms are numbered here like this: **first digit = floor**, then the left side from the back (staircase) to the front, then the right side the same way – on the ground floor 001–007, on the 1st floor 101–108, on the 2nd floor 201–209 (209 above the main entrance), on the 3rd floor 301–306.
 
 The floor plans are schematic own drawings (main entrance at the bottom, back at the top, proportions estimated):
 
@@ -51,57 +42,57 @@ The floor plans are schematic own drawings (main entrance at the bottom, back at
 | Red dashed line | Guard patrol |
 | Hatched with gold border | Gallery: open space above the lobby with railing |
 
-Hovering over a room shows its name and loot. The room data is in `docs/data/hotel.json`.
+Hovering over a room shows its name and loot. Floor plans, room tables and totals all come from `docs/data/hotel.json`.
 
 ### Ground floor {#erdgeschoss}
 
 ![Ground floor plan](../images/hotel-floor-0.svg)
 
-| No. | Room | Position | Loot |
-| --- | --- | --- | --- |
-| – | Lobby with reception | Middle, from the main entrance to the staircase | – |
-| 001 | Laundry | Left, far back | – |
-| 002 | Office | Left, back | **Safe**, see below |
-| 003 | Storage (suitcases, crates) | Left, middle | – |
-| 004 | Room (bed, table) | Left, front | – |
-| 005 | Kitchen | Right, back, with a door to the outside | – |
-| 006 | Restaurant | Right, middle | – |
-| 007 | Bar | Right, front | – |
+<!-- floor-plan: hotel rooms 0 -->
 
 Contents of the safe in the office (002):
 
-| Loot | Weight | Value |
-| --- | ---: | ---: |
-| Bundle of cash | 100 g | $200 |
-| Bundle of cash | 100 g | $300 |
-| Bundle of cash | 100 g | $400 |
-| Bundle of cash | 100 g | $400 |
-| **Total** | **400 g** | **$1300** |
+<!-- floor-plan: hotel loot 002 -->
 
-So the safe alone covers neither the $1750 nor the 5 kg. At least **$450 and 4.6 kg** still have to come from the upper levels.
+So the safe alone covers neither the required loot nor the weight.
 
 **Opening the safe:** The [hand drill](../tools.md) works but takes quite long. It is quiet enough that the guard does not hear it. The [power drill](../tools.md) is too loud.
 
-**Guard:** A guard keeps patrolling the lobby, probably checking the double doors at the main entrance. It does not enter the office or the other rooms.
+**Guard:** A guard keeps patrolling the lobby, probably checking the double doors at the main entrance. It does not enter the office or the other ground floor rooms, but it also goes up to the [2nd floor](#2-obergeschoss).
 
 ### 1st floor {#1-obergeschoss}
 
-In the middle there is a **gallery** with a railing overlooking the lobby below. A corridor runs all the way around it.
+In the middle there is a **gallery** with a railing overlooking the lobby below. At the front the open space reaches into the porch above the entrance. A corridor runs all the way around it. The back rooms 101 and 105 are wider than the others.
 
 ![1st floor plan](../images/hotel-floor-1.svg)
 
-| Room | Position | Loot |
-| --- | --- | --- |
-| 101 (double room) | Left, back | ? |
-| 102 | Left | Handbag, 1 kg, $100 |
-| 103 | Left | – |
-| 104 | Left, front | – |
-| 105 | Right, back | ? |
-| 106 | Right | ? |
-| 107 | Right | ? |
-| 108 | Right, front | ? |
-| Bathroom | Middle, back | ? |
-| 3 WCs | Middle | ? |
+<!-- floor-plan: hotel rooms 1 -->
+
+### 2nd floor {#2-obergeschoss}
+
+No gallery: behind the staircase there is a **stair hall** with a column, from there corridors lead along both sides of the middle section to the front. The middle section holds two WCs, a **storeroom with crates**, a bathroom and at the front a **lounge** (table, chairs) with another WC. Above the main entrance is a twin room (209).
+
+**Guard:** The guard from the ground floor also comes up here.
+
+![2nd floor plan](../images/hotel-floor-2.svg)
+
+<!-- floor-plan: hotel rooms 2 -->
+
+### 3rd floor {#3-obergeschoss}
+
+Two mirror-image **suites**: the staircase leads into a wide hall with two columns. At the back on each side there is a small room with a wardrobe (a room of its own, next to the living room), in front of it a **living room** (sofa, armchairs) and at the front a **bedroom** across half the width of the building. In the middle there are two bathrooms, each with a WC. Above the main entrance there is only the roof of the porch. A **painting** hangs on the right wall of the right living room (305).
+
+![3rd floor plan](../images/hotel-floor-3.svg)
+
+<!-- floor-plan: hotel rooms 3 -->
+
+### Roof terrace {#dachterrasse}
+
+The staircase ends in a **stair house** at the back in the middle, its door opens to the front onto the terrace. In the middle there is a large striped **tent** (canopy), around it parasols with deck chairs and small tables and palms in tubs. At the back on the right there are two dark structures. The terrace is laid out symmetrically from the main entrance to the back and has a railing all around; above the main entrance, lower down, is the roof of the porch.
+
+![Roof terrace plan](../images/hotel-floor-4.svg)
+
+<!-- floor-plan: hotel rooms 4 -->
 
 !!! note "Missing"
     Upper levels, security systems, recommended team, tools and vehicle.
