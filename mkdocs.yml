@@ -75,6 +75,8 @@ nav:
     - locations/harbour.md
     - locations/power-plant.md
     - locations/ministry-of-light.md
+hooks:
+  - hooks/floor_plans.py   # Raum- und Beutetabellen aus docs/data/*.json
 extra_css:
   - stylesheets/city-map.css
   - stylesheets/floor-plan.css
