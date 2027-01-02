@@ -1,0 +1,41 @@
+{
+  "_info": "Rooms of Jewel's Memorial Hotel for the floor plans images/hotel-floor-*.svg (room id = data-room attribute in the SVG). loot: null = not checked yet, [] = no loot, otherwise the items with weight in grams and value in dollars. lootAt: position of the $ marker in SVG coordinates (optional, default: right side of the room).",
+  "required": { "value": 1750, "weight": 5000 },
+  "rooms": {
+    "001": { "name": { "de": "Waschküche", "en": "Laundry" }, "loot": [] },
+    "002": {
+      "name": { "de": "Büro", "en": "Office" },
+      "lootAt": [137, 136],
+      "loot": [
+        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 200 },
+        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 300 },
+        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 400 },
+        { "name": { "de": "Geldbündel (Tresor)", "en": "Bundle of cash (safe)" }, "weight": 100, "value": 400 }
+      ]
+    },
+    "003": { "name": { "de": "Lager", "en": "Storage" }, "loot": [] },
+    "004": { "name": { "de": "Zimmer", "en": "Room" }, "loot": [] },
+    "005": { "name": { "de": "Küche", "en": "Kitchen" }, "loot": [] },
+    "006": { "name": { "de": "Restaurant", "en": "Restaurant" }, "loot": [] },
+    "007": { "name": { "de": "Bar", "en": "Bar" }, "loot": [] },
+
+    "101": { "name": { "de": "Doppelzimmer", "en": "Double room" }, "loot": null },
+    "102": {
+      "name": { "de": "Zimmer", "en": "Room" },
+      "lootAt": [145, 236],
+      "loot": [
+        { "name": { "de": "Handtasche", "en": "Handbag" }, "weight": 1000, "value": 100 }
+      ]
+    },
+    "103": { "name": { "de": "Zimmer", "en": "Room" }, "loot": [] },
+    "104": { "name": { "de": "Zimmer", "en": "Room" }, "loot": [] },
+    "105": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
+    "106": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
+    "107": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
+    "108": { "name": { "de": "Zimmer", "en": "Room" }, "loot": null },
+    "1-bath": { "name": { "de": "Bad", "en": "Bathroom" }, "loot": null },
+    "1-wc-1": { "name": { "de": "WC", "en": "WC" }, "loot": null },
+    "1-wc-2": { "name": { "de": "WC", "en": "WC" }, "loot": null },
+    "1-wc-3": { "name": { "de": "WC", "en": "WC" }, "loot": null }
+  }
+}

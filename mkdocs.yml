@@ -77,8 +77,10 @@ nav:
     - locations/ministry-of-light.md
 extra_css:
   - stylesheets/city-map.css
+  - stylesheets/floor-plan.css
 extra_javascript:
   - javascripts/city-map.js
+  - javascripts/floor-plan.js
 plugins:
   - search
   - i18n:

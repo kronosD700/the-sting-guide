@@ -1,0 +1,22 @@
+/* Interactive floor plans (see javascripts/floor-plan.js) */
+.floor-plan {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+}
+.floor-plan * {
+  pointer-events: none;
+}
+.floor-plan [data-room] {
+  pointer-events: auto;
+  cursor: help;
+}
+.floor-plan [data-room]:hover {
+  stroke: #f9a825;
+  stroke-width: 3;
+}
+.floor-plan__summary {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+}
