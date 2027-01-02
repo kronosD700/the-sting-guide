@@ -5,6 +5,6 @@
 ## Coup {#coup}
 
 !!! note "Fehlt noch"
-    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss (Screenshots in `docs/images/`).
+    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss.
 
 ← Vorheriger Coup: [9. Mausoleum](mausoleum.md) · Nächster Coup: [11. Westend Villa](villa.md) →

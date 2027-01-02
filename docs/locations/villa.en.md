@@ -15,6 +15,6 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 ## Heist {#coup}
 
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Loot, security systems, recommended team, required tools and floor plan.
 
 ← Previous heist: [10. Cannery](cannery.md) · Next heist: [12. Neo office](neo-office.md) →

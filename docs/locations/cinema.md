@@ -43,6 +43,6 @@ Danach stiegen die Werte der Spielfigur:
 | Alarmsysteme | +0 | 2 % |
 
 !!! note "Fehlt noch"
-    Werkzeug, Fahrzeug, Sicherheitsanlagen und Grundriss (Screenshots in `docs/images/`).
+    Werkzeug, Fahrzeug, Sicherheitsanlagen und Grundriss.
 
 ← Vorheriger Coup: [2. Tante Emma Laden](corner-shop.md) · Nächster Coup: [4. Jewel's Memorial Hotel](hotel.md) →

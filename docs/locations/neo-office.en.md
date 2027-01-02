@@ -12,6 +12,6 @@
 ## Heist {#coup}
 
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Loot, security systems, recommended team, required tools and floor plan.
 
 ← Previous heist: [11. Westend Villa](villa.md) · Next heist: [13. Museum](museum.md) →

@@ -5,6 +5,6 @@
 ## Heist {#coup}
 
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Loot, security systems, recommended team, required tools and floor plan.
 
 ← Previous heist: [12. Neo office](neo-office.md) · Next heist: [14. Bank](bank.md) →

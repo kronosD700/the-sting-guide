@@ -43,6 +43,6 @@ Afterwards the player character's stats went up:
 | Alarm systems | +0 | 2 % |
 
 !!! note "Missing"
-    Tool, vehicle, security systems and floor plan (screenshots in `docs/images/`).
+    Tool, vehicle, security systems and floor plan.
 
 ← Previous heist: [2. Corner shop](corner-shop.md) · Next heist: [4. Jewel's Memorial Hotel](hotel.md) →

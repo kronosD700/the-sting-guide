@@ -13,6 +13,6 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 ## Heist {#coup}
 
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Loot, security systems, recommended team, required tools and floor plan.
 
 ← Previous heist: [4. Jewel's Memorial Hotel](hotel.md) · Next heist: [6. Boxing club](boxing-club.md) →

@@ -31,6 +31,6 @@ Afterwards the player character's stats went up:
 | Alarm systems | +0 | 2 % |
 
 !!! note "Missing"
-    Security systems and floor plan (screenshots in `docs/images/`).
+    Security systems and floor plan.
 
 ← Previous heist: [1. Gas station](gas-station.md) · Next heist: [3. Zeus Cinema](cinema.md) →

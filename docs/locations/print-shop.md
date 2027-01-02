@@ -13,6 +13,6 @@ Kostenlose Werkzeuge hier oder in der Nähe (siehe [Werkzeug](../tools.md)).
 ## Coup {#coup}
 
 !!! note "Fehlt noch"
-    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss (Screenshots in `docs/images/`).
+    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss.
 
 ← Vorheriger Coup: [6. Boxclub](boxing-club.md) · Nächster Coup: [8. Leichenhalle](morgue.md) →

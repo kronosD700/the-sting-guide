@@ -5,6 +5,6 @@
 ## Heist {#coup}
 
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Loot, security systems, recommended team, required tools and floor plan.
 
 ← Previous heist: [15. Barracks](barracks.md) · Next heist: [17. Power plant](power-plant.md) →

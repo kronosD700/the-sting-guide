@@ -5,6 +5,6 @@
 ## Coup {#coup}
 
 !!! note "Fehlt noch"
-    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss (Screenshots in `docs/images/`).
+    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss.
 
 ← Vorheriger Coup: [12. Neo-Büro](neo-office.md) · Nächster Coup: [14. Bank](bank.md) →

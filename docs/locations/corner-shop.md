@@ -31,6 +31,6 @@ Danach stiegen die Werte der Spielfigur:
 | Alarmsysteme | +0 | 2 % |
 
 !!! note "Fehlt noch"
-    Sicherheitsanlagen und Grundriss (Screenshots in `docs/images/`).
+    Sicherheitsanlagen und Grundriss.
 
 ← Vorheriger Coup: [1. Tankstelle](gas-station.md) · Nächster Coup: [3. Zeus Kino](cinema.md) →

@@ -13,6 +13,6 @@ Komplizen, die hier oder in der Nähe zu finden sind (Werte und Erklärung der K
 ## Coup {#coup}
 
 !!! note "Fehlt noch"
-    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss (Screenshots in `docs/images/`).
+    Beute, Sicherheitsanlagen, empfohlenes Team, benötigtes Werkzeug und Grundriss.
 
 ← Vorheriger Coup: [4. Jewel's Memorial Hotel](hotel.md) · Nächster Coup: [6. Boxclub](boxing-club.md) →

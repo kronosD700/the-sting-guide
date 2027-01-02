@@ -13,6 +13,6 @@ Free tools here or nearby (see [Tools](../tools.md)).
 ## Heist {#coup}
 
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Loot, security systems, recommended team, required tools and floor plan.
 
 ← Previous heist: [14. Bank](bank.md) · Next heist: [16. Harbour](harbour.md) →
