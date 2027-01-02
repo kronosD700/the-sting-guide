@@ -2,14 +2,14 @@
 
 **Sonstiger Ort**
 
-Hier wohnt Matt Tucker, die Hauptfigur. Das Motel ist der Ausgangspunkt des Spiels: Von hier aus startet man auch die Einbrüche.
+Hier wohnt [Matt Tucker](../matt-tucker.md), die Hauptfigur. Das Motel ist der Ausgangspunkt des Spiels: Von hier aus startet man auch die Einbrüche.
 Das Motel kommt im Vorspann vor. Am Gebäude steht „Rooms“, auf der Stadtkarte ist es mit einem Fähnchen markiert.
 
 ## NPCs
 
 | Name | Fundort | Beschreibung |
 | --- | --- | --- |
-| Clotho Sweakvoice | Beim Motel | Hehlerin. Zahlt 80 % des Werts für Diebesgut. |
+| Clotho Sweakvoice | Beim Motel | Hehlerin, ab [Kapitel 2](../chapters.md#kapitel-2). Zahlt 80 % des Werts für Diebesgut. |
 
 ## Komplizen
 

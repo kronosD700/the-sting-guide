@@ -5,6 +5,7 @@ Inoffizieller Spieler-Guide zu **Der Clou! 2** (international: *The Sting!*, Neo
 | Bereich | Inhalt |
 | --- | --- |
 | [Kapitel](chapters.md) | Spielverlauf: Coups, neue Komplizen und Werkzeug je Kapitel |
+| [Matt Tucker](matt-tucker.md) | Die Hauptfigur: Werte und wie sie sich entwickeln |
 | [Komplizen](accomplices.md) | Alle Komplizen mit Fundort, Kapitel und Fähigkeiten |
 | [Werkzeug](tools.md) | Kostenlose Werkzeuge und wo man sie findet |
 | [Fahrzeuge](vehicles.md) | Fahrzeuge und ihre Werte |
