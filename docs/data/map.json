@@ -66,6 +66,6 @@
     { "type": "npc", "name": { "de": "Norman Fillup", "en": "Norman Fillup" }, "x": 369, "y": 451, "page": "npcs.md", "source": "click" },
     { "type": "npc", "name": { "de": "Veteran", "en": "Veteran" }, "x": 299, "y": 296, "page": "npcs.md", "source": "click", "note": { "de": "ab Kapitel 2, links neben der Haupttreppe des Neo-Büros", "en": "from chapter 2, left of the main stairs of the Neo office" } },
     { "type": "npc", "name": { "de": "Gina Lovejoy", "en": "Gina Lovejoy" }, "x": 253, "y": 246, "page": "npcs.md", "source": "click", "note": { "de": "ansprechbar, aber nicht anwerbbar", "en": "can be talked to, but not recruited" } },
-    { "type": "npc", "name": { "de": "Clotho Sweakvoice", "en": "Clotho Sweakvoice" }, "x": 472, "y": 444, "page": "npcs.md", "source": "click", "note": { "de": "Hehlerin", "en": "fence" } }
+    { "type": "npc", "name": { "de": "Clotho Sweakvoice", "en": "Clotho Sweakvoice" }, "x": 472, "y": 444, "page": "npcs.md", "source": "click", "note": { "de": "Hehlerin, ab Kapitel 2", "en": "fence, from chapter 2" } }
   ]
 }
