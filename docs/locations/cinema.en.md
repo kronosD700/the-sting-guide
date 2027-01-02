@@ -18,7 +18,31 @@ Accomplices found here or nearby (stats and how to read the chapter column see [
 
 ## Heist {#coup}
 
+These values are shown in the **success statistics** after the heist:
+
+| Value | |
+| --- | ---: |
+| Required loot | $832 |
+| Possible loot | $1040 |
+| Reference time | 1:35 |
+
+### Example run
+
+| | |
+| --- | --- |
+| Team | Alone, without accomplices |
+| Result | $1040 stolen (everything) in 3:15, "The plan was successful!" |
+
+Afterwards the player character's stats went up:
+
+| Stat | Change | New value |
+| --- | ---: | ---: |
+| Police records | +5 | 9 % |
+| Lock picking | +11 | 25 % |
+| Safe cracking | +0 | 3 % |
+| Alarm systems | +0 | 2 % |
+
 !!! note "Missing"
-    Loot, security systems, recommended team, required tools and floor plan (screenshots in `docs/images/`).
+    Tool, vehicle, security systems and floor plan (screenshots in `docs/images/`).
 
 ← Previous heist: [2. Corner shop](corner-shop.md) · Next heist: [4. Jewel's Memorial Hotel](hotel.md) →
